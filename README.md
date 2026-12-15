@@ -108,6 +108,8 @@ The item set in the shop does not need the coach or Claude. A set written ahead 
 
 To use this part alone, do steps 1 and 2 of Setup and run the first command below. No Claude key or subscription is needed, and `.env` can stay as `setup.bat` made it.
 
+The sets in this repository follow one player's rules: no item whose only effect is behind its button, no potions, items that need you to heal or shield an ally only on champions that do, and no purely defensive item on a fragile champion. Tanks and fighters get armor and magic resist as usual. To add an item a rule keeps out, edit the champion's file and list the item under `allow`.
+
 ```
 .venv\Scripts\python.exe -m aramcoach.setwatch --install     start it now and with Windows
 .venv\Scripts\python.exe -m aramcoach.setwatch --status      is it running, and how many sets it has

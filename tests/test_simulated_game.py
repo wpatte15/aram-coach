@@ -146,6 +146,9 @@ def main():
     config.AUGMENT_TEXT = False                  # this test must not reach the network
     config.RESEARCH = "0"                        # nor use research saved on this machine, nor pay for any
     config.TOOLS = "0"                           # nor offer calculations because this machine's .env does: the stub cannot call them
+    # Nor depend on what this machine's player.txt says about item buttons: step 5 expects the button-only item
+    # in the stub plan to be dropped. Without this the test failed on a new copy, which has no player.txt.
+    config.presses_item_buttons = lambda: False
     screen.grab = lambda: Image.new("RGB", (640, 360), (40, 60, 90))
     set_file = work / "league" / "Config" / "Global" / "Recommended" / itemset.FILE_NAME
 
