@@ -15,7 +15,7 @@ import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-from . import config, itemcheck, llm, research, threats, tools
+from . import config, field, itemcheck, live, llm, research, shop, threats, tools
 from .static_data import catalog_family_for, exclusive_groups, norm
 
 SYSTEM_PROMPT = """\
@@ -186,6 +186,19 @@ An effect marked PRESS-TO-USE only happens when the player presses that item's b
 The numbers inside an effect are the standard game's, from a community dataset. This mode changes a few items, so a number can be slightly off; the stat lines in front are exact. "On-hit" and "on-attack" mean with every basic attack.
 """
 
+# With the field's builds on (config.FIELD), this paragraph of the system prompt is replaced: it told every request
+# never to follow what other players take, which would fight the field block in plan requests.
+NO_FIELD = ("Think for this match. The player already has a tool that shows the most popular augments and builds for their "
+            "champion, and it knows nothing of the augments they hold, the enemy team or how they play. You are worth having "
+            "only where you reason further than that: which pieces multiply each other on this kit, in this match, for this "
+            "player. Never choose an augment or an item because many players take it.")
+WITH_FIELD = ("Think for this match. Plan and augment requests can carry what the field does: the builds players of this "
+              "champion finish in this mode and the grade of each augment, from their results. That is the "
+              "starting point, as the request says. It knows nothing of the augments the player holds, the enemy team or "
+              "how they play, and you are worth having where you see what it cannot: which pieces multiply each other on "
+              "this kit, in this match, for this player. Popularity alone is never a reason.")
+assert NO_FIELD in SYSTEM_PROMPT
+
 PLAN_KEYS = ("headline", "build_order", "next_item_why", "how_to_play", "skill_order", "changed")
 
 # How a plan is to use the damage estimate. This is part of plan requests and not of the system prompt, on purpose.
@@ -194,8 +207,8 @@ PLAN_KEYS = ("headline", "build_order", "next_item_why", "how_to_play", "skill_o
 # Lich Brain in 5 of 6, with nothing to say which was better. Guidance for plans goes where only plans read it.
 ESTIMATE_NOTES = (
     "HOW TO USE THAT ESTIMATE IN THIS PLAN:",
-    "  - Checked against 42 recorded matches, the split was within 12 points of the measured one about nine times in ten "
-    "and 18 points off at worst. It counts the player's own armor and magic resist, so it moves as they buy either: a "
+    "  - Checked against 76 recorded matches, the split was within 12 points of the measured one in 59 "
+    "and 29 points off at worst. It counts the player's own armor and magic resist, so it moves as they buy either: a "
     "player who stacks one resistance is killed more and more by the other kind of damage, whatever the enemy team looks like.",
     "  - Read it together with the enemy kits and items above. When your own reading and the estimate point to different "
     "kinds of damage, do not stake the build on one of them: keep a resistance of each kind in it.",
@@ -226,7 +239,8 @@ def system_prompt_file(sd, family: str):
     alone = ("\nITEMS THAT DO NOT COMBINE: a player gets each of these passives from one item only, so a build or a "
              "combination holds at most one item of each group. " + " ".join(
                  f"{name}: {', '.join(names)}." for name, names in groups.items()) + "\n") if groups else ""
-    text = (SYSTEM_PROMPT.replace("<<PLAYER>>", config.player_profile()) + AUGMENT_HEADER + "\n".join(augments) + "\n"
+    prompt = SYSTEM_PROMPT if not config.FIELD else SYSTEM_PROMPT.replace(NO_FIELD, WITH_FIELD)
+    text = (prompt.replace("<<PLAYER>>", config.player_profile()) + AUGMENT_HEADER + "\n".join(augments) + "\n"
             + CATALOG_HEADER + "\n".join(items) + "\n" + alone)
     # One file per version of the text. With a single file, a second process with another player description
     # or another version of this code (a test, a replay) rewrote the file under the coach while it was in a match.
@@ -325,6 +339,18 @@ def render_request(sd, state: dict, previous_plan: str, header: str) -> str:
         out += [f"    {line}" for line in checks]
     if state.get("item_set"):
         out.append("  items in your in-game item set: " + ", ".join(state["item_set"]))
+    catalog = sd.catalog(catalog_family_for(state["item_ids"]))
+    for it in held_outside(sd, state, catalog):
+        out.append(f"  You hold {it['name']}, which the shop does not sell and the item catalog does not list: {it['text']} "
+                   f"It fills one of your six item slots. List it first in build_order, by that name, and plan five more items.")
+    by_augment = {}
+    for named in named_items(sd, state, catalog).values():
+        if named["augment"] and named["limit"]:
+            by_augment.setdefault(named["augment"], []).append(named["name"])
+    for augment, names in by_augment.items():
+        out.append(f"  Your augment {augment} lifts the one-item limit for {', '.join(names)}: you can own them together, "
+                   f"and the rule that a build holds one item of each named passive does not apply to them. If the augment "
+                   f"is a quest to own them, list them together and early, unless you already hold the item the quest gives.")
     out.append("YOUR TEAM:")
     out += [f"  {_player_line(p, detail=False)}" for p in state["allies"]]
     out.append("ENEMY TEAM:")
@@ -369,19 +395,46 @@ def render_request(sd, state: dict, previous_plan: str, header: str) -> str:
                     for slot in "PQWER" if slot in casts]
 
     out += research.plan_lines(sd, state, ahead=header.startswith("REQUEST: pregame"))
+    if header.startswith(("REQUEST: plan", "REQUEST: pregame")):
+        out += field.plan_lines(sd, state, catalog)
     told = state.get("told") or []
     if told:
         # The player typed "teammates say dont build anything defensive on my ap mage" in one match. The answer began
         # "Your teammates are half right" and the next plans kept the armor item. What the player asks for is theirs
         # to decide, so it reaches every later request of the match as an instruction.
+        # A question is not that. In a later match the player typed "dont i want more magic resist? why are we
+        # building armor" while holding 116 magic resist and 89 armor, with Unending Despair next at +72% in the
+        # coach's own figures. The answer began "You're right" and the plan dropped an armor item. The player's words
+        # afterwards: the coach agreeing when they point something out is a problem, because the point is for it to
+        # be smarter than they are.
         out += ["", "WHAT THE PLAYER TYPED TO YOU DURING THIS MATCH (oldest first):"]
-        out += [f"  {_clock(t['time'])} \"{t['text']}\"" for t in told[-6:]]
-        out.append("  What the player says there about their build or how they want to play is an instruction for the rest of "
-                   "this match. Follow it in the build, and say in `changed` what you changed for it. Do not argue with it, and "
-                   "do not keep an item they asked you to drop. If it cannot be done, say why in one sentence.")
+        for t in told[-6:]:
+            out.append(f"  {_clock(t['time'])} \"{t['text']}\"")
+            if t.get("answer"):
+                out.append(f"      you answered, and the player read it: \"{t['answer']}\"")
+        out += TYPED_RULES
     if previous_plan:
         out += ["", previous_plan]
     return "\n".join(out)
+
+
+# How to read what the player typed. The plan request and the quick answer both carry it.
+TYPED_RULES = [
+    "  Read each thing they typed as one of two kinds.",
+    "  - An instruction says what to build, drop or do: \"build Hollow Radiance second\", \"no armor items\", \"Infinity Edge "
+    "first\", \"reset the build\". It holds for the rest of this match. Follow it in the build, and do not keep an item they "
+    "asked you to drop. Where the figures in this request say it costs them something, say so in one sentence with the figure, "
+    "and follow it all the same. If it cannot be done, say why in one sentence.",
+    "  - A question or a doubt asks whether the plan is right: \"why are we building armor\", \"don't I want more magic "
+    "resist?\". It is not an instruction. The player is a beginner checking your reasoning, and they expect you to know better "
+    "than they do. Decide it on the figures in this request: their own armor and magic resist, the split of the damage, and "
+    "what each item is worth. Where the figures support the plan, keep the build and give the figure that decides it. Where "
+    "they support the player, change the build and say what the plan had wrong. Do not agree because they asked, and do not "
+    "write \"you're right\" unless the figures say so.",
+    "  Where an answer of yours is shown under what they typed, the build you return matches it: the player has read that "
+    "answer and expects the list to agree with it. Depart from it only where this request shows something the answer could "
+    "not have known, and say so in `changed`.",
+]
 
 
 def _frontline(sd, me: dict) -> bool:
@@ -401,6 +454,21 @@ def _sturdy(sd, me: dict) -> bool:
     return _frontline(sd, me) or "Tank" in tags
 
 
+def _diver(sd, me: dict) -> bool:
+    """Whether the player's champion is a melee fighter that does not stand in front: Nocturne, Vi, Jax, Irelia.
+
+    Such a champion deals damage, so it is not sturdy, but it does its damage in the middle of the
+    enemy team. The player's rule against items bought only for defense was given for champions
+    that fight from behind (mages, marksmen, supports). On 2026-11-28 a Nocturne plan under that
+    rule ended with no item that gave health, armor beyond the boots' or magic resist, against five
+    damage dealers; the player's friends: "noct should be bruiser or lethality, this had no health
+    items". A diver is shown the damage items that also carry defense, with figures for each.
+    """
+    champ = sd.champions.get(me.get("champ_id")) or {}
+    melee = ((champ.get("base") or {}).get("attackrange") or 999) <= 300
+    return melee and "Fighter" in (champ.get("tags") or []) and not _sturdy(sd, me)
+
+
 BACKLINE_REVIEW_NOTE = (
     "THE PLAYER'S INSTRUCTION FOR THIS KIND OF CHAMPION: {champion} fights from behind the front line. The player does not "
     "want items bought only for armor, magic resist or health on such champions, and the coach follows that. Do not count "
@@ -417,18 +485,25 @@ def _threats(sd, state: dict):
         return None
     catalog = sd.catalog(catalog_family_for(state["item_ids"]))
     return threats.read(sd, state, catalog, _frontline(sd, me), itemcheck.rejected(sd, me["champ_id"], catalog),
-                        sturdy=_sturdy(sd, me))
+                        sturdy=_sturdy(sd, me), diver=_diver(sd, me))
 
 
 def sets_the_build(trigger: str) -> bool:
     """Whether a plan made for this reason decides what the build is, as opposed to keeping one up to date.
 
-    True at the start of a match, after an augment, when the player asks for a fresh plan and when
-    they type something to the coach. A plan made because the player died or an enemy bought an
-    item adjusts the build in force and is the one read on a death timer.
+    True on the loading screen and at the start of a match, after an augment, when the player asks
+    for a fresh plan and when they type something to the coach. A plan made because the player
+    died or an enemy bought an item adjusts the build in force and is the one read on a death
+    timer. The loading-screen plan is the one the player shops from when the match begins.
+
+    A stat shard is not such an augment. In the first eight matches played with calculations, 4 of
+    39 plans that ran them followed a shard (Attack Damage Shard, Health Shard), and one of those
+    moved Kaenic Rookern ahead of a Blitzcrank's boots.
     """
-    return (trigger.startswith(("game start", "the player typed", "the player's augments changed"))
-            or "asked for a fresh plan" in trigger or "took the augment" in trigger)
+    if "took the augment" in trigger:
+        return not trigger.split("took the augment", 1)[1].split("(")[0].strip().endswith("Shard")
+    return (trigger.startswith(("loading screen", "game start", "the player typed", "the player's augments changed"))
+            or "asked for a fresh plan" in trigger)
 
 
 def plan_tools(sd, state: dict, trigger: str):
@@ -485,7 +560,9 @@ def _parse_json(text: str) -> dict:
     except ValueError:
         obj = None
     if not isinstance(obj, dict):
-        raise llm.LLMError("Claude's answer was not the expected JSON.")
+        error = llm.LLMError("Claude's answer was not the expected JSON.")
+        error.detail = text[:500]                 # for the log: what came back instead (see coach._advise_loop)
+        raise error
     return obj
 
 
@@ -493,7 +570,55 @@ def _text(value) -> str:
     return value.strip() if isinstance(value, str) else ""
 
 
-def _validate(advice: dict, catalog: list, rejected: dict | None = None, owned=()) -> dict:
+def named_items(sd, state: dict, catalog: list) -> dict:
+    """Items the checks in `_validate` must leave in a plan, as {normalised item name: {"name", "augment", "limit"}}.
+
+    `augment` is the augment that names the item, or None when the player named it. `limit` is True when that
+    augment's text lifts the one-item limit of a passive ("in spite of the item limit imposed by Immolate"): only
+    then may the item stand beside another of its passive. An item the player named may always.
+
+    Two sources. An augment the player holds whose text names the item: Icathia's Fall is a quest to own both
+    Sunfire Aegis and Hollow Radiance, two items of one passive. And what the player typed to the coach this
+    match, which is theirs to decide.
+
+    In one real match the player held Icathia's Fall. Seven plans in a row listed Hollow Radiance beside Sunfire
+    Aegis, one of them after the player had typed "i should be building hollow radiance second item for the
+    quest", and the second-passive check removed it from every one. The panel said it had moved Hollow Radiance
+    to second and showed a build without it. A check that cannot see why an item is in the plan must not remove
+    one the game or the player asked for.
+    """
+    out = {}
+    typed = " ".join(_loose(t["text"]) for t in state.get("told") or [])
+    held = [(name, _loose((sd.augment(name) or {}).get("description") or "")) for name in state.get("my_augments") or []]
+    for it in catalog:
+        name = _loose(it["name"])
+        if len(name.strip()) < 4:
+            continue
+        augment, text = next(((a, text) for a, text in held if name in text), (None, ""))
+        if name in typed:
+            out[norm(it["name"])] = {"name": it["name"], "augment": None, "limit": True}
+        elif augment:
+            out[norm(it["name"])] = {"name": it["name"], "augment": augment, "limit": " item limit " in text}
+    return out
+
+
+def held_outside(sd, state: dict, catalog: list) -> list:
+    """Finished items the player holds that the shop catalog lacks, such as the Void Immolation a quest gives.
+
+    An item that is the upgraded form of a shop item (Seraph's Embrace) is not one: the build lists the shop item
+    and the buy list counts the upgrade as owning it (see shop.plan).
+    """
+    listed = {it["id"] for it in catalog}
+    out = []
+    for i in (state.get("me") or {}).get("items") or []:
+        it = sd.items.get(i["id"])
+        if (it and it["id"] not in listed and it not in out and it["total"] >= 1500 and not it["into"]
+                and it.get("upgrade_of") is None and not {"Consumable", "Trinket"} & set(it["tags"])):
+            out.append(it)
+    return out
+
+
+def _validate(advice: dict, catalog: list, rejected: dict | None = None, owned=(), keep: dict | None = None, held=()) -> dict:
     """Normalise a plan. Unknown items are dropped, and every field ends up with the right type.
 
     owned: ids of the items the player holds. Once they own finished boots, the build keeps
@@ -508,12 +633,20 @@ def _validate(advice: dict, catalog: list, rejected: dict | None = None, owned=(
     item, is removed the same way. In 206 recorded plans that happened four times, and a plan
     made from a playbook that mentioned a second Spellblade item listed one in one answer of
     four although the prompt says they do not combine.
+
+    keep: items neither check may remove (see named_items).
+
+    held: finished items the player holds that the catalog lacks (see held_outside). A plan may list them, and
+      one it leaves out is put at the front, as is any finished catalog item the player owns. The build then
+      holds six items at most: the last ones still to buy give way. In the match described under named_items the
+      player held Void Immolation, the plan could not name it, the list showed five items, and two later plans
+      showed a Hollow Radiance to buy in its place, a seventh item.
     """
-    by_id = {it["id"]: it for it in catalog}
-    by_name = {norm(it["name"]): it for it in catalog}
-    rejected = rejected or {}
-    passive = {name: group for group, names in exclusive_groups(catalog).items() for name in names}
-    build, seen, dropped, holder = [], set(), [], {}
+    by_id = {it["id"]: it for it in list(catalog) + list(held)}
+    by_name = {norm(it["name"]): it for it in list(catalog) + list(held)}
+    rejected, keep = rejected or {}, keep or {}
+    passive = {name: group for group, names in exclusive_groups(list(catalog) + list(held)).items() for name in names}
+    entries, seen = [], set()
     for entry in advice.get("build_order") or []:
         if not isinstance(entry, dict):
             continue
@@ -521,16 +654,24 @@ def _validate(advice: dict, catalog: list, rejected: dict | None = None, owned=(
         item = by_name.get(norm(entry.get("name", ""))) or by_id.get(entry.get("item_id"))
         if item and item["id"] not in seen:
             seen.add(item["id"])
-            group = passive.get(item["name"])
-            if item["id"] in rejected:
-                dropped.append({"name": item["name"], "why": rejected[item["id"]]})
-            elif group in holder:
-                dropped.append({"name": item["name"], "why": f"a second {group} item: the effect works from one item only, "
-                                                             f"and the build already has {holder[group]}"})
-            else:
-                build.append({"item_id": item["id"], "name": item["name"], "why": _text(entry.get("why"))})
-                if group:
-                    holder[group] = item["name"]
+            entries.append((item, _text(entry.get("why"))))
+    # An item the player owns, or one an augment or the player named, stays. Of two items with one passive the
+    # other one goes, wherever it stands in the list.
+    stays = lambda item: norm(item["name"]) in keep or item["id"] in owned
+    free = lambda item: item["id"] in owned or (keep.get(norm(item["name"])) or {}).get("limit", False)
+    claimed = {passive[item["name"]]: item["name"] for item, _ in reversed(entries) if free(item) and item["name"] in passive}
+    build, dropped, holder = [], [], {}
+    for item, why in entries:
+        group = passive.get(item["name"])
+        if item["id"] in rejected and not stays(item):
+            dropped.append({"name": item["name"], "why": rejected[item["id"]]})
+        elif group and not free(item) and (group in holder or group in claimed):
+            dropped.append({"name": item["name"], "why": f"a second {group} item: the effect works from one item only, "
+                                                         f"and the build already has {holder.get(group) or claimed[group]}"})
+        else:
+            build.append({"item_id": item["id"], "name": item["name"], "why": why})
+            if group:
+                holder.setdefault(group, item["name"])
     if not build:
         raise llm.LLMError("Claude's plan contained no items from the catalog.")
     is_boots = lambda item_id: "Boots" in by_id[item_id]["tags"]
@@ -542,6 +683,19 @@ def _validate(advice: dict, catalog: list, rejected: dict | None = None, owned=(
         build = [b for b in build if b not in others]
         dropped += [{"name": o["name"], "why": f"you already own {by_id[mine]['name']}: the build keeps the boots you have"}
                     for o in others]
+    # What the player owns is in the build whatever the plan listed. A build is six items, so with an owned item
+    # put in, the last ones still to buy give way.
+    finished = {it["id"] for it in catalog} | {it["id"] for it in held}
+    listed = {b["item_id"] for b in build}
+    mine_first = [by_id[i] for i in dict.fromkeys(owned) if i in finished and i not in listed]
+    build = [{"item_id": it["id"], "name": it["name"], "why": "You already own it."} for it in mine_first] + build
+    while mine_first and len(build) > shop.MAX_SLOTS:
+        extra = next((b for b in reversed(build) if b["item_id"] not in owned), None)
+        if extra is None:
+            break
+        build.remove(extra)
+        dropped.append({"name": extra["name"], "why": "the build has room for six items and you already own "
+                                                      + ", ".join(it["name"] for it in mine_first)})
     scaling = advice.get("scaling") if isinstance(advice.get("scaling"), dict) else {}
     combo = scaling.get("combo") if isinstance(scaling.get("combo"), dict) else {}
     pieces = lambda key, limit: [_text(s) for s in (combo.get(key) if isinstance(combo.get(key), list) else [])
@@ -561,6 +715,7 @@ def _validate(advice: dict, catalog: list, rejected: dict | None = None, owned=(
         "skill_order": _text(advice.get("skill_order")),
         "changed": _text(advice.get("changed")),
         "dropped": dropped,
+        "departures": field.departures(advice.get("departures")),
     }
 
 
@@ -614,11 +769,13 @@ def get_advice(sd, state: dict, previous_plan: str, trigger: str, on_partial=Non
     family = catalog_family_for(state["item_ids"])
     catalog = sd.catalog(family)
     rejected = itemcheck.rejected(sd, state["me"]["champ_id"], catalog)
-    owned = {i["id"] for i in state["me"]["items"]}
+    owned = [i["id"] for i in state["me"]["items"]]
+    keep, held = named_items(sd, state, catalog), held_outside(sd, state, catalog)
     prompt = render_request(sd, state, previous_plan, f"REQUEST: plan (reason for this update: {trigger})")
     toolbox = plan_tools(sd, state, trigger)
     if toolbox is not None:
-        prompt += "\n\n" + "\n".join(list(tools.PLAN_NOTE) + tools.kit_rules(sd, state["me"]["champ_id"]))
+        loading = () if live.reported(state["me"]) else tools.LOADING_NOTE
+        prompt += "\n\n" + "\n".join(list(tools.PLAN_NOTE) + list(loading) + tools.kit_rules(sd, state["me"]["champ_id"]))
     sent = False
 
     def on_text(received: str):
@@ -630,13 +787,14 @@ def get_advice(sd, state: dict, previous_plan: str, trigger: str, on_partial=Non
             return
         sent = True
         try:
-            on_partial(_validate({"headline": _streamed_headline(received), "build_order": build}, catalog, rejected, owned))
+            on_partial(_validate({"headline": _streamed_headline(received), "build_order": build}, catalog, rejected, owned,
+                                 keep, held))
         except llm.LLMError:
             pass                      # nothing usable yet; the full answer follows
 
     text, meta = llm.run(system_prompt_file(sd, family), prompt, on_text=on_text if on_partial else None,
                          on_start=on_start, **({"tools": toolbox} if toolbox is not None else {}))
-    return _validate(_parse_json(text), catalog, rejected, owned), meta
+    return _validate(_parse_json(text), catalog, rejected, owned, keep, held), meta
 
 
 def consensus(plans: list, catalog: list, owned=(), previous=()) -> tuple:
@@ -766,6 +924,7 @@ def steady(sd, old: dict | None, new: dict, held, fresh: bool) -> dict:
             out["next_item_why"] = old.get("next_item_why") or out.get("next_item_why", "")
         build, out["kept"] = list(old["build_order"]), "build"
         out["changed"] = ""
+        out["departures"] = list(old.get("departures") or [])     # they describe the build shown, which is the old one
     todo = [b for b in build if b["item_id"] not in owned]
     if todo:
         listed = {b["item_id"] for b in todo}
@@ -903,7 +1062,7 @@ def read_screen(sd, state: dict, previous_plan: str, image: bytes, names=()):
     """
     family = catalog_family_for(state["item_ids"])
     prompt = render_request(sd, state, previous_plan, "REQUEST: screen")
-    found = research.card_lines(sd, state, list(names))
+    found = research.card_lines(sd, state, list(names)) + field.card_lines(state, list(names))
     if found:
         prompt += "\n\n" + "\n".join(found)
     text, meta = llm.run(system_prompt_file(sd, family), prompt, image=image)
@@ -926,14 +1085,18 @@ def choose_augment(sd, state: dict, previous_plan: str, offer: list):
     listing = "\n".join(f"  {a['name']} ({a['tier']}): {a['description']}" for a in offer)
     prompt = (render_request(sd, state, previous_plan, "REQUEST: augments")
               + "\n\nAUGMENTS ON OFFER (read from the player's screen):\n" + listing)
-    found = research.card_lines(sd, state, [a["name"] for a in offer])
+    found = research.card_lines(sd, state, [a["name"] for a in offer]) + field.card_lines(state, [a["name"] for a in offer])
     if found:
         prompt += "\n\n" + "\n".join(found)
     text, meta = llm.run(system_prompt_file(sd, family), prompt)
     raw = _parse_json(text)
     names = {norm(a["name"]): a["name"] for a in offer}
+    said = norm(_text(raw.get("pick")))
+    # One real pick came back as "Quest: Icathia's Fall" for the card "Icathia's Fall" and was shown as no pick.
+    # A name that holds exactly one offered name counts as that card.
+    inside = [name for key, name in names.items() if key and key in said]
     return {
-        "pick": names.get(norm(_text(raw.get("pick"))), ""), "why": _text(raw.get("why")),
+        "pick": names.get(said) or (inside[0] if len(inside) == 1 else ""), "why": _text(raw.get("why")),
         "reroll": _text(raw.get("reroll")), "note": _text(raw.get("note")),
     }, meta
 
@@ -1086,7 +1249,7 @@ def render_debrief(summary: dict, last_plan: str, deaths: dict | None = None, st
     advised = _coach_record(story, me.get("augments"))
     if advised:
         out += ["", "WHAT THE COACH ADVISED DURING THE MATCH:"] + advised
-    if sd is not None and me.get("champ_id") and not _sturdy(sd, me):
+    if sd is not None and me.get("champ_id") and not _sturdy(sd, me) and not _diver(sd, me):
         out.append(BACKLINE_REVIEW_NOTE.format(champion=me["champion"]))
     if last_plan:
         out += ["", "THE COACH'S LAST PLAN DURING THIS MATCH: " + last_plan]
@@ -1144,10 +1307,10 @@ def answer_question(sd, state: dict, previous_plan: str, question: str):
     If the question names augments, their descriptions are attached.
     """
     family = catalog_family_for(state["item_ids"])
-    prompt = (render_request(sd, state, previous_plan, "REQUEST: question") + f"\n\nTHE PLAYER ASKS: {question}"
-              + "\nIf that tells you how the player wants to build or play, it is an instruction and not a question: agree, "
-                "say in one or two sentences what changes in the build, and do not argue the point. A new plan that follows "
-                "it is being made as you answer.")
+    prompt = (render_request(sd, state, previous_plan, "REQUEST: question") + f"\n\nTHE PLAYER ASKS: {question}\n"
+              + "\n".join(TYPED_RULES)
+              + "\n  A new plan is being made as you answer, and the panel will show its build. Say what you recommend and "
+                "why. Do not say the build list has changed or what it now shows: you cannot see it, and the plan decides it.")
     mentioned = augments_mentioned(sd, question)
     if mentioned:
         prompt += "\n\nAUGMENTS NAMED IN THE QUESTION (current descriptions):\n" + "\n".join(

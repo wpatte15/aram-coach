@@ -73,6 +73,7 @@ def main():
     parser.add_argument("--votes", type=int, default=None, help="value for ARAMCOACH_PLAN_VOTES during the replay")
     parser.add_argument("--taps", action="store_true", help="the player tells the coach which augment they took")
     parser.add_argument("--tools", default=None, help="value for ARAMCOACH_TOOLS during the replay: 0 or plan")
+    parser.add_argument("--field", default=None, help="value for ARAMCOACH_FIELD during the replay: 0 or 1")
     args = parser.parse_args()
     folder = Path(args.folder) if Path(args.folder).is_absolute() else ROOT / args.folder
     shots = sorted(folder.glob("t[0-9]*.json"))
@@ -86,6 +87,8 @@ def main():
         config.PLAN_VOTES = max(1, args.votes)
     if args.tools is not None:
         config.TOOLS = args.tools
+    if args.field is not None:
+        config.FIELD = args.field != "0"
 
     work = Path(tempfile.mkdtemp(prefix="aramcoach-replay-"))
     config.CAPTURE_DIR, config.LOG_FILE = work / "captures", work / "logs" / "coach.log"
@@ -94,6 +97,11 @@ def main():
     lcu.current_game_id = lambda: None
 
     sd = StaticData()
+    if config.FIELD:                # the page has to be saved before the first plan, which a real match fetches ahead
+        from aramcoach import field
+        champ = next((p.get("champ_id") for p in json.loads(post_path.read_text(encoding="utf-8")).get("players") or []
+                      if p.get("me")), None) if (post_path := folder / "postgame.json").exists() else None
+        field.refresh([champ], wait=True)
     post = folder / "postgame.json"
     real = []
     if post.exists():
@@ -219,6 +227,13 @@ def main():
     print(f"  augments the coach believed: {believed}")
     print(f"  believed but not held: {wrong or 'none'} | held but not known: {missed or 'none'}")
     print(f"  picks that differ from the augment taken in the match: {differed or 'none'}")
+    # Where each plan left the field's core, and why (field.py).
+    stated = [(e["game_time"], d) for e in [json.loads(line) for line in config.LOG_FILE.read_text(encoding="utf-8").splitlines()
+              if line.startswith("{")] if e.get("event") == "plan" for d in e.get("departures") or []]
+    if config.FIELD:
+        print(f"  departures from the field's core stated: {len(stated)}")
+        for at, d in stated:
+            print(f"    {clock(at)} {d['field']} -> {d['coach'] or '(nothing)'}: {d['why']}")
     # The wait for each plan, and what the plans that were offered calculations did with them (see aramcoach/tools.py).
     logged = [json.loads(line) for line in config.LOG_FILE.read_text(encoding="utf-8").splitlines() if line.startswith("{")]
     made = [e for e in logged if e.get("event") == "plan" and e.get("ok")]
@@ -237,7 +252,7 @@ def main():
             print(f"    {clock(e['game_time'])} answers took {e['turns']}: " + "; ".join(
                 f"{c['name']} {json.dumps(c['input'], ensure_ascii=False)[:230]}" + (" FAILED" if c["failed"] else "") for c in e["tool_calls"]))
     print("RESULT " + json.dumps({"match": folder.name, "research": config.RESEARCH, "votes": config.PLAN_VOTES, "taps": args.taps,
-                                  "tools": config.TOOLS,
+                                  "tools": config.TOOLS, "field": config.FIELD,
                                   "plans": len(coach.plans), "cost": round(coach.game_cost, 2), "next_item_changes": next_changes,
                                   "changes_with_parts_held": with_parts, "came_back": len(returned), "never_bought": len(never),
                                   "wrong_beliefs": len(wrong), "unknown_augments": len(missed), "overridden": overridden,

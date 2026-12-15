@@ -18,6 +18,7 @@
   .who b { font-size: 18px; }
   .gold { color: var(--gold); font-variant-numeric: tabular-nums; }
   .dim { color: var(--dim); }
+  .warn { color: var(--warn); }
   .pill { padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--dim); font-size: 13px; white-space: nowrap; }
   .pill.live { color: var(--good); border-color: #2c5a44; }
   .pill.busy { color: var(--accent); border-color: #2a5672; }
@@ -113,7 +114,7 @@ function pill(v) {
   if (v.status === "loading") text = "Game loading";
   if (v.status !== "live" && v.pregame && v.pregame.status === "planning") { text = "Planning…"; cls = "pill busy"; }
   if (v.status === "live") { text = `${v.game.mode} · ${v.game.ended ? "game over" : clock(v.game.time)}`; cls = "pill live"; }
-  if (v.status === "live" && v.thinking) { text = "Updating plan…"; cls = "pill busy"; }
+  if (v.status === "live" && (v.thinking || v.loading_plan)) { text = "Updating plan…"; cls = "pill busy"; }
   el.className = cls; el.textContent = text;
 }
 
@@ -182,8 +183,9 @@ function screenHtml(v) {
 
 function buyHtml(v) {
   const b = v.buy_now;
-  if (!b) return `<h2>What to buy</h2><p class="dim">${v.thinking ? "Working out your build for this game. This takes a few seconds." : "No plan yet."}</p>`;
+  if (!b) return `<h2>What to buy</h2><p class="dim">${v.thinking || v.loading_plan ? "Working out your build for this game. This takes a few seconds." : "No plan yet."}</p>`;
   let h = `<h2>${b.shop_open ? "Shop is open: buy these now" : "Buy these the next time you die"}</h2>`;
+  if (v.loading_plan) h += `<p class="warn">This plan is from champion select, made before the enemy team was known. The plan for this enemy team arrives in a few seconds and can name a different first item.</p>`;
   if (b.purchases.length) {
     h += `<ul class="buys">` + b.purchases.map(p =>
       `<li><img src="${itemImg(p.id)}" alt=""><span class="nm">${esc(p.name)}${p.toward !== p.name ? `<small>part of ${esc(p.toward)}</small>` : ""}</span><span class="gold">${num(p.cost)}</span></li>`
@@ -211,8 +213,12 @@ function comboHtml(v) {
 function buildHtml(v) {
   return `<h2>Your build, in order</h2>` + comboHtml(v) + `<ol class="build">` + v.build.map(b =>
     `<li class="${b.status}"><img src="${itemImg(b.id)}" alt=""><span class="nm">${esc(b.name)}<small>${esc(b.why)}</small>${b.in_set === false && b.status !== "done" ? `<small class="gold">Not in your in-game item set. Type its name in the shop search.</small>` : ""}</span><span class="mark">${MARKS[b.status] || ""}</span></li>`
-  ).join("") + `</ol>` + (v.advice.changed ? `<p class="gold">Plan changed: ${esc(v.advice.changed)}</p>` : "");
+  ).join("") + `</ol>` + (v.advice.changed ? `<p class="gold">Plan changed: ${esc(v.advice.changed)}</p>` : "")
+    + (v.advice.dropped || []).map(d => `<p class="warn">The coach's item check took ${esc(d.name)} out of this plan: ${esc(d.why)}.</p>`).join("")
+    + (v.advice.departures || []).map(d => `<p class="dim">${esc(STEP[d.step] || "Changed from the usual build")}: ${d.coach ? `${esc(d.coach)} instead of ${esc(d.field)}` : `no ${esc(d.field)}`}. ${esc(d.why)}</p>`).join("");
 }
+// Where the plan left the field's usual build, by the step that moved it (aramcoach/field.py).
+const STEP = {team: "Changed for these teams", augment: "Changed for your augments", owned: "Kept what you own"};
 
 // The plan asks for at most three instructions. The slice keeps the card to three if a plan sends more.
 function playHtml(v) {

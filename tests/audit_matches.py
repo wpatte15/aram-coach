@@ -97,7 +97,8 @@ def estimate_error(sd, folder: Path, truth: float):
         state = coach.state
         if state is None or state.get("me") is None or not state["enemies"] or not (state["me"].get("stats") or {}).get("armor"):
             continue
-        found = threats.mix(sd, state, advisor._frontline(sd, state["me"]))
+        # The estimate itself, without the correction from the player's record: that record is made of these matches.
+        found = threats.mix(sd, state, advisor._frontline(sd, state["me"]), learn=False)
         total, weight = total + state["me"]["level"] * found["share"], weight + state["me"]["level"]
     return None if not weight else total / weight - truth
 
@@ -148,7 +149,7 @@ def free_audit(sd, game: str, events: list, typed: list, follow: Counter) -> lis
         error = estimate_error(sd, folder, ph / (ph + ma))
         if error is not None:
             flags.append(f"damage estimate off by {100 * error:+.0f} points (measured {100 * ph / (ph + ma):.0f}% physical)"
-                         + (" <<< beyond the stated worst case" if abs(error) > 0.18 else ""))
+                         + (" <<< beyond the stated worst case" if abs(error) > 0.29 else ""))
     # picks followed
     for e in events:
         if e["event"] == "offer_closed" and e.get("pick") and not _follow_up(e["pick"]) and len(e.get("offered") or []) == 3:

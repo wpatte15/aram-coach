@@ -13,7 +13,7 @@ import time
 
 import json
 
-from . import advisor, augtext, champfit, config, itemset, lcu, live, research
+from . import advisor, augtext, champfit, config, field, itemset, lcu, live, research
 from .log import log
 
 ARAM_MAP = 12
@@ -150,6 +150,8 @@ class Pregame:
                                    queue.get("description") or live.MODE_LABELS.get(queue.get("mode"), "ARAM"))
         state["focus"] = (self.coach.debrief or {}).get("focus_next_game")
         self.coach.set_pregame_info({"champion": name, "champ_id": champ_id, "status": "planning"})
+        # The field's page for this champion, when the saved one is older than a day: about a second, once a day.
+        field.refresh([champ_id], wait=True)
         if enemies_known:
             # The champion is final on the loading screen. In champion select it can still change through
             # rerolls and swaps, and a playbook for a champion given away would be paid for and not used.
@@ -178,7 +180,7 @@ class Pregame:
             self._set_for = mine if written else None
             self.coach.set_item_set(champ_id, item_set)
             log("item_set", champion=champ_id, title=advice.get("title"), path=str(written) if written else None)
-        self.coach.set_pregame(champ_id, advice, enemies_known, meta.get("cost") or 0.0)
+        self.coach.set_pregame(champ_id, advice, enemies_known, meta.get("cost") or 0.0, meta)
         info = {"champion": name, "champ_id": champ_id, "status": "ready", "headline": advice["headline"],
                 "build": [b["name"] for b in advice["build_order"]], "enemies_known": enemies_known}
         if written:

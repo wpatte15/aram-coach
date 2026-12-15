@@ -101,6 +101,8 @@ def main():
             print(f"      next: {advice['build_order'][0]['why'][:260] if advice['build_order'] else ''}")
             if advice.get("changed"):
                 print(f"      changed: {advice['changed'][:260]}")
+            for d in advice.get("departures") or []:
+                print(f"      departure ({d.get('step') or '?'}): {d['field']} -> {d['coach'] or '(nothing)'}: {d['why']}")
             entry = totals.setdefault(label, {"wait": [], "cost": [], "calls": 0, "plans": 0, "called": 0})
             entry["wait"].append(meta["latency"])
             entry["cost"].append(meta["cost"] or 0)

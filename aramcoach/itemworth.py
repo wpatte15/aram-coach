@@ -30,6 +30,7 @@ Thornmail's cut to enemy healing, and anything behind an item's button.
 from __future__ import annotations
 
 FIGHT_SECONDS = 12.0      # how long the player now lasts under attack; sets how hard the enemy is taken to hit
+START_LEVEL = 3           # the level every champion has when a match on this map begins
 FAR, NEAR = 3, 2          # enemy champions within 650 units (Unending Despair) and within 325 (Sunfire Aegis)
 ATTACKS = 0.7             # basic attacks a second landing on the player, per enemy who fights with attacks
 ATTACK_PART = 0.7         # share of an attacker's physical damage that is basic attacks
@@ -56,22 +57,37 @@ EFFECTS = {
 
 
 def fight(sd, state: dict, share: float) -> dict | None:
-    """The fight the player is in, from the match: None without the player's real stats.
+    """The fight the player is in, from the match. None before any enemy is known.
 
     share: the physical share of the damage that gets through to the player (threats.mix).
     Returns the numbers the formulas need: the player's health and resistances and how much of
     each is bonus, the physical part of the damage aimed at them, the enemies in reach, how
     many fight with attacks and how much of their damage is critical strikes, the enemies'
     magic resist and armor, and `pressure`, the damage a second aimed at the player.
+
+    On the loading screen the game has not reported the player's stats yet. The fight is then
+    worked out from the champion's own stats at START_LEVEL plus the items held, which is what
+    the player has when the match begins, and `assumed` is true. Before this, the plan in front
+    of the player at spawn had no figures: in four of seven matches the first plan made with
+    them, 19 seconds in, named a different first item, after the player had already shopped.
     """
-    from .live import estimate_stats                 # imported here: live reads the game, this module only computes
+    from .live import estimate_stats, reported       # imported here: live reads the game, this module only computes
     from .threats import physical_share
     me = state.get("me") or {}
     stats = me.get("stats") or {}
+    base = (sd.champions.get(me.get("champ_id")) or {}).get("base")
+    level = me.get("level") or 1
     health, armor, resist = stats.get("maxHealth"), stats.get("armor"), stats.get("magicResist")
-    if not health or armor is None or resist is None or not state.get("enemies"):
+    assumed = not reported(me) or armor is None or resist is None
+    if assumed:
+        level = max(level, START_LEVEL)
+        own = estimate_stats(base, level, me.get("items") or [], sd) if state.get("enemies") else None
+        if not own:
+            return None
+        health, armor, resist = own["health"], own["armor"], own["magic resist"]
+    if not state.get("enemies"):
         return None
-    alone = estimate_stats((sd.champions.get(me.get("champ_id")) or {}).get("base"), me.get("level") or 1, [], sd) or {}
+    alone = estimate_stats(base, level, [], sd) or {}
     a, m = 100 / (100 + armor), 100 / (100 + resist)
     aimed = share * m / (a * (1 - share) + share * m)          # physical part before the player's resistances
     enemies = state["enemies"]
@@ -95,6 +111,7 @@ def fight(sd, state: dict, share: float) -> dict | None:
         "crit_part": ATTACK_PART * (sum(crit) / len(crit)) if crit else 0.0,
         "enemy_resist": max(30.0, mean("magic resist", 50)), "enemy_armor": max(30.0, mean("armor", 60)),
         "pressure": health / (FIGHT_SECONDS * (aimed * a + (1 - aimed) * m)),
+        "assumed": assumed, "level": level,
     }
 
 

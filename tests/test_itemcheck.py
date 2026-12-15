@@ -9,6 +9,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from aramcoach import advisor, config, itemcheck  # noqa: E402
 from aramcoach.static_data import StaticData, item_text, split_effects  # noqa: E402
+config.CAPTURE_DIR = Path(__import__("tempfile").mkdtemp(prefix="aramcoach-test-"))    # no real matches: the estimate's own record starts empty (threats.learned)
 
 LOCKET = ("<mainText><stats><attention>200</attention> Health<br><attention>30</attention> Armor</stats><br><br>"
           "<active>Devotion</active><br>Grant nearby allies a <shield>290 - 360 Shield</shield>.</mainText>")

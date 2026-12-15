@@ -6,7 +6,7 @@ import threading
 import time
 from collections import deque
 
-from . import advisor, champfit, config, deaths, itemset, lcu, live, ocr, postgame, research, screen, shop
+from . import advisor, champfit, config, deaths, field, itemset, lcu, live, ocr, postgame, research, screen, shop, threats
 from .log import log
 
 
@@ -42,6 +42,7 @@ class Coach:
         self._loading_plan_at = 0.0      # when a loading-screen plan was requested and is not back yet
         self.item_set = None             # the in-game item set written in champion select: {champ_id, ids}
         self.debrief = self._load_last_debrief()   # review of the most recent finished match
+        self._review_until = 0.0         # until when a review of the last match may still be in the making
         self._reader = None              # reads augment offers off the screen; built on first use
         self._reset_game()
 
@@ -64,6 +65,7 @@ class Coach:
         self._death_trigger = ""
         self.deaths = []                 # the player's deaths this game, as measured by deaths.record
         self._health = deque(maxlen=40)  # (game time, share of health left) for the last seconds alive
+        self._estimate = [0.0, 0.0, -100.0]   # the damage estimate over the match: sum, weight, game time last taken
         self._death_shot_at = 0.0        # when to save a picture of the screen after a death; 0 when none is due
         self._hover_misses = 0
         self._start_misses = 0
@@ -97,8 +99,22 @@ class Coach:
         except (ValueError, OSError):
             return None
 
+    def busy(self) -> str:
+        """Why this coach should not be stopped right now, in a few words, or "" when it is idle.
+
+        A newly started coach asks this before it takes over (see __main__.make_way): stopping
+        the old one mid-match loses what it knows about the match, and stopping it in the minute
+        after a match loses the review it is writing.
+        """
+        if self.status in ("live", "loading"):
+            return "a match is running"
+        if time.time() < self._review_until:
+            return "the review of the last match is being written"
+        return ""
+
     def set_debrief(self, review: dict, cost: float):
         with self.lock:
+            self._review_until = 0.0
             self.debrief = review
             self.pre_cost += cost
             self.pre_calls += 1
@@ -131,8 +147,12 @@ class Coach:
         with self.lock:
             self._loading_plan_at = self._awaiting_loading = 0.0
 
-    def set_pregame(self, champ_id: str, advice: dict, enemies_known: bool, cost: float):
-        """Take a plan made before the match. Returns how it was used: "stored", "live" or "late"."""
+    def set_pregame(self, champ_id: str, advice: dict, enemies_known: bool, cost: float, meta: dict | None = None):
+        """Take a plan made before the match. Returns how it was used: "stored", "live" or "late".
+
+        meta: what the request cost in time and which calculations it ran, for the log.
+        """
+        meta = meta or {}
         with self.lock:
             if enemies_known:
                 self._loading_plan_at = 0.0
@@ -165,7 +185,9 @@ class Coach:
                 used = "late"
             log("pregame_plan", champion=champ_id, enemies_known=enemies_known, cost=cost, used=used,
                 build=[b["name"] for b in advice["build_order"]], whys=[b["why"] for b in advice["build_order"]],
-                dropped=[d["name"] for d in advice.get("dropped") or []])
+                dropped=[d["name"] for d in advice.get("dropped") or []], departures=advice.get("departures"),
+                latency=meta.get("latency"), turns=meta.get("turns"), tool_calls=meta.get("tool_calls"),
+                stale_code=bool(config.code_changed()))
             return used
 
     def pregame_summary(self, champ_id: str) -> str:
@@ -241,8 +263,23 @@ class Coach:
                 if len(self.deaths) <= 8:
                     self._death_shot_at = time.time() + 3.0
             state["deaths"] = self._death_summary(state)
+            self._note_estimate(state)
             self._capture(raw, state, force=new_game or died)
             self._check_triggers(state, died)
+
+    def _note_estimate(self, state):
+        """Keep the damage estimate as it stands every ten seconds, for the estimate's own record after the match.
+
+        The post-game record measures what the estimate guessed. Comparing the two, match after match, is how
+        the estimate corrects itself for a champion it keeps misreading (see threats.learned). What is kept is
+        the estimate before that correction, weighted by level as tests/audit_matches.py weights it.
+        """
+        me = state["me"]
+        if me is None or not state["enemies"] or not live.reported(me) or state["time"] - self._estimate[2] < 10:
+            return
+        found = threats.mix(self.sd, state, advisor._frontline(self.sd, me), learn=False)
+        if found:
+            self._estimate = [self._estimate[0] + me["level"] * found["raw"], self._estimate[1] + me["level"], state["time"]]
 
     def _death_summary(self, state):
         """Breakdown of the player's deaths so far, or None. Call with the lock held."""
@@ -262,6 +299,7 @@ class Coach:
             deaths=died and died["line"])
         if self.source.capture and self.lcu_game_id:
             folder = config.CAPTURE_DIR / self.game_id
+            self._review_until = time.time() + 180       # the review takes about a minute; see busy()
             threading.Thread(target=postgame.run, name="postgame", daemon=True,
                              args=(self, self.sd, folder, self.lcu_game_id, self._plan_summary(), died,
                                    self._match_record())).start()
@@ -274,10 +312,13 @@ class Coach:
         me = state["me"]
         if me and me["champ_id"]:
             research.ensure(self.sd, me["champ_id"])     # this champion's playbook, if the loading screen did not start it
+            field.refresh([me["champ_id"]])            # the field's page, in the background, if none is fresh
         fresh = pregame and time.time() - pregame["at"] < 900
         adopted = bool(fresh and me and pregame["champ_id"] == me["champ_id"])
         log("game_start", game=self.game_id, champion=me and me["champion"], mode=state["mode"],
             allies=len(state["allies"]), enemies=len(state["enemies"]), game_time=int(state["time"]),
+            # True when this match is being played on code older than the files on disk (see config.code_changed).
+            stale_code=bool(config.code_changed()),
             pregame_plan=("full" if pregame["enemies_known"] else "champion select") if adopted else None)
         if time.time() - self._loading_plan_at < 45:
             self._awaiting_loading = time.time()     # the loading-screen plan is still being written: wait for it
@@ -427,17 +468,22 @@ class Coach:
                 failure = None
             except Exception as exc:
                 advice, meta, failure = None, {}, str(exc)
+                unreadable = getattr(exc, "detail", None)     # the start of an answer that was not a plan
+            else:
+                unreadable = None
             with self.lock:
                 if game_id != self.game_id:
                     continue                 # the game ended while Claude was answering
                 self.thinking = False
                 log("plan", game=game_id, trigger=trigger, game_time=int(state["time"]), ok=bool(advice),
                     latency=meta.get("latency"), cost=meta.get("cost"), output_tokens=meta.get("output_tokens"),
-                    cache_read=meta.get("cached_tokens"), error=failure,
+                    cache_read=meta.get("cached_tokens"), cache_write=meta.get("cache_write_tokens"), error=failure,
+                    unreadable=unreadable, stale_code=bool(config.code_changed()),
                     build=[b["name"] for b in advice["build_order"]] if advice else None,
                     # The reason given for each item, and any item the item checks removed (see itemcheck).
                     whys=[b["why"] for b in advice["build_order"]] if advice else None,
                     dropped=[d["name"] for d in advice.get("dropped") or []] if advice else None,
+                    departures=advice.get("departures") if advice else None,     # from the field's core (field.py)
                     # What the plan said it changed, and what the coach held it to (see advisor.steady).
                     changed=advice.get("changed") if advice else None, kept=advice.get("kept") if advice else None,
                     # The build the plan asked for and its reason, when the coach showed a different one.
@@ -481,6 +527,7 @@ class Coach:
         self.plans.append({"time": int(game_time), "trigger": trigger, "changed": advice.get("changed") or "",
                            "build": [b["name"] for b in advice["build_order"]],
                            "dropped": [d["name"] for d in advice.get("dropped") or []],
+                           "departures": advice.get("departures") or [],
                            "proposed": advice.get("proposed"), "proposed_change": advice.get("proposed_change") or ""})
 
     def _match_record(self) -> dict:
@@ -500,6 +547,8 @@ class Coach:
                             "verdict": deaths.words(d["kind"])} for d in rows],
             "focus": (self.debrief or {}).get("focus_next_game") or "",
             "told": list(self.told),
+            # The physical share the damage estimate gave over the match, for its own record (see _note_estimate).
+            "estimate": self._estimate[0] / self._estimate[1] if self._estimate[1] else None,
         }
 
     def _spent(self, meta: dict):
@@ -520,7 +569,8 @@ class Coach:
             state, game_id = self.state, self.game_id
             if state is None or state["me"] is None:
                 return "No game is running, so there is nothing to answer about yet."
-            self.told.append({"time": int(state["time"]), "text": " ".join(question.split())[:300]})
+            said = {"time": int(state["time"]), "text": " ".join(question.split())[:300]}
+            self.told.append(said)
             state["told"] = list(self.told)
             previous = self._plan_summary()
         text, meta = advisor.answer_question(self.sd, state, previous, question)
@@ -528,6 +578,10 @@ class Coach:
             cost=meta.get("cost"), answer=text)
         with self.lock:
             self._spent(meta)
+            # The plan that follows is a separate request. It is shown the answer, so that the build on the panel
+            # matches what the player was just told: made again from one recorded moment, an answer said Thornmail
+            # stays ahead of Force of Nature and the plan after it swapped them.
+            said["answer"] = " ".join(text.split())[:600]
             if game_id == self.game_id:
                 self.request(f"the player typed: {' '.join(question.split())[:120]}", urgent=True)
         return text
@@ -762,8 +816,13 @@ class Coach:
             if by_picture:
                 seen, meta = advisor.read_screen(self.sd, state, previous, screen.to_jpeg(shot), names)
                 on_offer = {ocr.fold(n): n for n in names}
-                result = {"pick": on_offer.get(ocr.fold(seen["pick"]), seen["pick"]), "why": seen["why"],
-                          "reroll": "", "note": seen["note"]}
+                pick = on_offer.get(ocr.fold(seen["pick"]), seen["pick"])
+                if not pick:
+                    # Two of ten shard reads in one match came back with no pick and the answer in the reason
+                    # ("Take the Attack Speed Shard: ..."), so the panel showed no card as the pick.
+                    named = [n for n in names if n.lower() in (seen["why"] or "").lower()]
+                    pick = named[0] if len(named) == 1 else ""
+                result = {"pick": pick, "why": seen["why"], "reroll": "", "note": seen["note"]}
                 if seen["offered"]:
                     result["offered"] = [{"name": o["name"], "tier": "", "summary": o["summary"]} for o in seen["offered"]]
             else:
@@ -1020,7 +1079,16 @@ class Coach:
             view = {"status": self.status, "thinking": self.thinking, "error": self.error or self.poll_error,
                     "version": self.sd.version, "hotkey": config.HOTKEY,
                     "model": config.MODEL + (" fast mode" if billed and config.SPEED == "fast" else ""),
-                    "spend": {"billed": billed, "cost": round(self.game_cost, 2), "calls": self.game_calls}}
+                    "spend": {"billed": billed, "cost": round(self.game_cost, 2), "calls": self.game_calls},
+                    "busy": self.busy(), "started": time.strftime("%Y-%m-%d %H:%M", time.localtime(config.STARTED))}
+            changed = config.code_changed()
+            if changed:
+                # Shown in the panel's error line. The player twice played a night of matches on a coach that had
+                # been started before a fix, believing the fix was running.
+                view["stale"] = time.strftime("%H:%M", time.localtime(changed))
+                view["error"] = view["error"] or (
+                    f"The coach's files changed at {view['stale']}, after this coach was started. It is still running "
+                    f"the older version. Close it and run start.bat again.")
             state = self.state
             if self.status != "live" or state is None:
                 view["pregame"] = self.pregame_info
@@ -1045,6 +1113,11 @@ class Coach:
                 return view
             view["me"] = {**self._lite(me), "gold": me["gold"], "respawn": me["respawn"]}
             view["deaths"] = state.get("deaths")
+            # The match began before the loading-screen plan came back, so the plan on the panel is the one from champion
+            # select, made without the enemy team. In 45 recorded matches the request was sent 6 to 13 seconds before the
+            # match began in most, and a plan with calculations takes about 15.
+            view["loading_plan"] = bool(not self._have_live_plan and self._awaiting_loading
+                                        and time.time() - self._awaiting_loading < 30)
             if not self.advice:
                 return view
 
@@ -1063,6 +1136,11 @@ class Coach:
                              for b, s in zip(advice["build_order"], buy["statuses"])]
             view["advice"] = {k: advice.get(k) for k in
                               ("headline", "next_item_why", "how_to_play", "scaling", "skill_order", "changed")}
+            # What the coach's own checks took out of the plan, and why. Without this the panel once read "Hollow
+            # Radiance moved to second as you asked" above a build that a check had taken Hollow Radiance out of.
+            view["advice"]["dropped"] = [{"name": d["name"], "why": d["why"]} for d in advice.get("dropped") or []]
+            # Where the plan leaves the field's core, and why (field.py).
+            view["advice"]["departures"] = list(advice.get("departures") or [])
             meta = self.advice_meta
             view["meta"] = {"trigger": meta.get("trigger"), "age": int(time.time() - meta.get("at", time.time())),
                             "latency": meta.get("latency"), "game_time": int(meta.get("game_time", 0)),

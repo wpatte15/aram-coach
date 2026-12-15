@@ -97,6 +97,16 @@ _ITEM_PERCENT = {"Life Steal%": "life steal %", "Omnivamp%": "omnivamp %",
                  "Heal and Shield Power%": "heal and shield power %"}
 
 
+def reported(me: dict | None) -> bool:
+    """Whether the game has reported the player's stats yet.
+
+    On the loading screen there are none. In the first snapshot of a match they are placeholders:
+    level 1, the champion's level-1 health, and 0 armor and 0 magic resist, which no champion has.
+    """
+    stats = (me or {}).get("stats") or {}
+    return bool(stats.get("maxHealth") and (stats.get("armor") or stats.get("magicResist")))
+
+
 def estimate_stats(base: dict, level: int, items: list, sd):
     """Estimate a player's stats from champion base stats, level, and item stat lines.
 

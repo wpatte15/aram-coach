@@ -16,8 +16,33 @@ class Augment(BaseModel):
     name: str
 
 
-def create_app(coach) -> FastAPI:
+class Stop(BaseModel):
+    token: str = ""
+
+
+def stop_request(coach, token: str, expected: str, stop) -> dict:
+    """Answer a newly started coach that asks this one to stop. Returns {ok, why}.
+
+    token: what the caller sent. expected: the token this coach wrote to config.RUN_FILE when it
+    started, so only a program that can read that file on this machine can stop it. The panel is
+    also reached from other devices, and a request from there must not be able to. stop: called
+    to end this process when the answer is yes. A coach that is busy (see Coach.busy) says no.
+    """
+    if not expected or token != expected:
+        return {"ok": False, "why": "the token does not match"}
+    busy = coach.busy()
+    if busy:
+        return {"ok": False, "why": busy}
+    stop()
+    return {"ok": True, "why": ""}
+
+
+def create_app(coach, token: str = "", stop=None) -> FastAPI:
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
+
+    @app.post("/api/shutdown")
+    def shutdown(body: Stop):
+        return stop_request(coach, body.token, token, stop or (lambda: None))
 
     @app.get("/")
     def index():

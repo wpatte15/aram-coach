@@ -5,6 +5,7 @@ project folder (one NAME=value per line).
 """
 import os
 import re
+import time
 from pathlib import Path
 
 PKG_DIR = Path(__file__).resolve().parent
@@ -67,6 +68,31 @@ def presses_item_buttons() -> bool:
 
 WEB_DIR = PKG_DIR / "web"
 
+# The coach reads its code and its settings once, when it starts. For two nights the player ran matches on a coach
+# started before a fix was written: once it was never restarted, and once start.bat was run again while the old
+# coach still held the panel's port, so the new one quit unseen and the old one played on. STARTED and RUN_FILE
+# let a coach notice the first case and a newly started coach deal with the second (see __main__.make_way).
+STARTED = time.time()
+RUN_FILE = CACHE_DIR / "running.json"    # the coach now running: {pid, port, started, token}; the token lets a newer one stop it
+_changed = [0.0, None]                   # when the files were last looked at, and what was found
+
+
+def code_changed():
+    """When the coach's code or settings on disk last changed, if that was after this process started. Else None.
+
+    Looks at the package's Python files and at `.env`, at most once every ten seconds. The panel page is
+    read from disk on every request, so a change to it needs no restart and is not counted.
+    """
+    if time.time() - _changed[0] > 10:
+        newest = 0.0
+        for path in list(PKG_DIR.glob("*.py")) + [ROOT / ".env"]:
+            try:
+                newest = max(newest, path.stat().st_mtime)
+            except OSError:
+                pass
+        _changed[:] = [time.time(), newest if newest > STARTED + 2 else None]
+    return _changed[1]
+
 # The game serves this on loopback only while a match is running.
 LIVE_URL = "https://127.0.0.1:2999/liveclientdata/allgamedata"
 
@@ -109,6 +135,9 @@ PLAN_VOTES = max(1, int(_setting("ARAMCOACH_PLAN_VOTES", "1")))
 # answer from Claude. Off unless switched on, like everything that can change a plan: see the README for what
 # the replays over recorded matches showed.
 TOOLS = _setting("ARAMCOACH_TOOLS", "0").lower()
+# What players of the champion build in this mode, from arammayhem.com (see field.py): the plan starts from the
+# field's core and states every departure. The player chose this on 2026-11-28; off until a replay has checked it.
+FIELD = _setting("ARAMCOACH_FIELD", "0") != "0"
 # The post-game review is not read on a death timer, so it reasons at a higher effort.
 DEBRIEF_EFFORT = _setting("ARAMCOACH_DEBRIEF_EFFORT", "high")
 # "fast" runs the same model at higher output speed for twice the price (API backend only).

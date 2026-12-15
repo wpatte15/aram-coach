@@ -20,6 +20,10 @@ import time
 from . import calc, itemworth, threats
 
 ROUNDS = 2                # rounds of calls Claude may make before it must answer
+# How far the survival figures are also worked out to either side of the estimated physical share of the damage.
+# The estimate was off by more than 12 points in 8 of 49 recorded matches and by 20 on a Braum, whose build then took
+# Force of Nature where the measured split put Randuin's Omen nine points ahead of it.
+SPLIT_DOUBT = 0.15
 
 # Added to a plan request that sets the build (see advisor.sets_the_build). The first wording said to use the
 # calculations "when two or more candidates are close" and to answer without them otherwise. Offered that, Claude
@@ -42,9 +46,23 @@ PLAN_NOTE = (
     "an effect of the champion's own kit can still decide a close call.",
     "  - An augment or a combination that needs a particular item still comes first, and the player's instructions above "
     "hold whatever a number says.",
+    # In 32 recorded matches before the calculations, boots were never bought after minute 12 (median 5.5). In the
+    # first 15 with them it happened twice: 15:30 on a Blitzcrank and 14:22 on a Garen, each time behind items a
+    # calculation had put a number on.
+    "  - No calculation can value movement speed, so boots lose every comparison they are put in. Do not move boots "
+    "later in the build because of a calculation: leave them where the plan in force has them.",
     "  - Then answer with the plan JSON exactly as always. `next_item_why` and `changed` may give a number from a result in "
     "plain words. Do not mention the calculations themselves.",
 )
+
+# Added after PLAN_NOTE when the plan is made on the loading screen, where the game has reported no stats yet.
+LOADING_NOTE = (
+    f"  - The match has not loaded, so there are no real stats yet. Every calculation starts from the champion's own stats "
+    f"at level {itemworth.START_LEVEL} with no items and no augments, which is what the player has when the match begins. "
+    f"This plan is what they shop from at the start, so work out the first item above all. Pass `level` (for example 11) "
+    f"to compare finished builds at the level they would be finished.",
+)
+
 
 def kit_rules(sd, champ_id) -> list:
     """Lines for a plan request: the sentences of the player's kit that say how an item stat changes an ability.
@@ -110,7 +128,8 @@ DEFINITIONS = [
             "together, with the items' effects counted and feeding each other (Unending Despair's heal from the health "
             "the others give, Jak'Sho on their resistances, Kaenic Rookern's shield). Call it when you are choosing "
             "between defensive items or sets of them for a champion that stands in front. The figures in the request "
-            "cover single items only."),
+            "cover single items only. It cannot value an item's damage or boots, so do not use it to decide between a "
+            "damage item and a defensive one: compare the damage items with attack_damage or ability_damage."),
         "input_schema": {"type": "object", "properties": {"builds": _BUILDS}, "required": ["builds"]},
     },
     {
@@ -254,12 +273,31 @@ class Toolbox:
             line += f", dead after {a['kills_in']:.1f}s" if a["kills_in"] is not None else ""
             if a["others"] >= 1:
                 line += f" | each enemy beside it takes {a['others']:.0f}"
+            # On two recorded loading screens this calculation put Yun Tal Wildarrows first on its full chance, which the
+            # item does not have when bought.
+            if s["crit_as_bought"] is not None:
+                bare = calc.attacks({**s, "crit": s["crit_as_bought"]}, t)
+                line += (f" | Yun Tal Wildarrows is counted at its full 25% critical strike chance, which takes "
+                         f"{63 if s['melee'] else 125} attacks to build; as bought it gives none: {bare['dealt']:.0f} over the "
+                         f"{calc.ATTACK_SECONDS:g} seconds{_change(bare['dealt'], reference['dealt'])}")
             out.append(line)
         if counted:
-            out.append("Item effects counted: " + ", ".join(counted) + ". Effects that build up start empty, and an effect "
-                       f"that needs an ability cast first is counted once every {calc.SPELLBLADE_EVERY:g} seconds.")
+            out.append("Item effects counted: " + ", ".join(counted) + ". Other effects that build up start empty, and an "
+                       f"effect that needs an ability cast first is counted once every {calc.SPELLBLADE_EVERY:g} seconds.")
+        # In a replayed Nocturne plan this calculation put Blade of The Ruined King at twice Hubris, and the plan took the
+        # field's lethality core out on that figure. Lethality and ability haste pay mostly through abilities, which this
+        # leaves out, and a note in the request did not stop it: the warning belongs beside the numbers.
+        through = [n for _, _, s in rows[1:] for n in s["added"]
+                   if any(k in ((self.sd.find_item(n) or {}).get("stats") or {}) for k in ("Lethality", "Ability Haste"))]
+        if through:
+            out.append(f"{', '.join(dict.fromkeys(through))}: lethality and ability haste also strengthen the champion's "
+                       f"abilities and shorten their cooldowns, which this calculation leaves out, so these rows understate "
+                       f"them. Do not take such an item out on these figures; compare it with ability_damage or evaluate, "
+                       f"which count abilities.")
         out += self._footer(rows, calc.ATTACKS_LEFT_OUT, "the champion's own abilities and passives beyond what its stats "
-                            "show now, augments beyond the stats they give, life steal, and the range or safety an item gives")
+                            "show now, augments beyond the stats they give, life steal, the health, armor and magic resist an "
+                            "item gives (a damage item with them can lose here and still be the better buy), and the range "
+                            "or safety an item gives")
         return "\n".join(out)
 
     def _ability_damage(self, args: dict) -> str:
@@ -324,33 +362,57 @@ class Toolbox:
         f = itemworth.fight(self.sd, self.state, self.share) if self.share is not None else None
         if f is None:
             raise BadInput("This needs the player's stats from a running match and at least one known enemy. Not available now.")
+        # The same fight with the damage more physical, and more magic, than the estimate says (see SPLIT_DOUBT).
+        harder = itemworth.fight(self.sd, self.state, min(0.97, self.share + SPLIT_DOUBT))
+        softer = itemworth.fight(self.sd, self.state, max(0.03, self.share - SPLIT_DOUBT))
         family = calc.catalog_family_for(self.state.get("item_ids") or [])
         found = threats.mix(self.sd, self.state)
         attackers = sum(1 for row in (found or {}).get("rows", []) if row["kind"] == "physical")
-        out = [f"The fight assumed: {f['far']} enemies in reach of effects around you, {attackers} of them fighting with basic "
+        points = round(100 * SPLIT_DOUBT)
+        start = (f"The match has not loaded, so this starts from the champion's own stats at level {f['level']} with the items "
+                 f"held: {f['health']:.0f} health, {f['armor']:.0f} armor, {f['resist']:.0f} magic resist. " if f["assumed"] else "")
+        out = [f"{start}The fight assumed: {f['far']} enemies in reach of effects around you, {attackers} of them fighting with basic "
                f"attacks, and an enemy team that kills you in {itemworth.FIGHT_SECONDS:g} seconds as you stand now. "
-               f"{100 * f['aimed']:.0f}% of the damage aimed at you is physical."]
-        unknown = []
-        for index, build in enumerate([b for b in builds if b][:calc.MAX_BUILDS]):
+               f"{100 * f['aimed']:.0f}% of the damage aimed at you is physical. That split is an estimate: in recorded matches "
+               f"it was off by 8 points on average and by up to 29. So each row also gives the figure with the damage "
+               f"{points} points more physical and {points} points more magic than estimated. Where two rows change places "
+               f"between those figures, this calculation does not settle the choice between them: prefer the set that holds up "
+               f"both ways, or one resistance of each kind."]
+        unknown, boots, letter = [], [], 0
+        for build in [b for b in builds if b][:calc.MAX_BUILDS]:
             items = []
             for name in build[:8]:
                 item = calc.find_item(self.sd, name, family)
                 if item is None:
                     unknown.append(name)
+                elif "Boots" in item["tags"]:
+                    boots += [item["name"]] if item["name"] not in boots else []
                 elif item["name"] not in f["owned"] and item not in items:
                     items.append(item)
             if not items:
                 continue
-            r = itemworth.together(items, f)
-            line = (f"  {'ABCD'[index]} = now + {', '.join(r['names'])} ({r['gold']} gold): you last {100 * r['gain']:+.0f}% longer "
-                    f"({r['lasts']:.1f}s), {1000 * 100 * r['gain'] / max(1, r['gold']):.0f}% per 1000 gold")
+            r, more_physical, more_magic = (itemworth.together(items, each) for each in (f, harder, softer))
+            line = (f"  {'ABCD'[letter]} = now + {', '.join(r['names'])} ({r['gold']} gold): you last {100 * r['gain']:+.0f}% longer "
+                    f"({r['lasts']:.1f}s), {1000 * 100 * r['gain'] / max(1, r['gold']):.0f}% per 1000 gold | "
+                    f"{100 * more_physical['gain']:+.0f}% if more physical, {100 * more_magic['gain']:+.0f}% if more magic")
+            letter += 1
             if r["counted"]:
                 line += f" | counted: {r['counted']}"
             if r["dealt"] >= 100:
                 line += f" | the effects deal about {round(r['dealt'] / 50) * 50} in the fight"
+            # On a recorded Volibear loading screen this calculation was given Trinity Force beside Unending Despair,
+            # and the plan put Unending Despair first: an item bought for its damage loses any survival comparison.
+            hits = [it["name"] for it in items if any(it["stats"].get(k) for k in threats.PHYSICAL_STATS + threats.MAGIC_STATS)]
+            if hits:
+                line += (f" | {', '.join(hits)} {'is' if len(hits) == 1 else 'are'} bought for damage, which this figure leaves "
+                         f"out: it says nothing about whether to buy {'it' if len(hits) == 1 else 'them'} first")
             out.append(line)
-        if len(out) == 1:
-            raise BadInput("None of those builds holds an item from the catalog that the player does not already own.")
+        if boots:
+            out.append(f"Left out: {', '.join(boots)}. Boots are bought for movement speed, which this calculation cannot value, "
+                       f"so it says nothing about when to buy them. Do not move boots later in the build on the strength of it.")
+        if len(out) == 1 + bool(boots):
+            raise BadInput("None of those builds holds an item this calculation covers that the player does not already own."
+                           + (" Boots are not covered." if boots else ""))
         out.append("Not counted: what an item does for teammates, Thornmail's cut to the healing of enemies who attack you, "
                    "anything behind an item's button, and the damage stats of an item. An item with no note was counted for "
                    "its health, armor and magic resist alone. The order near the top changes with how many enemies stand "

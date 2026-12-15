@@ -145,6 +145,7 @@ def main():
     config.PLAN_VOTES = 1
     config.AUGMENT_TEXT = False                  # this test must not reach the network
     config.RESEARCH = "0"                        # nor use research saved on this machine, nor pay for any
+    config.TOOLS = "0"                           # nor offer calculations because this machine's .env does: the stub cannot call them
     screen.grab = lambda: Image.new("RGB", (640, 360), (40, 60, 90))
     set_file = work / "league" / "Config" / "Global" / "Recommended" / itemset.FILE_NAME
 
@@ -212,7 +213,9 @@ def main():
     assert view["advice"]["headline"] == "Stack armor and outlast Garen."
     assert view["advice"]["how_to_play"] == ["Hook him after his spin ends.", "Stand in front of your carry.",
                                              "Walk away from his spin."], "the panel has room for three instructions"
-    assert set(view["advice"]) == {"headline", "next_item_why", "how_to_play", "scaling", "skill_order", "changed"}
+    assert set(view["advice"]) == {"headline", "next_item_why", "how_to_play", "scaling", "skill_order", "changed", "dropped", "departures"}
+    # What the item checks took out of the plan is shown, with the reason: the stub plan lists an item behind a button.
+    assert [d["name"] for d in view["advice"]["dropped"]] == ["Locket of the Iron Solari"] and "button" in view["advice"]["dropped"][0]["why"]
     assert set(view["advice"]["scaling"]) == {"goal", "combo", "augments_to_look_for"}
     assert view["advice"]["scaling"]["combo"] == {
         "name": "Health wall", "have": ["Heavy Hitter"],
@@ -253,7 +256,12 @@ def main():
     assert died["line"].startswith(f"{died['count']} deaths") and died["last"]
     assert "HOW YOU DIED THIS GAME (measured): " in last_plan_prompt
     assert "items in your in-game item set: " in last_plan_prompt and "Spirit Visage" in last_plan_prompt
-    assert all(b["in_set"] is True for b in coach.view()["build"]), "every item of this plan is in the set"
+    shown = coach.view()["build"]
+    assert all(b["in_set"] is True for b in shown if b["status"] != "done"), "every item of this plan is in the set"
+    # A finished item the player owns is in the build, at the front and marked owned, though the plan did not list it.
+    held = {i["id"] for i in coach.state["me"]["items"]} & {it["id"] for it in sd.catalog("std")}
+    assert held and held <= {b["id"] for b in shown if b["status"] == "done"}, (held, shown)
+    assert len(shown) <= 6
     assert json.loads(set_file.read_text(encoding="utf-8")) == item_set, \
         "the item set must not be rewritten during the match: the game reads it only when the match loads"
     assert "augments seen: Totentanz" in last_plan_prompt, "Garen's spell-slot augment should be detected"
@@ -566,12 +574,14 @@ def main():
     before = len(claude.prompts)
     feed(snapshots[0])                           # the match loads; the plan is not back yet
     assert coach.view()["advice"]["headline"], "the champion-select plan should be on the panel meanwhile"
+    assert coach.view()["loading_plan"], "the panel must say that the plan for this enemy team is still coming"
     time.sleep(1.5)
     feed(snapshots[0])
     assert len(claude.prompts) == before and not coach._have_live_plan, "no second plan while one is in flight"
     claude.gate.set()
     wait_for(lambda: coach._have_live_plan, "the loading-screen plan arriving after the match loaded")
     claude.gate = None
+    assert not coach.view()["loading_plan"]
     assert coach.advice_meta["trigger"] == "made on the loading screen" and len(claude.prompts) == before
     assert "FOCUS FROM THE REVIEW OF THE PLAYER'S LAST GAME: Fight near your turret." in claude.prompts[-1]
 

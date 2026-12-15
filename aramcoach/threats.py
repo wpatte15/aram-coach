@@ -22,6 +22,22 @@ second step the worst miss was 31. The constants were tuned on 34 of those match
 a little worse on new ones. Asked only which kind is the larger, it was right in 18, said
 "a mix" in 24 and was wrong in none.
 
+The next seven matches were worse, as expected of matches the constants had not seen: off by
+11 points on average, by 20 on a Braum and by 21 on a Jinx. Over all 49 that makes 7 points on
+average, more than 12 in 8, and 21 at worst, and those are the figures a plan is now told. The
+Braum faced four mages and one Ashe, and 53% of the damage he took was physical where the
+estimate said 33%: it counts each enemy by item gold and kill credit, and a marksman's steady
+attacks on whoever stands in front are worth more than that. One match is not grounds to tune
+on, so the estimate is unchanged, and the survival calculation (tools.py) now shows each
+figure to either side of the estimated split.
+
+Two more Braum matches missed the same way, by 29 and 24 points, and the plans bought magic
+resist against damage that was 86% and 77% physical. Measured again over 76 matches (42 played
+with the coach, 34 older records): 8 points on average, more than 12 in 17, 29 at worst; on the
+42 alone, 9 on average and more than 12 in 13. Those are the figures a plan is told now. The
+estimate also keeps its own record per champion and corrects itself where a champion's misses
+all go one way (see `learned`).
+
 The estimate is information for the plan, not a rule. It exists so that a defensive item,
 when the build takes one, is of the right kind: one real match moved a magic resist item up
 against a physical attacker, and another stacked 8,500 health on a tank with no armor against
@@ -51,6 +67,11 @@ holds an item that cuts healing, which is a fact.
 """
 from __future__ import annotations
 
+import json
+import threading
+
+from . import config
+
 PHYSICAL_STATS = ("Attack Damage", "Critical Strike Chance%", "Attack Speed%", "Lethality", "Armor Penetration%",
                   "Life Steal%")
 MAGIC_STATS = ("Ability Power", "Magic Penetration", "Magic Penetration%")
@@ -60,6 +81,62 @@ ONE_SIDED = 0.6           # physical share at or above which the damage counts a
 FRONTLINE_BIAS = 0.07     # front-line champions took this much more physical damage than the estimate said
 KILL, ASSIST = 3, 1       # weight of a killing blow and of an assist when crediting the player's deaths
 RESIST, HEALTH = 40, 300  # what an item needs to count as defense against the damage
+# The estimate's own record: what it said in each finished match against what the post-game record measured.
+# A champion's record corrects the estimate once at least LEARN_MATCHES matches each missed by LEARN_MISS or more
+# in the same direction. MODEL marks which version of the estimate a row was made by; raise it when the
+# estimate itself changes, and rows from the older version stop counting.
+MODEL = 1
+LEARN_MATCHES, LEARN_MISS = 2, 0.10
+_record_lock = threading.Lock()
+
+
+def record_file():
+    """Kept beside the recorded matches it is made from. A test or a replay that points the captures at a
+    temporary folder therefore starts with an empty record and cannot write into the player's own."""
+    return config.CAPTURE_DIR / "estimate_record.json"
+
+
+def _record() -> dict:
+    try:
+        data = json.loads(record_file().read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    rows = data.get("matches") if isinstance(data, dict) and data.get("model") == MODEL else None
+    return rows if isinstance(rows, dict) else {}
+
+
+def remember(game: str, champ_id: str, estimate: float, measured: float):
+    """Keep one finished match: the physical share the estimate gave over the match, uncorrected, and the measured one."""
+    with _record_lock:
+        rows = _record()
+        rows[str(game)] = {"champ_id": champ_id, "estimate": round(float(estimate), 4), "measured": round(float(measured), 4)}
+        record_file().parent.mkdir(parents=True, exist_ok=True)
+        record_file().write_text(json.dumps({"model": MODEL, "matches": rows}, indent=1), encoding="utf-8")
+
+
+def learned(champ_id) -> tuple:
+    """What the player's own matches on this champion say about the estimate: (shift, misses).
+
+    `shift` is added to the estimated physical share, and is 0 unless the record is one-sided. `misses` are the
+    errors of the matches it rests on, estimate minus measured, oldest first.
+
+    The estimate reads the enemy team, and for one champion that was not enough three matches running: a Braum
+    took 53%, 86% and 77% of his damage as physical where it said 33%, 57% and 53%. He stands in front with a
+    shield that catches the attacks aimed at his team, and nothing in the enemies' items says so. On the second
+    of those the plan bought Kaenic Rookern third against 13% magic damage, and on the third it changed boots to
+    Mercury's Treads at 4:44 "because most damage hitting you is now magic".
+
+    The correction is the mean miss, scaled by n / (n + 1) so that two matches move it less than five. It needs
+    every match on the champion to have missed the same way by LEARN_MISS or more: a champion whose misses go
+    both ways gets none. Checked over 44 recorded matches by leaving each match out and correcting it from the
+    earlier ones: it applies once, to the third Braum match, whose miss goes from 24 points to 8.
+    """
+    rows = [r for _, r in sorted(_record().items()) if r.get("champ_id") == champ_id]
+    misses = [r["estimate"] - r["measured"] for r in rows]
+    one_sided = len(misses) >= LEARN_MATCHES and (all(m >= LEARN_MISS for m in misses) or all(m <= -LEARN_MISS for m in misses))
+    if not one_sided:
+        return 0.0, []
+    return -sum(misses) / len(misses) * len(misses) / (len(misses) + 1), misses
 
 FRAGILE_NOTE = (
     "  This champion is in the match to deal damage or to back up teammates, not to stand in front, and it stays fragile "
@@ -69,6 +146,47 @@ FRAGILE_NOTE = (
     "in the build, and with where to stand in how_to_play. A plain defensive item belongs in this build only as a piece of "
     "a combination: an augment the player holds turns health, armor or magic resist into damage or healing. Then `changed` "
     "names that augment.")
+
+
+# For a melee fighter that is not a tank (advisor._diver). Written after a Nocturne match on 2026-11-28 whose
+# plans, told FRAGILE_NOTE, ended on Kraken Slayer, Blade of The Ruined King, Phantom Dancer and Mortal Reminder,
+# with no item that gave health. The player's friends: "noct should be bruiser or lethality".
+DIVER_NOTE = (
+    "  This champion deals damage, but it does so in melee range, in the middle of the enemy team, and it has to live "
+    "long enough there to deal it. It gets that from damage items that also give health, armor or magic resist: the "
+    "figures below are for those. Items bought only for defense, with none of its damage stat, are still not for it. "
+    "Two kinds of build work on a champion like this: one that takes several of these items and wins long fights, and one "
+    "that kills a fragile target in one go before the enemy can answer (lethality and burst). A build of attack speed and "
+    "critical strikes with none of these items leaves it with its base health among five enemies. Choose that only when "
+    "an augment the player holds pays for it or the figures show it ends fights first, and then `changed` says which.")
+
+
+def _worth_lines(state: dict, found: dict, worth: list, count: int) -> list:
+    """The itemworth figures as lines for a plan request: how much longer the player lasts with each item."""
+    from . import itemworth
+    from .live import reported
+    me = state["me"]
+    attackers = sum(1 for row in found["rows"] if row["kind"] == "physical")
+    near = min(itemworth.FAR, len(state["enemies"]))
+
+    def told(r):
+        extra = [r["counted"]] if r["counted"] else []
+        if r["dealt"] >= 100:
+            extra.append(f"its effect deals about {round(r['dealt'] / 50) * 50} in the fight")
+        return f"{r['name']} +{round(100 * r['gain'])}% for {r['gold']} gold" + (f" ({'; '.join(extra)})" if extra else "")
+
+    basis = ("your real stats" if reported(me) else
+             f"your champion's own stats at level {itemworth.START_LEVEL} with no items, which is what you start with "
+             f"(the match has not loaded, so the game has reported none yet)")
+    return [f"  How much longer you would last in a fight with each item, worked out by the coach from {basis}, "
+            f"with the item's own effect counted. The fight assumed: {near} enemies in reach of effects around you, "
+            f"{attackers} of them fighting with basic attacks, and an enemy team that kills you in "
+            f"{itemworth.FIGHT_SECONDS:g} seconds as you stand now. Best value for its gold first: "
+            + "; ".join(told(r) for r in worth[:count]) + ".",
+            "  Not counted in those figures: what an item does for teammates, Thornmail's cut to the healing of enemies "
+            "who attack you, the item's damage, and anything behind an item's button. An item with no note was counted for "
+            "its health, armor and magic resist alone. The order near the top changes with how many enemies stand near you; "
+            "an item far down the list is a poor buy in any fight."]
 
 
 def champion_kind(sd, champ_id) -> str:
@@ -168,11 +286,12 @@ def gets_through(share: float, own) -> float:
     return physical / (physical + magic) if physical + magic else share
 
 
-def mix(sd, state: dict, frontline: bool = False):
+def mix(sd, state: dict, frontline: bool = False, learn: bool = True):
     """How the damage on the player divides, or None before any enemy is known.
 
-    Returns {share, aimed, side, rows, basis}. `share` is the estimated physical share of the
-    damage the player takes, 0 to 1. `aimed` is the same before the player's own resistances
+    Returns {share, aimed, side, rows, basis, raw, learned, misses}. `share` is the estimated physical share of the
+    damage the player takes, 0 to 1. `raw` is the same before the player's own record on this champion corrected
+    it by `learned` (see `learned`); `learn=False` leaves the record out. `aimed` is the same before the player's own resistances
     are counted: what a player with only their champion's armor and magic resist would take.
     `side` is "physical", "magic" or "mixed", from `share`. `rows` lists the enemies, most
     kill credit on the player first: {champion, kind, kills, assists}.
@@ -220,8 +339,14 @@ def mix(sd, state: dict, frontline: bool = False):
         share = min(1.0, share + FRONTLINE_BIAS)
     own = own_resistances(sd, state.get("me"))
     aimed, share = share, gets_through(share, own) if own else share
+    # `raw` is the estimate before the player's own record corrects it. It is what gets recorded after the match,
+    # so that the correction never feeds on itself.
+    raw = share
+    shift, misses = learned((state.get("me") or {}).get("champ_id")) if learn else (0.0, [])
+    share = max(0.0, min(1.0, share + shift))
     side = "physical" if share >= ONE_SIDED else "magic" if share <= 1 - ONE_SIDED else "mixed"
-    return {"share": share, "aimed": aimed, "side": side, "rows": rows, "basis": basis}
+    return {"share": share, "aimed": aimed, "side": side, "rows": rows, "basis": basis, "raw": raw, "learned": shift,
+            "misses": misses}
 
 
 def answers(item: dict, side: str, frontline: bool) -> bool:
@@ -263,12 +388,16 @@ def toughness_gain(item: dict, stats: dict, share: float):
     return after / (health / through(armor, resist)) - 1
 
 
-def read(sd, state: dict, catalog: list, frontline: bool, rejected: dict | None = None, sturdy: bool | None = None):
+def read(sd, state: dict, catalog: list, frontline: bool, rejected: dict | None = None, sturdy: bool | None = None,
+         diver: bool = False):
     """The damage on the player and what answers it. None before any enemy is known.
 
     sturdy: whether the champion builds defense (it stands in front, or the game classes it a
     tank). Taken to be `frontline` when not given. For a champion that does not, `fits` and
     `gains` hold only items that also carry its own damage stat, four at most.
+
+    diver: a melee fighter that is not sturdy (advisor._diver). It is still shown only items
+    that carry its own damage stat, but six of them, with `worth` worked out for them.
 
     For a champion that does build defense, `worth` holds what each item is worth in a fight
     with its own effect counted (see itemworth), best value for its gold first. It is empty
@@ -319,12 +448,13 @@ def read(sd, state: dict, catalog: list, frontline: bool, rejected: dict | None 
     # (With three health-only items among the six, the count below went negative and the slice returned almost
     # every item: one real request listed 27.)
     shown = gains[:6] + [g for g in gains[6:] if g["health_only"]][:max(0, 2 - sum(g["health_only"] for g in gains[:6]))]
+    diver = bool(diver) and not sturdy
     if not sturdy:
-        shown = gains[:4]
+        shown = gains[:6 if diver else 4]
     from . import itemworth                       # imported here: itemworth uses this module's reading of each enemy
-    worth = itemworth.table(sd, state, found["share"], candidates) if sturdy else []
-    return {"mix": found, "held": held, "fits": [name for _, name in ranked[:8 if sturdy else 4]], "gains": shown,
-            "worth": worth, "sturdy": sturdy}
+    worth = itemworth.table(sd, state, found["share"], candidates) if sturdy or diver else []
+    return {"mix": found, "held": held, "fits": [name for _, name in ranked[:8 if sturdy else 6 if diver else 4]],
+            "gains": shown, "worth": worth, "sturdy": sturdy, "diver": diver}
 
 
 def lines(sd, state: dict, seen) -> list:
@@ -337,7 +467,15 @@ def lines(sd, state: dict, seen) -> list:
                "mixed": f"a mix, about {share}% physical"}[found["side"]]
     out = ["WHAT IS KILLING YOU (an estimate by the coach: the game reports no damage. Who killed you is exact; the kind "
            "of damage comes from each enemy's champion and items, and your own armor and magic resist decide how much of "
-           "each kind gets through. In recorded matches the share was off by 6 points on average and by 18 at worst):"]
+           "each kind gets through. In 76 recorded matches the share was off by 8 points on average, by more than 12 in 17 of "
+           "them, and by 29 at worst):"]
+    record = []
+    if found.get("learned"):
+        way = "physical" if found["learned"] > 0 else "magic"
+        record = [f"  That share already counts your own record on {me['champion']}: in each of your {len(found['misses'])} "
+                  f"recorded matches on this champion the estimate put the {way} share too low, by "
+                  f"{', '.join(str(abs(round(100 * m))) for m in found['misses'])} points, so it has been moved "
+                  f"{abs(round(100 * found['learned']))} points toward {way}."]
     for row in found["rows"]:
         score = (f"{row['kills']} kills on you, {row['assists']} assists" if row["kills"] or row["assists"]
                  else "no part in your deaths so far")
@@ -353,8 +491,11 @@ def lines(sd, state: dict, seen) -> list:
         # A champion that does not build defense: the kind of damage, the player's instruction, and nothing that
         # reads as a shopping list of armor. See the module text for what the list did.
         out.append(f"  The damage that gets through to you is {summary} (from {found['basis']}).{own}")
-        out.append(FRAGILE_NOTE)
-        if seen["gains"]:
+        out += record
+        out.append(DIVER_NOTE if seen.get("diver") else FRAGILE_NOTE)
+        if seen.get("diver") and seen.get("worth"):
+            out += _worth_lines(state, found, seen["worth"], 8)
+        elif seen["gains"]:
             out.append("  Items that carry this champion's damage stat and some defense as well, in case the build has a use "
                        "for one. Against this damage, with how much more of it you could take: "
                        + ", ".join(f"{g['name']} +{round(100 * g['gain'])}% for {g['gold']} gold" for g in seen["gains"]) + ".")
@@ -370,8 +511,10 @@ def lines(sd, state: dict, seen) -> list:
         return out
     out.append(f"  The damage that gets through to you is {summary} (from {found['basis']}).{own} Finished items you hold "
                f"against it: {', '.join(seen['held']) or 'none'}.")
-    if abs(found["share"] - found["aimed"]) >= 0.1:
-        less, more = ("armor", "magic resist") if found["share"] < found["aimed"] else ("magic resist", "armor")
+    out += record
+    raw = found.get("raw", found["share"])       # before the record's correction: this sentence is about resistances
+    if abs(raw - found["aimed"]) >= 0.1:
+        less, more = ("armor", "magic resist") if raw < found["aimed"] else ("magic resist", "armor")
         kind = "physical" if less == "armor" else "magic"
         out.append(f"  More of the damage aimed at you is {kind} than that: your {less} is already stopping most of it. Each "
                    f"further point of {less} stops less than the one before, and what is left to stop is the other kind, so "
@@ -381,25 +524,7 @@ def lines(sd, state: dict, seen) -> list:
         out.append(f"  True damage is not in that split, and neither armor nor magic resist reduces it. {', '.join(biters)} "
                    f"killed you and can deal it, how much is not known: against that part only health helps.")
     if seen.get("worth"):
-        from . import itemworth
-        attackers = sum(1 for row in found["rows"] if row["kind"] == "physical")
-        near = min(itemworth.FAR, len(state["enemies"]))
-
-        def told(r):
-            extra = [r["counted"]] if r["counted"] else []
-            if r["dealt"] >= 100:
-                extra.append(f"its effect deals about {round(r['dealt'] / 50) * 50} in the fight")
-            return f"{r['name']} +{round(100 * r['gain'])}% for {r['gold']} gold" + (f" ({'; '.join(extra)})" if extra else "")
-
-        out.append(f"  How much longer you would last in a fight with each item, worked out by the coach from your real stats "
-                   f"with the item's own effect counted. The fight assumed: {near} enemies in reach of effects around you, "
-                   f"{attackers} of them fighting with basic attacks, and an enemy team that kills you in "
-                   f"{itemworth.FIGHT_SECONDS:g} seconds as you stand now. Best value for its gold first: "
-                   + "; ".join(told(r) for r in seen["worth"][:12]) + ".")
-        out.append("  Not counted in those figures: what an item does for teammates, Thornmail's cut to the healing of enemies "
-                   "who attack you, and anything behind an item's button. An item with no note was counted for its health, "
-                   "armor and magic resist alone. The order near the top changes with how many enemies stand near you; an "
-                   "item far down the list is a poor buy in any fight.")
+        out += _worth_lines(state, found, seen["worth"], 12)
     elif seen["gains"]:
         out.append("  How much more of this damage you could take with each item, from its health, armor and magic resist "
                    "alone (passive effects not counted), best value first: "

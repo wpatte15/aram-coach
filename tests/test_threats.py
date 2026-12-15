@@ -11,6 +11,7 @@ from aramcoach import advisor, config, threats  # noqa: E402
 from aramcoach.static_data import StaticData  # noqa: E402
 
 config.player_profile = lambda: "I am new to the game."        # no favourites, item buttons allowed
+config.CAPTURE_DIR = Path(__import__("tempfile").mkdtemp(prefix="aramcoach-test-"))    # no real matches: the estimate's own record starts empty (threats.learned)
 
 
 def item(sd, name, slot=0):
@@ -208,11 +209,72 @@ def test_fragile_champions_are_not_shown_armor(sd):
         text = "\n".join(threats.lines(sd, tank, seen))
         assert seen["sturdy"] and any(name in text for name in plain) and "do not buy an item only for" not in text, champion
         assert "HOW TO USE THAT ESTIMATE" in advisor.render_request(sd, tank, "", "REQUEST: plan")
+    # A melee fighter that is not a tank is a diver: damage items that also give defense, with figures, and no plain
+    # tank items. From the 2026-11-28 Nocturne match: "noct should be bruiser or lethality, this had no health items".
+    # Without the player's fit table the game's tags call a Fighter-first champion front line; the player's table calls
+    # these three damage, as it did for the real Nocturne match.
+    from aramcoach import champfit
+    table = champfit.load
+    champfit.load = lambda sd: {"Nocturne": {"job": "damage"}, "Jax": {"job": "damage"}, "Tryndamere": {"job": "damage"}}
+    for champion in ("Nocturne", "Jax", "Tryndamere"):
+        diver = game(champion, ("Kraken Slayer",))
+        assert advisor._diver(sd, diver["me"]) and not advisor._sturdy(sd, diver["me"]), champion
+        seen = advisor._threats(sd, diver)
+        text = "\n".join(threats.lines(sd, diver, seen))
+        assert seen["diver"] and seen["worth"] and "in melee range, in the middle of the enemy team" in text, champion
+        assert "do not buy an item only for" not in text and "How much longer you would last" in text, champion
+        assert not any(r["name"] in plain for r in seen["worth"]), (champion, seen["worth"])
+        assert any(name in text for name in ("Sterak's Gage", "Death's Dance", "Sundered Sky", "Black Cleaver")), text
+    for champion in ("Vel'Koz", "Jinx", "Zed", "Malphite", "Vladimir"):
+        assert not advisor._diver(sd, game(champion, ())["me"]), champion
+    champfit.load = table
     # What the player typed during the match reaches every later request as an instruction.
     told = dict(mage, told=[{"time": 769, "text": "teammates say dont build anything defensive on my ap mage"}])
     request = advisor.render_request(sd, told, "", "REQUEST: plan")
-    assert '12:49 "teammates say dont build anything defensive on my ap mage"' in request and "Do not argue with it" in request
+    assert '12:49 "teammates say dont build anything defensive on my ap mage"' in request
+    # An instruction is followed. A question or a doubt is decided on the figures, not agreed with.
+    assert "An instruction says what to build, drop or do" in request and "do not keep an item they asked you to drop" in request
+    assert "A question or a doubt asks whether the plan is right" in request and "Do not agree because they asked" in request
     assert "WHAT THE PLAYER TYPED" not in advisor.render_request(sd, mage, "", "REQUEST: plan")
+    # An augment that lifts a passive's one-item limit, and an owned item the shop does not sell, are both stated.
+    quest = dict(game("Braum", ("Sunfire Aegis",)), my_augments=["Icathia's Fall"])
+    request = advisor.render_request(sd, quest, "", "REQUEST: plan")
+    assert "Your augment Icathia's Fall lifts the one-item limit for Sunfire Aegis, Hollow Radiance" in request
+    assert "Gain Bami's Cinder" in request, "the quest's text is found under the name the game shows on the card"
+    void = dict(game("Braum", ()), my_augments=["Icathia's Fall"])
+    void["me"]["items"] = [{"id": 223069, "name": "Void Immolation", "slot": 0, "count": 1}]
+    request = advisor.render_request(sd, void, "", "REQUEST: plan")
+    assert "You hold Void Immolation, which the shop does not sell" in request and "plan five more items" in request
+
+
+def test_the_estimate_learns_from_its_record(sd):
+    """A champion the estimate misread the same way match after match is corrected from the player's own record."""
+    game = ornn_game(sd)
+    plain = threats.mix(sd, game, frontline=True)
+    assert plain["learned"] == 0 and plain["raw"] == plain["share"] and threats.learned("Ornn") == (0.0, []), "no record yet"
+    # Three matches, each with far more physical damage than the estimate said: a Braum's 20, 29 and 24 points.
+    for name, said, measured in (("20261113-231521", 0.33, 0.53), ("20261116-002123", 0.57, 0.86), ("20261116-010530", 0.53, 0.77)):
+        threats.remember(name, "Ornn", said, measured)
+    shift, misses = threats.learned("Ornn")
+    assert [round(100 * m) for m in misses] == [-20, -29, -24] and abs(shift - 0.1825) < 1e-3, (shift, misses)
+    fixed = threats.mix(sd, game, frontline=True)
+    assert abs(fixed["share"] - min(1.0, plain["share"] + shift)) < 1e-9 and fixed["raw"] == plain["share"]
+    assert threats.mix(sd, game, frontline=True, learn=False)["share"] == plain["share"], "the audit measures it uncorrected"
+    text = "\n".join(threats.lines(sd, game, threats.read(sd, game, sd.catalog("std"), True)))
+    assert "already counts your own record on Ornn" in text and "by 20, 29, 24 points" in text and "moved 18 points toward physical" in text
+    # One match is not a pattern, a small miss does not count, and misses that go both ways correct nothing.
+    threats.remember("a", "Jinx", 0.60, 0.40)
+    assert threats.learned("Jinx") == (0.0, [])
+    threats.remember("b", "Jinx", 0.55, 0.50)
+    assert threats.learned("Jinx") == (0.0, []), "the second miss is under ten points"
+    threats.remember("b", "Jinx", 0.70, 0.50)
+    assert round(threats.learned("Jinx")[0], 3) == round(-0.20 * 2 / 3, 3), "two matches move it by two thirds of their mean"
+    threats.remember("c", "Jinx", 0.40, 0.60)
+    assert threats.learned("Jinx") == (0.0, []), "a miss the other way ends the correction"
+    # Rows written by an older version of the estimate stop counting.
+    threats.record_file().write_text(threats.record_file().read_text(encoding="utf-8").replace('"model": 1', '"model": 0'), encoding="utf-8")
+    assert threats.learned("Ornn") == (0.0, [])
+    threats.record_file().unlink()
 
 
 def test_the_plan_is_not_reordered(sd):
@@ -253,6 +315,7 @@ if __name__ == "__main__":
     test_answers(data)
     test_read_and_lines(data)
     test_the_plan_is_not_reordered(data)
+    test_the_estimate_learns_from_its_record(data)
     test_the_request_carries_it(data)
     test_true_damage(data)
     print("threat checks ok")

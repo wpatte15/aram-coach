@@ -13,6 +13,7 @@ from aramcoach import advisor, config, live, llm  # noqa: E402
 from aramcoach.static_data import StaticData  # noqa: E402
 
 config.player_profile = lambda: "I am new to the game."
+config.CAPTURE_DIR = Path(__import__("tempfile").mkdtemp(prefix="aramcoach-test-"))    # no real matches: the estimate's own record starts empty (threats.learned)
 config.BACKEND = "cli"                                         # no API key needed, and no wait for a cold prompt
 
 

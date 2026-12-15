@@ -12,7 +12,7 @@ import json
 import statistics
 import time
 
-from . import advisor, config, lcu
+from . import advisor, config, lcu, threats
 from .log import log
 
 _WAIT_SECONDS = 180      # how long to wait for the record to appear after the match ends
@@ -245,6 +245,21 @@ def wait_for_record(game_id: int, timeout: float = _WAIT_SECONDS):
     return None
 
 
+def remember_estimate(folder, me: dict, record: dict | None):
+    """Add this match to the damage estimate's own record: what it said against what the game measured.
+
+    Matches with little damage taken say little about the split and are left out.
+    """
+    estimate = (record or {}).get("estimate")
+    physical, magic = (me.get("taken_kinds") or (0, 0))[:2]
+    # Only a match saved among the player's captures goes on the record: a replay or a test writes elsewhere.
+    if folder is None or folder.parent != config.CAPTURE_DIR or estimate is None or physical + magic < 5000:
+        return
+    measured = physical / (physical + magic)
+    threats.remember(folder.name, me["champ_id"], estimate, measured)
+    log("estimate_record", game=folder.name, champion=me["champion"], estimate=round(estimate, 3), measured=round(measured, 3))
+
+
 def run(coach, sd, folder, game_id: int, last_plan: str, deaths: dict | None = None, record: dict | None = None):
     """Collect the post-game record, save it, write the review, and hand it to the panel.
 
@@ -272,6 +287,7 @@ def run(coach, sd, folder, game_id: int, last_plan: str, deaths: dict | None = N
             return
         if not by_account:
             log("postgame_found_by_champion", game_id=game_id, champion=me["champion"])
+        remember_estimate(folder, me, record)
         told = story(sd, summary, kills or lcu.timeline(game_id), folder, record)
         review, meta = advisor.get_debrief(sd, summary, last_plan, deaths, told)
         review.update(champion=me["champion"], champ_id=me["champ_id"], win=me["win"], minutes=summary["minutes"],

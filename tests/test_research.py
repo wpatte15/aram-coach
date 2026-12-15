@@ -16,6 +16,7 @@ from aramcoach import advisor, config, live, llm, research  # noqa: E402
 from aramcoach.static_data import StaticData  # noqa: E402
 
 config.player_profile = lambda: "I am new to the game. I never press item buttons."
+config.CAPTURE_DIR = Path(__import__("tempfile").mkdtemp(prefix="aramcoach-test-"))    # no real matches: the estimate's own record starts empty (threats.learned)
 research.log = lambda *args, **kwargs: None       # keep made-up events out of the real log
 
 MAP_ANSWER = {"augments": [
@@ -80,6 +81,47 @@ def test_answers_are_checked(sd):
     assert plan["dropped"][0]["name"] == "Mercury's Treads" and "already own" in plan["dropped"][0]["why"]
     plan = advisor._validate(raw, sd.catalog("std"), owned={sd.find_item("Infinity Edge")["id"]})
     assert [b["name"] for b in plan["build_order"]][1] == "Mercury's Treads" and not plan["dropped"], "no boots owned: no change"
+    # An augment that lifts a passive's one-item limit keeps both items in the plan. In a real match the check took
+    # Hollow Radiance out of seven plans for a player on the quest to own it beside Sunfire Aegis.
+    catalog = sd.catalog("std")
+    nobody = lambda **more: {"me": {"items": []}, "my_augments": [], "told": [], **more}
+    burn = {"build_order": [{"name": "Sunfire Aegis"}, {"name": "Hollow Radiance"}, {"name": "Heartsteel"}]}
+    keep = advisor.named_items(sd, nobody(my_augments=["Icathia's Fall"]), catalog)
+    assert keep["hollowradiance"] == {"name": "Hollow Radiance", "augment": "Icathia's Fall", "limit": True}, keep
+    plan = advisor._validate(burn, catalog, keep=keep)
+    assert [b["name"] for b in plan["build_order"]] == ["Sunfire Aegis", "Hollow Radiance", "Heartsteel"] and not plan["dropped"]
+    # So does the player asking for the item. Another item of the passive that nobody asked for still goes.
+    typed = nobody(told=[{"time": 141, "text": "i should be building hollow radiance second item for the quest"}])
+    asked = advisor.named_items(sd, typed, catalog)
+    assert set(asked) == {"hollowradiance"}
+    sunfire = sd.find_item("Sunfire Aegis")["id"]
+    assert not advisor._validate(burn, catalog, owned=[sunfire], keep=asked)["dropped"], "asked for beside one they own"
+    alone = advisor._validate(burn, catalog, keep=asked)
+    assert [d["name"] for d in alone["dropped"]] == ["Sunfire Aegis"], "of two, the one they asked for is the one that stays"
+    blades = {"build_order": [{"name": "Lich Bane"}, {"name": "Trinity Force"}, {"name": "Infinity Edge"}]}
+    wants = advisor.named_items(sd, nobody(told=[{"time": 5, "text": "trinity force please"}]), catalog)
+    plan = advisor._validate(blades, catalog, keep=wants)
+    assert [b["name"] for b in plan["build_order"]] == ["Trinity Force", "Infinity Edge"] and plan["dropped"][0]["name"] == "Lich Bane"
+    # An augment that only names an item lifts no limit.
+    upgrade = advisor.named_items(sd, nobody(my_augments=["Upgrade Immolate"]), catalog)
+    assert upgrade["sunfireaegis"]["limit"] is False
+    assert [d["name"] for d in advisor._validate(burn, catalog, keep=upgrade)["dropped"]] == ["Hollow Radiance"]
+    # What the player owns is in the build, the item a quest gives included, and a build is six items. In that
+    # match the list showed five items beside an owned Void Immolation, then a Hollow Radiance to buy as a seventh.
+    void = sd.items[223069]
+    holding = nobody(me={"items": [{"id": void["id"], "name": void["name"]}, {"id": ionian, "name": "Ionian Boots of Lucidity"}]})
+    held = advisor.held_outside(sd, holding, catalog)
+    assert [it["name"] for it in held] == ["Void Immolation"], held
+    five = ["Unending Despair", "Heartsteel", "Jak'Sho, The Protean", "Warmog's Armor", "Thornmail"]
+    six = {"build_order": [{"name": n} for n in ["Mercury's Treads"] + five]}
+    plan = advisor._validate(six, catalog, owned=[void["id"], ionian], held=held)
+    names = [b["name"] for b in plan["build_order"]]
+    assert names == ["Void Immolation", "Ionian Boots of Lucidity"] + five[:4], names
+    assert plan["dropped"][-1]["name"] == "Thornmail" and "room for six" in plan["dropped"][-1]["why"]
+    listed = advisor._validate({"build_order": [{"name": "Void Immolation"}, {"name": "Ionian Boots of Lucidity"}]
+                                + [{"name": n} for n in five[:4]]}, catalog, owned=[void["id"], ionian], held=held)
+    assert [b["name"] for b in listed["build_order"]] == names and not listed["dropped"], "a plan may name it"
+    assert advisor.held_outside(sd, nobody(me={"items": [{"id": 3040, "name": "Seraph's Embrace"}]}), catalog) == []
     assert {"Trinity Force", "Iceborn Gauntlet", "Lich Bane"} <= set(groups["Spellblade"]) and "Grievous Wounds" not in groups
     assert "ITEMS THAT DO NOT COMBINE" in advisor.system_prompt_file(sd, "std").read_text(encoding="utf-8")
     fits = {key: row["fit"] for key, row in book["augments"].items()}

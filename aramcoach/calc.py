@@ -39,6 +39,8 @@ import ast
 import math
 import re
 
+from .itemworth import START_LEVEL
+from .live import reported
 from .static_data import catalog_family_for, norm
 
 ATTACK_SECONDS = 6.0      # how long the basic-attack comparison runs
@@ -176,15 +178,16 @@ def sheet(sd, state: dict, add=(), extra: dict | None = None, level: int | None 
     champ = sd.champions.get(me.get("champ_id")) or {}
     base, kit = champ.get("base") or {}, (getattr(sd, "kits", None) or {}).get(me.get("champ_id")) or {}
     family = catalog_family_for(state.get("item_ids") or [])
-    now_level = me.get("level") or 1
+    stats, more = me.get("stats") or {}, me.get("more") or {}
+    real = reported(me)
+    # Before the match loads the snapshot says level 1; every champion starts a match on this map at START_LEVEL.
+    now_level = (me.get("level") or 1) if real else max(me.get("level") or 1, START_LEVEL)
     level = max(1, min(30, int(level or now_level)))
     at, now = _base(base, level), _base(base, now_level)
-    stats, more = me.get("stats") or {}, me.get("more") or {}
     ratio = kit.get("as_ratio") or base.get("attackspeed") or 0.625
     base_speed = base.get("attackspeed") or ratio
     held = [sd.items[i["id"]] for i in me.get("items") or [] if i.get("id") in sd.items]
     held_names = {it["name"] for it in held}
-    real = bool(stats.get("maxHealth"))
     if real:
         s = {"health": stats["maxHealth"] + (at["health"] - now["health"]),
              "ad": stats.get("attackDamage", now["ad"]) + (at["ad"] - now["ad"]),
@@ -249,14 +252,19 @@ def sheet(sd, state: dict, add=(), extra: dict | None = None, level: int | None 
         s["ad"] += 0.025 * (bonus_health if "Overlord's Bloodmail" in new else gained)
     if "Riftmaker" in names:
         s["ap"] += 0.02 * (bonus_health if "Riftmaker" in new else gained)
+    # Yun Tal Wildarrows gives no critical strike chance when bought and 25% after 125 attacks (63 on a melee champion).
+    # The sheet counts it full; `crit_as_bought` is the chance without it, for the row that shows both.
+    as_bought = None
     if "Yun Tal Wildarrows" in new:
-        s["crit"] += 0.25                         # at full stacks
+        as_bought = max(0.0, min(1.0, s["crit"]))
+        s["crit"] += 0.25
     if "Rabadon's Deathcap" in names:
         s["ap"] *= 1.3
     s["crit"] = max(0.0, min(1.0, s["crit"]))
     s["speed"] = max(0.1, min(cap, s["speed"]))
     melee = not kit["ranged"] if "ranged" in kit else (more.get("range") or base.get("attackrange") or 550) <= 250
     s.update(level=level, real=real, melee=melee, names=names, added=[it["name"] for it in added], unknown=unknown,
+             crit_as_bought=as_bought,
              gold=sum(it["total"] for it in added), as_ratio=ratio,
              base_ad=at["ad"], bonus_ad=max(0.0, s["ad"] - at["ad"]), base_health=at["health"], bonus_health=bonus_health,
              bonus_armor=max(0.0, s["armor"] - at["armor"]), bonus_resist=max(0.0, s["resist"] - at["resist"]),
@@ -286,12 +294,15 @@ def target(sd, state: dict, name: str | None = None, level: int | None = None) -
         return {"label": "a stand-in enemy (none is known yet)", "health": 2000.0, "bonus_health": 600.0, "armor": 60.0,
                 "resist": 45.0, "missed": missed}
     base = lambda p: (sd.champions.get(p.get("champ_id")) or {}).get("base") or {}
-    at = lambda p: max(p.get("level") or 1, level or 1)
-    later = any(at(p) > (p.get("level") or 1) for p in rows)
+    # Before the match loads every player is listed at level 1; they start at START_LEVEL.
+    loaded = reported(state.get("me"))
+    floor = 1 if loaded else START_LEVEL
+    at = lambda p: max(p.get("level") or 1, level or 1, floor)
+    later = any(at(p) > max(p.get("level") or 1, floor) for p in rows)
     est = lambda p: (estimate_stats(base(p), at(p), p.get("items") or [], sd) if at(p) > (p.get("level") or 1) else None) or p["est"]
     mean = lambda key: sum(est(p).get(key, 0) for p in rows) / len(rows)
     label = (f"{one['champion']} at level {at(one)}" if one else "the enemy team on average"
-             + (f", taken to level {level}" if later else ""))
+             + (f", taken to level {level}" if later else "" if loaded else f" at level {floor}"))
     if later:
         label += " with the items they hold now"
     return {"label": label, "health": float(mean("health")), "armor": float(mean("armor")), "resist": float(mean("magic resist")),

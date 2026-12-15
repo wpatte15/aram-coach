@@ -12,6 +12,7 @@ from aramcoach import advisor, config, itemworth, live, threats  # noqa: E402
 from aramcoach.static_data import StaticData, clean_item_effect, item_text  # noqa: E402
 
 config.player_profile = lambda: "I am new to the game."        # no favourites, item buttons allowed
+config.CAPTURE_DIR = Path(__import__("tempfile").mkdtemp(prefix="aramcoach-test-"))    # no real matches: the estimate's own record starts empty (threats.learned)
 
 
 def test_effect_text_is_cleaned():
@@ -122,9 +123,21 @@ def test_the_request_carries_it(sd):
     mage["me"].update(level=9, gold=500, stats={"maxHealth": 1500.0, "armor": 50.0, "magicResist": 40.0})
     seen = advisor._threats(sd, mage)
     assert seen["worth"] == [] and "How much longer you would last" not in advisor.render_request(sd, mage, "", "REQUEST: plan")
-    # Without the player's stats there is nothing to work out, and the request says what kind of item fits.
-    blind = live.pregame_state(sd, sd.champ_id("Cho'Gath"), [], [sd.champ_id("Jhin")], "ARAM: Mayhem")
-    assert advisor._threats(sd, blind)["worth"] == []
+    # On the loading screen the game has reported no stats. The figures then come from the champion alone at
+    # level 3, which is what the player starts with, and the request says so.
+    loading = live.pregame_state(sd, sd.champ_id("Cho'Gath"), [], [sd.champ_id(c) for c in ("Jhin", "Sona", "Zyra")], "ARAM: Mayhem")
+    f = itemworth.fight(sd, loading, 0.5)
+    assert f["assumed"] and f["level"] == 3 and 700 < f["health"] < 1000 and f["bonus_health"] == 0
+    assert not itemworth.fight(sd, state, 0.5)["assumed"]
+    names = [r["name"] for r in advisor._threats(sd, loading)["worth"]]
+    assert "Unending Despair" in names and "Heartsteel" in names, names
+    text = advisor.render_request(sd, loading, "", "REQUEST: plan (reason for this update: loading screen: the enemy team is now known)")
+    assert "your champion's own stats at level 3 with no items" in text and "from your real stats" not in text
+    assert "How much longer you would last in a fight with each item" in text
+    assert "from your real stats" in advisor.render_request(sd, state, "", "REQUEST: plan")
+    # In champion select no enemy is known yet, and there is nothing to work out.
+    champ_select = live.pregame_state(sd, sd.champ_id("Cho'Gath"), [], [], "ARAM: Mayhem")
+    assert itemworth.fight(sd, champ_select, 0.5) is None and advisor._threats(sd, champ_select) is None
 
 
 if __name__ == "__main__":

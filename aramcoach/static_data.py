@@ -649,6 +649,15 @@ class StaticData:
             self.augment_error = f"augment names: {exc!r}"
         for key, entry in described.items():
             self._aug_by_name.setdefault(key, entry)
+        # The wiki lists a quest as "Quest: Icathia's Fall" and the game shows the card as "Icathia's Fall". The two
+        # were separate entries, and the one under the game's name had no text: a player who took that card had an
+        # augment the coach could say nothing about. Both names now lead to one entry under the game's name.
+        for key, entry in described.items():
+            bare = self._aug_by_name.get(key[len("quest"):]) if key.startswith("quest") else None
+            if bare is not None and bare is not entry and norm(entry["name"]) == "quest" + norm(bare["name"]):
+                if len(entry["description"]) > len(bare["description"]):
+                    bare["description"] = entry["description"]
+                self._aug_by_name[key] = bare
         # The wiki table leaves out quests and a few other augments. Their text, where the coach has
         # read it from arammayhem.com (see augtext.texts), fills the gap.
         try:

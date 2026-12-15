@@ -106,13 +106,16 @@ def _system_text(path: Path) -> str:
 
 
 def _cost(tokens: dict) -> float | None:
-    """US dollars for the tokens of one request: {input, write, read, output}. None for a model with no listed price."""
+    """US dollars for the tokens of one request: {input, write, write_hour, read, output}. None for a model with no listed price.
+
+    A cache write costs 1.25 times the input price when kept five minutes and twice the input price when kept an hour.
+    """
     price = _PRICES.get(config.MODEL)
     if price is None:
         return None
     rate_in, rate_out, rate_read = price
-    dollars = (tokens["input"] * rate_in + tokens["write"] * rate_in * 1.25 + tokens["read"] * rate_read
-               + tokens["output"] * rate_out) / 1_000_000
+    dollars = (tokens["input"] * rate_in + tokens["write"] * rate_in * 1.25 + tokens.get("write_hour", 0) * rate_in * 2
+               + tokens["read"] * rate_read + tokens["output"] * rate_out) / 1_000_000
     return round(dollars * (2 if config.SPEED == "fast" else 1), 4)
 
 
@@ -183,12 +186,18 @@ def _run_api(system_file: Path, prompt: str, on_text=None, image: bytes | None =
         request["fallbacks"] = "default"
     offered = tools is not None and bool(tools.definitions)
     if offered:
-        # The definitions travel in a message after the request text, not in the top-level `tools` field.
-        # That field is rendered in front of the system prompt, so a request with tools and one without would
-        # each keep their own cached copy of the 49,000-token prompt, about $0.25 to write every time one of
-        # them went cold, and the requests that get no tools (augment picks, the review) would read a
-        # different prompt than before. This way every kind of request shares one cached prompt.
+        # The definitions travel in a message after the request text, not in the top-level `tools` field, so
+        # the requests that get no calculations (augment picks, the review, plans that keep a build up to date)
+        # are sent exactly as before. The hope that both kinds would also share one cached copy of the
+        # 49,000-token prompt did not hold.
         # The request text is marked for caching too: the answer after a calculation reads it again.
+        #
+        # Measured over eight real matches: the system prompt is cached apart for these requests. A plan
+        # without calculations a minute earlier did not warm it, and 11 of 39 plans with calculations, the ones
+        # more than five minutes after the last such plan, wrote the whole prompt again at about $0.25 each. So
+        # here the prompt is kept for an hour. That write costs twice the input price, once a session, and each
+        # later plan with calculations reads it and restarts the hour.
+        request["system"][0]["cache_control"] = {"type": "ephemeral", "ttl": "1h"}
         content[-1]["cache_control"] = {"type": "ephemeral"}
         messages.append({"role": "system", "content": [
             {"type": "tool_addition", "tool": {"type": "tool_definition", "definition": {**d, "eager_input_streaming": True}}}
@@ -200,14 +209,16 @@ def _run_api(system_file: Path, prompt: str, on_text=None, image: bytes | None =
     else:
         open_stream = client.messages.stream
 
-    started, tokens, turns, steps = time.time(), {"input": 0, "write": 0, "read": 0, "output": 0}, [], 0
+    started, tokens, turns, steps = time.time(), {"input": 0, "write": 0, "write_hour": 0, "read": 0, "output": 0}, [], 0
     while True:
         asked = time.time()
         message = _answer(open_stream, request, system_file, on_text, on_start if not turns else None)
         turns.append(round(time.time() - asked, 1))
         usage = message.usage
+        hour = getattr(getattr(usage, "cache_creation", None), "ephemeral_1h_input_tokens", 0) or 0
         tokens["input"] += usage.input_tokens or 0
-        tokens["write"] += usage.cache_creation_input_tokens or 0
+        tokens["write_hour"] += hour
+        tokens["write"] += max(0, (usage.cache_creation_input_tokens or 0) - hour)
         tokens["read"] += usage.cache_read_input_tokens or 0
         tokens["output"] += usage.output_tokens or 0
         if message.stop_reason == "refusal":
@@ -235,7 +246,7 @@ def _run_api(system_file: Path, prompt: str, on_text=None, image: bytes | None =
         "latency": round(time.time() - started, 1),
         "input_tokens": tokens["input"],
         "cached_tokens": tokens["read"],
-        "cache_write_tokens": tokens["write"],
+        "cache_write_tokens": tokens["write"] + tokens["write_hour"],
         "output_tokens": tokens["output"],
         "cost": _cost(tokens),
         "served_by": message.model,

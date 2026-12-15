@@ -13,6 +13,7 @@ from aramcoach import advisor, calc, config, itemworth, live, llm, tools  # noqa
 from aramcoach.static_data import StaticData, kit_data  # noqa: E402
 
 config.player_profile = lambda: "I am new to the game."        # no favourites, item buttons allowed
+config.CAPTURE_DIR = Path(__import__("tempfile").mkdtemp(prefix="aramcoach-test-"))    # no real matches: the estimate's own record starts empty (threats.learned)
 
 
 def _held(sd, names):
@@ -284,6 +285,12 @@ def test_what_claude_gets_back(sd):
         text, failed = box.call(name, args)
         assert failed and len(text) > 20, (name, args, text)
     assert len(box.calls) == 16 and box.calls[0]["name"] == "attack_damage" and not box.calls[0]["failed"] and box.calls[-1]["failed"]
+    # Yun Tal Wildarrows builds its critical strike chance with attacks, so its row also gives the figure as bought.
+    text, failed = box.call("attack_damage", {"builds": [["Yun Tal Wildarrows"], ["Kraken Slayer"]]})
+    yun, kraken = (next(row for row in text.split("\n") if row.startswith(f"  {label} = ")) for label in "AB")
+    assert not failed and "takes 125 attacks to build; as bought it gives none:" in yun and "Yun Tal" not in kraken
+    full, bought = (int(n) for n in __import__("re").findall(r"(\d+) over the 6 seconds", yun))
+    assert bought < full and "Other effects that build up start empty" in text
     # A champion that builds defense gets survival, for sets of items, on the player's real stats.
     tank = _state(sd, "Chogath", enemies=("Jhin", "Sona", "Zyra", "Akali", "Tahm Kench"), held=["Heartsteel", "Mercury's Treads"],
                   level=12, stats={"maxHealth": 6876.0, "armor": 97.0, "magicResist": 107.0})
@@ -293,12 +300,79 @@ def test_what_claude_gets_back(sd):
     assert not failed and "A = now + Unending Despair, Spirit Visage (5500 gold): you last +" in text and "B = now + Thornmail" in text
     assert "C = " not in text and "heals about" in text and "Not counted:" in text, "an item already held is not a build"
     assert sturdy.call("survival", {"builds": [["Heartsteel"]]})[1]
+    # The split of the damage is an estimate, so each row is also worked out to either side of it.
+    assert "if more physical" in text and "if more magic" in text and "15 points more physical" in text
+    armor, resist = (sturdy.call("survival", {"builds": [[name]]})[0] for name in ("Frozen Heart", "Force of Nature"))
+    figures = lambda row: [int(n) for n in __import__("re").findall(r"([+-]\d+)% (?:longer|if more)", row.split("\n")[1])]
+    (_, armor_physical, armor_magic), (_, resist_physical, resist_magic) = figures(armor), figures(resist)
+    assert armor_physical > armor_magic and resist_magic > resist_physical, "armor is worth more when the damage is more physical"
+    # Boots are never ranked by survival: a Blitzcrank's boots were pushed back to the fourth item by it.
+    text, failed = sturdy.call("survival", {"builds": [["Kaenic Rookern"], ["Plated Steelcaps"], ["Kaenic Rookern", "Plated Steelcaps"]]})
+    assert not failed and "Left out: Plated Steelcaps." in text and "Do not move boots later" in text
+    assert "A = now + Kaenic Rookern (" in text and "B = now + Kaenic Rookern (" in text and "Plated Steelcaps (" not in text
+    text, failed = sturdy.call("survival", {"builds": [["Plated Steelcaps"]]})
+    assert failed and "Boots are not covered" in text
+    # An item bought for damage is flagged in its row: survival says nothing about whether it comes first.
+    text, failed = sturdy.call("survival", {"builds": [["Trinity Force"], ["Unending Despair"]]})
+    rows = text.split("\n")
+    assert not failed and "Trinity Force is bought for damage, which this figure leaves out" in rows[1] and "bought for damage" not in rows[2]
     blind = tools.Toolbox(sd, _state(sd, "Chogath"), sturdy=True, share=None)
     assert "survival" not in [d["name"] for d in blind.definitions]
     # Every definition is one the API takes: a name, a description that says when to call it, and an object schema.
     for d in tools.DEFINITIONS:
         assert set(d) == {"name", "description", "input_schema"} and "Call it when" in d["description"] or d["name"] == "evaluate"
         assert d["input_schema"]["type"] == "object" and set(d["input_schema"]["required"]) <= set(d["input_schema"]["properties"])
+
+
+def test_the_loading_screen_plan_has_the_numbers(sd):
+    """Before the match loads there are no stats from the game: everything starts from the champion alone at level 3."""
+    loading = live.pregame_state(sd, sd.champ_id("Cho'Gath"), [], [sd.champ_id(c) for c in ("Jhin", "Sona", "Zyra")], "ARAM: Mayhem")
+    assert loading["me"]["level"] == 1 and not loading["me"]["stats"]
+    s = calc.sheet(sd, loading)
+    assert not s["real"] and s["level"] == 3 and 700 < s["health"] < 1000 and s["bonus_health"] == 0
+    assert calc.sheet(sd, loading, ["Heartsteel"], level=11)["level"] == 11
+    target = calc.target(sd, loading)
+    assert target["label"] == "the enemy team on average at level 3" and target["health"] > loading["enemies"][0]["est"]["health"]
+    assert calc.target(sd, loading, "Jhin")["label"] == "Jhin at level 3"
+    assert calc.target(sd, loading, level=11)["label"] == "the enemy team on average, taken to level 11 with the items they hold now"
+    box = tools.Toolbox(sd, loading, sturdy=True, share=0.5)
+    assert "survival" in [d["name"] for d in box.definitions]
+    text, failed = box.call("survival", {"builds": [["Heartsteel", "Unending Despair"], ["Sunfire Aegis"]]})
+    assert not failed and text.startswith("The match has not loaded, so this starts from the champion's own stats at level 3")
+    assert "A = now + Heartsteel, Unending Despair" in text and "B = now + Sunfire Aegis" in text
+    text, failed = box.call("attack_damage", {"builds": [["Titanic Hydra"]], "level": 11})
+    assert not failed and "The match has not loaded" in text and "at level 11" in text
+    text, failed = box.call("ability_damage", {"builds": [["Riftmaker"]]})
+    assert not failed and "Ranks assumed for level 3" in text
+    # The first snapshot of a match holds placeholders (level 1, no armor, no magic resist): not the game's stats yet.
+    blank = copy.deepcopy(loading)
+    blank["me"]["stats"] = {"maxHealth": 644.0, "armor": 0.0, "magicResist": 0.0, "attackDamage": 69.0, "attackSpeed": 0.66}
+    assert not live.reported(blank["me"]) and live.reported({"stats": {"maxHealth": 700.0, "armor": 38.0, "magicResist": 0.0}})
+    assert not calc.sheet(sd, blank)["real"] and calc.sheet(sd, blank)["level"] == 3 and itemworth.fight(sd, blank, 0.5)["assumed"]
+    # The plan request for the loading screen is offered the calculations and told what they start from.
+    seen = []
+    plan = ('{"headline": "h", "build_order": [{"item_id": 3084, "name": "Heartsteel", "why": "w"}], "next_item_why": "n", '
+            '"how_to_play": ["a"], "skill_order": "E", "changed": ""}')
+
+    def fake_run(system_file, prompt, **kwargs):
+        seen.append((prompt, kwargs.get("tools")))
+        return plan, {"latency": 1.0, "cost": 0.01, "output_tokens": 10}
+
+    real_run, real_backend, real_tools = llm.run, config.BACKEND, config.TOOLS
+    llm.run, config.BACKEND, config.TOOLS = fake_run, "api", "plan"
+    try:
+        advisor.get_advice(sd, loading, "", "loading screen: the enemy team is now known")
+        config.TOOLS = "0"
+        advisor.get_advice(sd, loading, "", "loading screen: the enemy team is now known")
+    finally:
+        llm.run, config.BACKEND, config.TOOLS = real_run, real_backend, real_tools
+    (with_tools, toolbox), (without, none) = seen
+    assert isinstance(toolbox, tools.Toolbox) and none is None
+    assert "THIS PLAN SETS THE BUILD" in with_tools and "The match has not loaded, so there are no real stats yet" in with_tools
+    assert "work out the first item above all" in with_tools and "THIS PLAN SETS THE BUILD" not in without
+    # With or without the calculations, the request carries the survival figures from the champion's own stats.
+    for text in (with_tools, without):
+        assert "your champion's own stats at level 3 with no items" in text
 
 
 def test_only_a_plan_that_sets_the_build_gets_them(sd):
@@ -329,10 +403,15 @@ def test_only_a_plan_that_sets_the_build_gets_them(sd):
     assert strip(off) == strip(routine) == strip(cli), "a request without calculations reads exactly as before"
     assert start.startswith(off.split("\n\nTHIS PLAN SETS THE BUILD")[0]) and "THIS PLAN SETS THE BUILD" in start
     assert "RULES OF YOUR KIT THAT ITEM STATS CHANGE" in start and "critically strike" in start
+    assert "Do not move boots later in the build because of a calculation" in start
     assert "THIS PLAN SETS THE BUILD" not in off and "survival" in [d["name"] for d in start_tools.definitions]
+    assert "The match has not loaded" not in start, "this state has the game's own stats"
     for trigger, sets in (("game start", True), ("the player's augments changed", True), ("the player typed: more ap", True),
+                          ("loading screen: the enemy team is now known", True),
                           ("the player probably took the augment Deft (the coach's pick, not confirmed)", True),
                           ("the player took the augment Goliath", True), ("the player asked for a fresh plan", True),
+                          ("the player probably took the augment Attack Damage Shard (the coach's pick, not confirmed)", False),
+                          ("the player took the augment Health Shard", False),
                           ("the player just died and the shop is open; Jhin bought Infinity Edge", False),
                           ("enemy purchases: Jhin bought Infinity Edge", False), ("periodic refresh", False)):
         assert advisor.sets_the_build(trigger) == sets, trigger
@@ -404,7 +483,8 @@ def test_the_loop_that_runs_them(sd, folder):
         assert names == ["attack_damage", "ability_damage", "evaluate"] and all(
             b["type"] == "tool_addition" and b["tool"]["type"] == "tool_definition" and b["tool"]["definition"]["eager_input_streaming"]
             for b in added["content"])
-        assert first["system"][0]["cache_control"] == {"type": "ephemeral"} and first["system"][0]["text"] == "You are a coach."
+        # These requests keep their own cached copy of the system prompt, so it is kept for an hour, not five minutes.
+        assert first["system"][0]["cache_control"] == {"type": "ephemeral", "ttl": "1h"} and first["system"][0]["text"] == "You are a coach."
         assert len(second["messages"]) == 4 and second["messages"][2]["role"] == "assistant"
         results = second["messages"][3]["content"]
         assert [r["tool_use_id"] for r in results] == ["toolu_1", "toolu_2"] and "is_error" not in results[0] and results[1]["is_error"]
@@ -451,6 +531,14 @@ def test_the_loop_that_runs_them(sd, folder):
         assert text == "plain" and "turns" not in meta and "tool_calls" not in meta
         assert sent[0]["betas"] == [llm._FALLBACK_BETA] and len(sent[0]["messages"]) == 1
         assert sent[0]["messages"][0]["content"] == [{"type": "text", "text": "REQUEST: augments"}]
+        assert sent[0]["system"][0]["cache_control"] == {"type": "ephemeral"}
+        # A write kept for an hour costs twice the input price; one kept five minutes costs 1.25 times.
+        hour = _message([_text("plain")], tokens=(100, 50000, 0, 10))
+        hour.usage.cache_creation = SimpleNamespace(ephemeral_1h_input_tokens=49000, ephemeral_5m_input_tokens=1000)
+        script = [hour]
+        meta = llm.run(system, "REQUEST: plan", tools=tools.Toolbox(sd, state))[1]
+        assert meta["cache_write_tokens"] == 50000
+        assert meta["cost"] == round((100 * 4 + 1000 * 4 * 1.25 + 49000 * 4 * 2 + 10 * 20) / 1e6, 4)
     finally:
         llm._api_client, config.BACKEND, config.MODEL = real_client, real_backend, real_model
         system.unlink(missing_ok=True)
@@ -469,6 +557,7 @@ if __name__ == "__main__":
     test_formulas_claude_writes(data)
     test_items_bought_together(data)
     test_what_claude_gets_back(data)
+    test_the_loading_screen_plan_has_the_numbers(data)
     test_only_a_plan_that_sets_the_build_gets_them(data)
     test_the_loop_that_runs_them(data, Path(tempfile.mkdtemp(prefix="aramcoach-test-")))
     print("calculation checks ok")
