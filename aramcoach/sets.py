@@ -209,8 +209,12 @@ def augment_files() -> tuple:
 
 
 def augment_tiers(sd) -> dict:
-    """{augment name in lower case: (name as the game writes it, tier)}."""
-    return {a["name"].strip().lower(): (a["name"].strip(), a["tier"]) for a in sd.augments_described()
+    """{augment name in lower case: (name as the game writes it, tier)}.
+
+    Every augment the game data names, described or not: a new copy of this repository has no description for the
+    few augments whose text the coach fetches while it runs, and their names and tiers are known all the same.
+    """
+    return {a["name"].strip().lower(): (a["name"].strip(), a["tier"]) for a in sd.augments_all()
             if (a.get("name") or "").strip()}
 
 

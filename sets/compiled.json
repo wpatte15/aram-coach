@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15 18:10:39",
+ "built": "2026-12-15 18:37:26",
  "game_data": "16.24.1",
  "sets": {
   "266": {
@@ -527,7 +527,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Tooth Fairy",
+     "type": "GOLD: Weapon of Destiny, Tooth Fairy, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -6820,7 +6820,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Tooth Fairy",
+     "type": "GOLD: Weapon of Destiny, Tooth Fairy, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -11643,7 +11643,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Tank Engine, Steel Your Heart",
+     "type": "GOLD: Tank Engine, Steel Your Heart, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -11936,7 +11936,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Still Here",
+     "type": "GOLD: Weapon of Destiny, Still Here, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -12461,7 +12461,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Salvation",
+     "type": "GOLD: Enchanting Butterflies, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -13576,7 +13576,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, BEES!!!",
+     "type": "GOLD: Weapon of Destiny, BEES!!!, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -14817,7 +14817,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Recursion, Upgrade Stormsurge",
+     "type": "GOLD: Recursion, Upgrade Stormsurge, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -15225,7 +15225,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Still Here",
+     "type": "GOLD: Weapon of Destiny, Still Here, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -15759,7 +15759,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Tooth Fairy",
+     "type": "GOLD: Weapon of Destiny, Tooth Fairy, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -16707,7 +16707,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Still Here, Tank Engine, Sap Magic",
+     "type": "GOLD: Still Here, Tank Engine, HEAVY",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -19204,7 +19204,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Salvation",
+     "type": "GOLD: Enchanting Butterflies, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -20957,7 +20957,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Overextender",
+     "type": "GOLD: Enchanting Butterflies, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -21468,7 +21468,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Still Here",
+     "type": "GOLD: Weapon of Destiny, Still Here, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -22043,7 +22043,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Phenomenal Evil, Salvation",
+     "type": "GOLD: Phenomenal Evil, DOOM, HEAVY",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -22251,7 +22251,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Tooth Fairy",
+     "type": "GOLD: Weapon of Destiny, Tooth Fairy, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -22505,7 +22505,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Salvation",
+     "type": "GOLD: Enchanting Butterflies, DOOM, POWER",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -23519,7 +23519,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, OK Boomerang",
+     "type": "GOLD: Weapon of Destiny, HEAVY",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -25022,7 +25022,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Tank Engine, Steel Your Heart",
+     "type": "GOLD: Tank Engine, Steel Your Heart, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -29016,7 +29016,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Soul Siphon",
+     "type": "GOLD: Weapon of Destiny, Soul Siphon, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -32350,7 +32350,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Salvation",
+     "type": "GOLD: Enchanting Butterflies, DOOM, POWER",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -32544,7 +32544,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Sonata",
+     "type": "GOLD: Enchanting Butterflies, Sonata, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -33952,7 +33952,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Tooth Fairy",
+     "type": "GOLD: Weapon of Destiny, Tooth Fairy, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -37166,7 +37166,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Weapon of Destiny, Still Here",
+     "type": "GOLD: Weapon of Destiny, Still Here, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -37175,7 +37175,7 @@
      "items": []
     },
     {
-     "type": "GOLD: The Boom and the Bass, BEES!!!",
+     "type": "GOLD: The Boom and the Bass, HEAVY",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -41323,7 +41323,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Soul Siphon, Scopier Weapons",
+     "type": "GOLD: Soul Siphon, Scopier Weapons, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -41582,7 +41582,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Enchanting Butterflies, Sonata",
+     "type": "GOLD: Enchanting Butterflies, Sonata, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,
@@ -43049,7 +43049,7 @@
      "items": []
     },
     {
-     "type": "GOLD: Shrink Engine, Recursion, Salvation",
+     "type": "GOLD: Shrink Engine, Recursion, DOOM",
      "recMath": false,
      "minSummonerLevel": -1,
      "maxSummonerLevel": -1,

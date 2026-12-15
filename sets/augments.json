@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15 18:09:15",
+ "built": "2026-12-15 18:37:24",
  "game_data": "16.24.1",
  "sources": "Blitz ARAM: Mayhem augment tiers and arammayhem.com champion pages, as saved in cache/setdata",
  "columns": "blitz: tier 1 (best) to 5. site: arammayhem.com grade on this champion. held: percent of the champion's matches that hold it. score: the place in the order.",
@@ -65,7 +65,7 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.26, "score": 6.0},
@@ -100,10 +100,10 @@
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": "A+", "held": 17.07, "score": 4.5},
     {"name": "Warlock Juicebox", "blitz": 1, "site": "A+", "held": 15.29, "score": 4.5},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Shark Bait", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Stats on Stats!", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Marksmage", "blitz": 2, "site": "A", "held": 10.42, "score": 3.0}
+    {"name": "Stats on Stats!", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 12.25, "score": 5.5},
@@ -127,9 +127,9 @@
     {"name": "Scopier Weapons", "blitz": 1, "site": "A", "held": 9.18, "score": 4.0},
     {"name": "BEES!!!", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 14.5, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 14.5, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Dual Wield", "blitz": 1, "site": "S-", "held": 11.04, "score": 5.0},
@@ -444,8 +444,8 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Downtown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Recursion", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 7.75, "score": 6.0},
@@ -673,7 +673,7 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 2, "site": "S+", "held": 6.1, "score": 5.0},
@@ -774,8 +774,8 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "The Boom and the Bass", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 10.66, "score": 6.0},
@@ -963,9 +963,9 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Endless Decimation", "blitz": 1, "site": "B+", "held": 10.27, "score": 3.0},
-    {"name": "Steadfaster Presence", "blitz": 2, "site": "A", "held": 8.73, "score": 3.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Steadfaster Presence", "blitz": 2, "site": "A", "held": 8.73, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 10.25, "score": 5.5},
@@ -1077,9 +1077,9 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 9.14, "score": 4.5},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 18.41, "score": 3.5},
-    {"name": "From Beginning to End", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 18.41, "score": 3.5}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 9.03, "score": 6.0},
@@ -1129,7 +1129,7 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Eureka", "blitz": 1, "site": "S", "held": 11.15, "score": 5.5},
@@ -1204,8 +1204,8 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 11.53, "score": 4.5},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Giant Slayer", "blitz": 1, "site": "S-", "held": 6.41, "score": 5.0},
@@ -1242,8 +1242,8 @@
     {"name": "Recursion", "blitz": 2, "site": "S-", "held": 8.92, "score": 4.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Sheen", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Still Here", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Ethereal Weapon", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 7.38, "score": 6.0},
@@ -1279,9 +1279,9 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Overflow", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Shark Bait", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Eureka", "blitz": 2, "site": "S", "held": 8.21, "score": 4.5},
@@ -1306,8 +1306,8 @@
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Outlaw's Grit", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Flow of Spirit", "blitz": 2, "site": "A", "held": 6.15, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 5.99, "score": 5.5},
@@ -1458,8 +1458,8 @@
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Armored Impact", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 9.81, "score": 3.0},
-    {"name": "Shrink Engine", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 9.81, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 7.56, "score": 5.5},
@@ -1547,7 +1547,7 @@
     {"name": "Shrink Engine", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Armored Impact", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Ravenous Bind", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.23, "score": 6.0},
@@ -1571,9 +1571,9 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 9.32, "score": 4.5},
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 18.58, "score": 3.5},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 18.58, "score": 3.5}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 17.04, "score": 6.0},
@@ -1647,9 +1647,9 @@
     {"name": "Ethereal Weapon", "blitz": 1, "site": "A+", "held": 23.61, "score": 4.5},
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Ravenous Hydra", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Upgrade Ravenous Hydra", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.7, "score": 6.0},
@@ -1699,7 +1699,7 @@
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Magic Missile", "blitz": 2, "site": "A", "held": 11.27, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 7.04, "score": 6.0},
@@ -1760,10 +1760,10 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Celestial Body", "blitz": 2, "site": "A", "held": 7.15, "score": 3.0},
     {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Still Here", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Dawnbringer's Resolve", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Still Here", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 13.29, "score": 5.5},
@@ -1799,9 +1799,9 @@
     {"name": "Ethereal Weapon", "blitz": 1, "site": "A+", "held": 11.93, "score": 4.5},
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 8.87, "score": 4.5},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Ravenous Hydra", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Flow of Spirit", "blitz": 2, "site": "A", "held": 9.55, "score": 3.0},
-    {"name": "Tank Engine", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Upgrade Ravenous Hydra", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 4.17, "score": 5.5},
@@ -1850,8 +1850,8 @@
     {"name": "Overflow", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Critical Healing", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Bread And Cheese", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "All For You", "blitz": 1, "site": "B+", "held": 11.65, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.13, "score": 6.0},
@@ -1886,10 +1886,10 @@
     {"name": "Recursion", "blitz": 2, "site": "S", "held": 10.14, "score": 4.5},
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Bread And Cheese", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "All For You", "blitz": 1, "site": "B+", "held": 8.91, "score": 3.0},
-    {"name": "Ravenous Bind", "blitz": 2, "site": "A", "held": 7.63, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "All For You", "blitz": 1, "site": "B+", "held": 8.91, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.69, "score": 6.0},
@@ -1914,8 +1914,8 @@
     {"name": "Still Here", "blitz": 2, "site": "S-", "held": 5.58, "score": 4.0},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 6.14, "score": 5.5},
@@ -1990,8 +1990,8 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "BEES!!!", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Skilled Sniper", "blitz": 2, "site": "A", "held": 19.16, "score": 3.0},
-    {"name": "Bread And Butter", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 8.24, "score": 6.0},
@@ -2026,10 +2026,10 @@
     {"name": "BEES!!!", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 20.25, "score": 3.5},
-    {"name": "Jeweled Bracelet", "blitz": 2, "site": "A+", "held": 18.67, "score": 3.5}
+    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 20.25, "score": 3.5}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 6.16, "score": 6.0},
@@ -2267,9 +2267,9 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Downtown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "OK Boomerang", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Transmute: Prismatic", "blitz": 3, "site": "S", "held": 10.75, "score": 3.5},
-    {"name": "Tooth Fairy", "blitz": 3, "site": "S-", "held": 10.64, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "OK Boomerang", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 10.45, "score": 5.5},
@@ -2306,8 +2306,8 @@
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Outlaw's Grit", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Double Time", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 2, "site": "S+", "held": 3.96, "score": 5.0},
@@ -2342,10 +2342,10 @@
     {"name": "Ethereal Weapon", "blitz": 1, "site": "A+", "held": 21.22, "score": 4.5},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": "A+", "held": 11.69, "score": 4.5},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Clown College", "blitz": 1, "site": "A+", "held": 5.04, "score": 4.5},
@@ -2406,10 +2406,10 @@
     {"name": "Recursion", "blitz": 2, "site": "S-", "held": 12.45, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Outlaw's Grit", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "The Boom and the Bass", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Shrink Engine", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "From Beginning to End", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "The Boom and the Bass", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.53, "score": 6.0},
@@ -2558,10 +2558,10 @@
     {"name": "Steel Your Heart", "blitz": 1, "site": "A+", "held": 8.8, "score": 4.5},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Celestial Body", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "The Boom and the Bass", "blitz": 3, "site": "S", "held": 7.31, "score": 3.5},
-    {"name": "Sap Magic", "blitz": 2, "site": "A", "held": 7.3, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Sap Magic", "blitz": 2, "site": "A", "held": 7.3, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 10.25, "score": 5.5},
@@ -2611,7 +2611,7 @@
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 2.63, "score": 5.5},
@@ -2648,8 +2648,8 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 9.92, "score": 4.5},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Shrink Engine", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Wooglet's Witchcap", "blitz": 1, "site": "S-", "held": 6.34, "score": 5.0},
@@ -2674,8 +2674,8 @@
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Rejuvenation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Still Here", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 2, "site": "S", "held": 11.36, "score": 4.5},
@@ -2713,7 +2713,7 @@
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Pressure Cooker", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Porcupine", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Steadfaster Presence", "blitz": 2, "site": "A", "held": 14.55, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S-", "held": 15.46, "score": 5.0},
@@ -2763,7 +2763,7 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.82, "score": 6.0},
@@ -2865,7 +2865,7 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 7.17, "score": 6.0},
@@ -2913,9 +2913,9 @@
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": "A+", "held": 10.05, "score": 4.5},
     {"name": "Critical Healing", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Bread And Cheese", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "All For You", "blitz": 1, "site": "B+", "held": 12.07, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Windspeaker's Blessing", "blitz": 1, "site": "S-", "held": 6.04, "score": 5.0},
@@ -3092,8 +3092,8 @@
     {"name": "Soul Siphon", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Vulnerability", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Lil' Extra Help", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Mystic Punch", "blitz": 1, "site": "S-", "held": 15.31, "score": 5.0},
@@ -3143,7 +3143,7 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.94, "score": 6.0},
@@ -3179,9 +3179,9 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 7.31, "score": 4.5},
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Critical Healing", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "All For You", "blitz": 1, "site": "B+", "held": 7.24, "score": 3.0}
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.33, "score": 6.0},
@@ -3219,7 +3219,7 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Soul Siphon", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Pursuit of Haste", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S", "held": 6.21, "score": 5.5},
@@ -3243,9 +3243,9 @@
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Ravenous Hydra", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Flow of Spirit", "blitz": 2, "site": "A", "held": 4.6, "score": 3.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 6.2, "score": 5.5},
@@ -3328,12 +3328,12 @@
     {"name": "BEES!!!", "blitz": 1, "site": "S", "held": 11.99, "score": 5.5},
     {"name": "Recursion", "blitz": 1, "site": "S-", "held": 11.61, "score": 5.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": "A+", "held": 8.59, "score": 4.5},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Skilled Sniper", "blitz": 1, "site": "A-", "held": 15.83, "score": 3.5},
-    {"name": "Magic Missile", "blitz": 2, "site": "A", "held": 9.86, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Magic Missile", "blitz": 2, "site": "A", "held": 9.86, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.98, "score": 6.0},
@@ -3357,9 +3357,9 @@
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 2, "site": "S", "held": 12.05, "score": 4.5},
@@ -3406,10 +3406,10 @@
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": "A+", "held": 7.86, "score": 4.5},
     {"name": "Recursion", "blitz": 2, "site": "S-", "held": 9.93, "score": 4.0},
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Phenomenal Evil", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Overflow", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Eureka", "blitz": 1, "site": "S", "held": 5.63, "score": 5.5},
@@ -3446,8 +3446,8 @@
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Sheen", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 4.08, "score": 6.0},
@@ -3485,7 +3485,7 @@
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Growth Spurt", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Pressure Cooker", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Ravenous Bind", "blitz": 2, "site": "A", "held": 7.34, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S-", "held": 13.8, "score": 5.0},
@@ -3523,7 +3523,7 @@
     {"name": "Ravenous Bind", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Soul Eater", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Eureka", "blitz": 1, "site": "S", "held": 9.84, "score": 5.5},
@@ -3559,9 +3559,9 @@
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": "A", "held": 14.95, "score": 4.0},
     {"name": "Enchanting Butterflies", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "OK Boomerang", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 4.27, "score": 6.0},
@@ -3587,7 +3587,7 @@
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Critical Healing", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 7.19, "score": 5.5},
@@ -3624,8 +3624,8 @@
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Ravenous Hydra", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Clown College", "blitz": 1, "site": "A+", "held": 9.3, "score": 4.5},
@@ -3775,9 +3775,9 @@
     {"name": "Growth Spurt", "blitz": 1, "site": "A", "held": 6.59, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Soul Eater", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Celestial Body", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Dawnbringer's Resolve", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Celestial Body", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 17.87, "score": 5.5},
@@ -3888,10 +3888,10 @@
     {"name": "Tooth Fairy", "blitz": 1, "site": "S-", "held": 12.86, "score": 5.0},
     {"name": "The Boom and the Bass", "blitz": 1, "site": "S-", "held": 6.72, "score": 5.0},
     {"name": "Recursion", "blitz": 2, "site": "S-", "held": 12.67, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Get Jinxed", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "From Beginning to End", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.58, "score": 6.0},
@@ -4119,7 +4119,7 @@
     {"name": "Growth Spurt", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Pressure Cooker", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Porcupine", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Celestial Body", "blitz": 2, "site": "A", "held": 11.0, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 13.3, "score": 5.5},
@@ -4168,8 +4168,8 @@
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Mercy's Strike", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 5.87, "score": 6.0},
@@ -4195,7 +4195,7 @@
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Endless Decimation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 6.47, "score": 5.5},
@@ -4232,8 +4232,8 @@
     {"name": "Scopier Weapons", "blitz": 1, "site": "A", "held": 8.34, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 3.32, "score": 5.5},
@@ -4343,11 +4343,11 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 9.45, "score": 4.5},
     {"name": "Phenomenal Evil", "blitz": 1, "site": "A+", "held": 8.8, "score": 4.5},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Overflow", "blitz": 1, "site": "A-", "held": 27.69, "score": 3.5},
     {"name": "Double Time", "blitz": 1, "site": "B+", "held": 13.83, "score": 3.0},
-    {"name": "Shrink Engine", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Recursion", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Take'em Down Down Down", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Shrink Engine", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 19.39, "score": 5.5},
@@ -4382,10 +4382,10 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 9.78, "score": 4.5},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Stats on Stats!", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 15.36, "score": 6.0},
@@ -4510,8 +4510,8 @@
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sonata", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Magic Missile", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.97, "score": 6.0},
@@ -4625,7 +4625,7 @@
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Growth Spurt", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S-", "held": 13.05, "score": 5.0},
@@ -4701,7 +4701,7 @@
     {"name": "Ravenous Bind", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Soul Eater", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Mad Scientist", "blitz": 1, "site": "S-", "held": 5.44, "score": 5.0},
@@ -4765,7 +4765,7 @@
     {"name": "Transmute: Prismatic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Lil' Extra Help", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Donation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Dual Wield", "blitz": 1, "site": "S-", "held": 12.03, "score": 5.0},
@@ -4838,10 +4838,10 @@
     {"name": "Vulnerability", "blitz": 1, "site": "A+", "held": 15.16, "score": 4.5},
     {"name": "Scopier Weapons", "blitz": 1, "site": "A", "held": 9.64, "score": 4.0},
     {"name": "Upgrade Sheen", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 13.42, "score": 3.5},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Recursion", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 14.01, "score": 5.5},
@@ -4888,10 +4888,10 @@
     {"name": "Recursion", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Bread And Jam", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Mercy's Strike", "blitz": 1, "site": "B+", "held": 12.79, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 4.88, "score": 6.0},
@@ -4925,11 +4925,11 @@
     {"name": "Sonata", "blitz": 1, "site": "A+", "held": 9.46, "score": 4.5},
     {"name": "Shrink Engine", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Ravenous Bind", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "OK Boomerang", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Tank Engine", "blitz": 3, "site": "S", "held": 10.26, "score": 3.5},
-    {"name": "All For You", "blitz": 1, "site": "B+", "held": 12.27, "score": 3.0}
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Windspeaker's Blessing", "blitz": 1, "site": "S-", "held": 6.82, "score": 5.0},
@@ -4967,7 +4967,7 @@
     {"name": "Shrink Engine", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Soul Eater", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Mad Scientist", "blitz": 1, "site": "S-", "held": 3.62, "score": 5.0},
@@ -5005,7 +5005,7 @@
     {"name": "Steel Your Heart", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Outlaw's Grit", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Marksmage", "blitz": 1, "site": "A-", "held": 17.04, "score": 3.5}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 8.45, "score": 5.5},
@@ -5043,7 +5043,7 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 8.31, "score": 6.0},
@@ -5081,7 +5081,7 @@
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Growth Spurt", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 8.67, "score": 5.5},
@@ -5118,8 +5118,8 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 22.52, "score": 5.5},
@@ -5141,11 +5141,11 @@
     {"name": "The Boom and the Bass", "blitz": 1, "site": "S-", "held": 10.45, "score": 5.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": "A+", "held": 15.13, "score": 4.5},
     {"name": "From Beginning to End", "blitz": 1, "site": "A+", "held": 8.04, "score": 4.5},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Get Jinxed", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Jeweled Bracelet", "blitz": 2, "site": "A+", "held": 24.6, "score": 3.5},
     {"name": "Donation", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Heavy Is The Crown", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Salvation", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "HEAVY", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 15.46, "score": 5.5},
@@ -5231,9 +5231,9 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 8.99, "score": 4.5},
     {"name": "Warlock Juicebox", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "One Hit Wonder", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Magic Missile", "blitz": 2, "site": "A", "held": 7.8, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 7.05, "score": 6.0},
@@ -5346,8 +5346,8 @@
     {"name": "Sap Magic", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Scopier Weapons", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "CRIMSON COBALT", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Terrain'd", "blitz": 1, "site": "B+", "held": 20.15, "score": 3.0},
-    {"name": "Ravenous Bind", "blitz": 2, "site": "A", "held": 10.92, "score": 3.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Mystic Punch", "blitz": 1, "site": "S-", "held": 7.44, "score": 5.0},
@@ -5385,7 +5385,7 @@
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Vulnerability", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Upgrade Infinity Edge", "blitz": 2, "site": "A+", "held": 10.61, "score": 3.5}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S", "held": 3.31, "score": 5.5},
@@ -5423,7 +5423,7 @@
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Skilled Sniper", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Back to Basics", "blitz": 1, "site": "S", "held": 13.27, "score": 5.5},
@@ -5457,11 +5457,11 @@
     {"name": "Scopier Weapons", "blitz": 1, "site": "A", "held": 11.66, "score": 4.0},
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Still Here", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Critical Rhythm", "blitz": 1, "site": "A-", "held": 11.08, "score": 3.5},
-    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 12.9, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 12.9, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 3.34, "score": 6.0},
@@ -5575,7 +5575,7 @@
     {"name": "The Boom and the Bass", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Warlock Juicebox", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Scopier Weapons", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 6.41, "score": 6.0},
@@ -5598,10 +5598,10 @@
     {"name": "Flow of Spirit", "blitz": 1, "site": "A+", "held": 9.37, "score": 4.5},
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 8.99, "score": 4.5},
     {"name": "Scopier Weapons", "blitz": 1, "site": "A", "held": 14.81, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Tooth Fairy", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Soul Siphon", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Outlaw's Grit", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "Tooth Fairy", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Dual Wield", "blitz": 1, "site": "S-", "held": 17.31, "score": 5.0},
@@ -5648,10 +5648,10 @@
     {"name": "Warlock Juicebox", "blitz": 1, "site": "A+", "held": 12.16, "score": 4.5},
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "OK Boomerang", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Phenomenal Evil", "blitz": 2, "site": "A+", "held": 11.25, "score": 3.5},
-    {"name": "Recoil", "blitz": 1, "site": "B+", "held": 9.44, "score": 3.0}
+    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.5, "score": 6.0},
@@ -5689,7 +5689,7 @@
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Downtown", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Skilled Sniper", "blitz": 1, "site": "A-", "held": 14.43, "score": 3.5}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 7.34, "score": 6.0},
@@ -5727,7 +5727,7 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Recoil", "blitz": 1, "site": "B+", "held": 8.76, "score": 3.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 11.59, "score": 5.5},
@@ -5790,8 +5790,8 @@
     {"name": "BEES!!!", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Take'em Down Down Down", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Ethereal Weapon", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Stats on Stats!", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 11.37, "score": 5.5},
@@ -5879,7 +5879,7 @@
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Celestial Body", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Warlock Juicebox", "blitz": 2, "site": "A+", "held": 12.38, "score": 3.5}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 6.05, "score": 6.0},
@@ -6030,8 +6030,8 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Phenomenal Evil", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Recoil", "blitz": 1, "site": "B+", "held": 9.03, "score": 3.0},
-    {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Jeweled Gauntlet", "blitz": 1, "site": "S", "held": 15.37, "score": 5.5},
@@ -6217,11 +6217,11 @@
     {"name": "Soul Siphon", "blitz": 1, "site": "A+", "held": 17.66, "score": 4.5},
     {"name": "Scopier Weapons", "blitz": 1, "site": "A", "held": 14.24, "score": 4.0},
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Heavy Is The Crown", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 13.07, "score": 3.0},
     {"name": "Transmute: Prismatic", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "The Boom and the Bass", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Tooth Fairy", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "The Boom and the Bass", "blitz": 2, "site": null, "held": null, "score": 3.0}
    ],
    "Prismatic": [
     {"name": "Dual Wield", "blitz": 1, "site": "S-", "held": 15.04, "score": 5.0},
@@ -6257,9 +6257,9 @@
     {"name": "Recursion", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Wee Woo Wee Woo", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Bread And Cheese", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "Overflow", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "THRASH", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 3.78, "score": 6.0},
@@ -6334,8 +6334,8 @@
     {"name": "Soul Eater", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Dawnbringer's Resolve", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Pressure Cooker", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Armored Impact", "blitz": 2, "site": "A+", "held": 10.24, "score": 3.5},
-    {"name": "Growth Spurt", "blitz": 1, "site": "A-", "held": 7.57, "score": 3.5}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Armored Impact", "blitz": 2, "site": "A+", "held": 10.24, "score": 3.5}
    ],
    "Prismatic": [
     {"name": "Goliath", "blitz": 1, "site": "S-", "held": 11.66, "score": 5.0},
@@ -6410,8 +6410,8 @@
     {"name": "Weapon of Destiny", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Tooth Fairy", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Critical Rhythm", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Vulnerability", "blitz": 2, "site": "A", "held": 10.43, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Draw Your Sword", "blitz": 1, "site": "S+", "held": 4.14, "score": 6.0},
@@ -6448,8 +6448,8 @@
     {"name": "From Downtown", "blitz": 1, "site": "A", "held": 8.45, "score": 4.0},
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Upgrade Stormsurge", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S", "held": 7.71, "score": 5.5},
@@ -6483,11 +6483,11 @@
     {"name": "Transmute: Prismatic", "blitz": 2, "site": "S", "held": 9.44, "score": 4.5},
     {"name": "One Hit Wonder", "blitz": 1, "site": "A", "held": 9.63, "score": 4.0},
     {"name": "Pursuit of Power", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "POWER", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Ravenous Bind", "blitz": 2, "site": "A", "held": 8.05, "score": 3.0},
-    {"name": "Weapon of Destiny", "blitz": 2, "site": null, "held": null, "score": 3.0},
-    {"name": "BEES!!!", "blitz": 2, "site": null, "held": null, "score": 3.0}
+    {"name": "With Haste", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S", "held": 9.2, "score": 5.5},
@@ -6524,8 +6524,8 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Warlock Juicebox", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Big Brain", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "One Hit Wonder", "blitz": 2, "site": "A", "held": 12.31, "score": 3.0}
+    {"name": "HEAVY", "blitz": 1, "site": null, "held": null, "score": 4.0},
+    {"name": "Salvation", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Eureka", "blitz": 1, "site": "S-", "held": 11.46, "score": 5.0},
@@ -6563,7 +6563,7 @@
     {"name": "From Beginning to End", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "Warlock Juicebox", "blitz": 1, "site": null, "held": null, "score": 4.0},
     {"name": "From Downtown", "blitz": 1, "site": null, "held": null, "score": 4.0},
-    {"name": "Overextender", "blitz": 1, "site": null, "held": null, "score": 4.0}
+    {"name": "DOOM", "blitz": 1, "site": null, "held": null, "score": 4.0}
    ],
    "Prismatic": [
     {"name": "Infinite Recursion", "blitz": 1, "site": "S+", "held": 7.17, "score": 6.0},

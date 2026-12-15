@@ -58,7 +58,7 @@ def ranked(sd, cid: str, everywhere: dict) -> dict:
     for row in _site_rows(cid):
         site[_site_name(row["name"])] = row
     out = {}
-    for augment in sd.augments_described():
+    for augment in sd.augments_all():                      # described or not: only the name and tier are used
         name = (augment.get("name") or "").strip()
         key = name.lower()
         if not name or (key not in blitz and key not in site):
