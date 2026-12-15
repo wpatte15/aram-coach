@@ -1,0 +1,68 @@
+{
+ "champion": "Samira",
+ "title": "Samira",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of the build. Boots build into Gluttonous Greaves, second. This is Blitz's most common crit start (2,992 games). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Gluttonous Greaves", "Infinity Edge", "Immortal Shieldbow", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "The Collector, Infinity Edge, Lord Dominik's Regards is 32.7% of her Mayhem games (49.7% won), and Blitz's crit builds won 53.6% of 12,655 standard ARAM games. Inferno Trigger deals 450% of attack damage over its shots and Flair 125%, so attack damage is her damage; she fights at close range, where her attacks add magic damage. The Collector first: 50 attack damage, 10 lethality, 25% crit chance and the execute at 5% health. Gluttonous Greaves second: 4% omnivamp, rising to 10% with takedowns; The Collector, Gluttonous Greaves, Infinity Edge won 56.4% of 828 standard ARAM games, the best of her cores there. Infinity Edge third, at 50% crit chance. Immortal Shieldbow fourth: 55 attack damage, 25% crit chance, and a shield of 320 to 560 when she drops below 30% health; it is in 78% of Blitz crit builds. Lord Dominik's Regards fifth: 35% armor penetration and the fourth 25% of crit chance. Bloodthirster last: 80 attack damage, 15% life steal and a shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy this 3rd",
+   "items": ["Lord Dominik's Regards"],
+   "why": "Move it up before Infinity Edge: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health. The Collector, Lord Dominik's Regards, Infinity Edge is 5.4% of her Mayhem games (48.7% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every shot of Inferno Trigger cuts the healing of every enemy it hits. A player can hold only one of the two. The Collector, Infinity Edge, Mortal Reminder is 6.5% of her Mayhem games (47.5% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG SHIELDS: buy this 5th",
+   "items": ["Serpent's Fang"],
+   "why": "55 attack damage and 15 lethality, and any damage she deals cuts the target's shields by 35% for 3 seconds. It takes Lord Dominik's Regards' place."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Death's Dance", "Maw of Malmortius", "Bloodthirster"],
+   "why": "All three carry attack damage. Death's Dance is in Blitz's top Mayhem tier on her: 60 attack damage and 50 armor, it delays 10% of the damage she takes, and a takedown within 3 seconds clears the delayed damage and heals her for 75% of bonus attack damage. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow, so it takes Shieldbow's place. Bloodthirster moves up from last. Blade Whirl destroys enemy missiles for its duration."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Death's Dance"],
+   "why": "For It's Critical (50% crit chance) and for Tank It Or Leave It, Soul Siphon, Twin Fire and Zealot (25% each); the first three are in Blitz's top tier or rated S- on her. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments. Drop Lord Dominik's Regards first unless the enemy has tanks, and fill the place with Bloodthirster or Death's Dance, which give attack damage and no crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on her. It makes her melee and gives attack damage, attack speed, health and 20% life steal. Every attack is then in melee range, so every attack gets Daredevil Impulse's magic damage, and she takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes, not 10%. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge", "Death's Dance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ and Upgrade Collector A on her; both items are in the build. Upgrade Death's Dance raises its delayed share to 15% for a ranged champion and its heal to 125% of bonus attack damage; buy Death's Dance in Bloodthirster's place."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Samira wins 47.8% of games. The most common core is The Collector, Infinity Edge, Lord Dominik's Regards (32.7% of games, 49.7% won), then Hubris, The Collector, Infinity Edge (12.2%, 48.2% won).",
+  "Blitz, standard ARAM without augments: crit builds won 53.6% of 12,655 games and crit with lethality builds 46.2% of 1,257. That queue has no augments. The set has one build row: the Hubris build wins less in both sources.",
+  "Gluttonous Greaves replace Mercury's Treads, her most common boots (53% of Blitz crit builds, 18% of Mayhem): the player's rule is the offensive pair, and Gluttonous Greaves won 58% of the 18% of Blitz crit games that built them.",
+  "Spirit Visage and Plated Steelcaps are in Blitz's top Mayhem tier on her. They are left out under the player's rule against purely defensive items on champions that are neither tanks nor fighters."
+ ]
+}

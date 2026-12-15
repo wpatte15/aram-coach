@@ -1,0 +1,75 @@
+{
+ "champion": "Vi",
+ "title": "Vi",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Tunneler", "Glowing Mote"],
+   "why": "Tunneler builds into Sundered Sky, the first item of build A. Glowing Mote builds into Eclipse, Death's Dance and Black Cleaver. Blitz shows this start in 1,146 games of her bruiser build."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Sundered Sky", "Mercury's Treads", "Eclipse", "Death's Dance", "Black Cleaver", "Sterak's Gage"],
+   "why": "Sundered Sky first: 400 health, and the first attack on each champion, once per 10 seconds, crits and heals her. Relentless Force resets her attack every second, so the strike comes early in each fight. Eclipse third: two hits within 2 seconds deal 6% of maximum health and give a shield, and Vault Breaker into an attack is two hits. Death's Dance fourth for 50 armor. Black Cleaver fifth: 400 health and a 30% armor cut for the team. Sterak's Gage last: 400 health and a shield of 60% of bonus health below 30% health. Blitz: Sundered Sky, Mercury's Treads, Death's Dance won 58.2% of 342 games."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into Hubris and The Collector, the first and third items of build B. Boots build into Mercury's Treads."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "The Collector", "Voltaic Cyclosword", "Death's Dance", "Lord Dominik's Regards"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Hubris first: bonus attack damage per kill. The Collector third: an execute below 5% health. Voltaic Cyclosword fourth: Vault Breaker and Cease and Desist build its energized hit faster, which slows the target by 99%; it won 60% in 18% of Blitz's crit games. Death's Dance fifth for armor. Lord Dominik's Regards last for 35% armor penetration. This follows the Hubris, The Collector core that most Mayhem players buy."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Spirit Visage", "Kaenic Rookern"],
+   "why": "Both builds already have Mercury's Treads. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield; only one of it and Sterak's Gage can be held. Spirit Visage gives 400 health and 50 magic resist and raises Sundered Sky's healing and Blast Shield by 25%; Blitz shows it at 58% won. Kaenic Rookern gives 80 magic resist and a magic shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen cuts crit damage by 30%; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying. Thornmail also cuts the healing of attackers."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 5th. VS SHIELDS: 5th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword gives 450 health and inflicts Grievous Wounds on every physical hit; in build A it replaces Black Cleaver. Serpent's Fang halves the shields of enemies she damages; in build B it replaces Voltaic Cyclosword. Denting Blows already deals 4% to 8% of maximum health, so build A needs no extra item against tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 4th",
+   "items": ["Heartsteel", "Overlord's Bloodmail"],
+   "why": "Goliath (35% bonus health) is rated S on her and Tank Engine is in Blitz's top tier. Heartsteel's stacking hit adds permanent health; Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Both won 58% to 59% in small Blitz samples. Buy one in build A in place of Death's Dance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Both augments are in Blitz's top tier on her. Upgrade Immolate pays gold for each enemy burning, and she fights among them. Only one of the two can be held, except with Icathia's Fall, a quest that needs both. Buy them in build A after Sundered Sky."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "The Collector", "Infinity Edge", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is rated A on her. Upgrade Ravenous Hydra lets the cleave trigger on ability hits; the Hydra's press-to-use part is not needed for its stats to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Vi wins 47.46%. Hubris (68.7%) and The Collector (61.6%) are the most bought items, and every common core starts with them; the best-won is Hubris, The Collector, Lord Dominik's Regards (4.7% of games, 50.1%). arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Bruiser won 54.3% of 4,532 games, Bruiser/Lethality 51.5% of 808, Crit 50.4% of 899 and Lethality 50.0% of 1,087.",
+  "Build A is the bruiser build: it has the largest sample and the best win rate, and it carries health, which the player's rule asks for in a melee fighter's default. The gap comes from standard ARAM, so it is an indication for Mayhem.",
+  "Build B keeps the Hubris and The Collector core that most Mayhem players buy, for games with 0-1 tanks.",
+  "Infinity Edge is only in the augment row: with one crit item its 30% crit damage applies to a quarter of her attacks."
+ ]
+}

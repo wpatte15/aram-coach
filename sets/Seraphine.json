@@ -1,0 +1,74 @@
+{
+ "champion": "Seraphine",
+ "title": "Seraphine",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item. It is the most common Mayhem start (29% of games). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Rylai's Crystal Scepter", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "High Note, Beat Drop and Encore all hit areas, and every third basic spell casts twice. Blackfire Torch first: each hit burns for 60 plus 6% of ability power, and she gains 4% ability power per burning champion. Liandry's Torment third: a burn of 1% of maximum health every 0.5 seconds, plus up to 6% more damage in long fights. Rylai's fourth: every hit slows by 30%, and 400 health. Blackfire Torch, Liandry's Torment, Rylai's is the best-winning Mayhem core (9.1% of games, 58.5% won). Rabadon's Deathcap fifth, when there is ability power to multiply. Shadowflame last: 15 magic penetration, and the burns critically strike enemies below 40% health."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer and Echoes of Helia. Tear of the Goddess builds into Whispering Circlet."
+  },
+  {
+   "kind": "build",
+   "label": "B: HEAL AND SHIELD - team has 3+ damage",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Whispering Circlet", "Echoes of Helia", "Staff of Flowing Water", "Rylai's Crystal Scepter"],
+   "why": "Surround Sound shields every nearby ally for 60 to 140 plus 20% of ability power, and heals them for 3% to 5% of missing health if she is already shielded, on a 22 second cooldown. Moonstone Renewer first chains each shield to another ally. Whispering Circlet third for heal and shield power. Echoes of Helia fourth: she deals more damage than most enchanters, and 35% of it is stored and added to the next shield as a heal; it won 53% of the 27% of standard heal and shield builds that had it. Staff of Flowing Water fifth (16%, 57% won). Rylai's last for 65 ability power, 400 health and slows. Ardent Censer is left out: the 22 second cooldown triggers it rarely."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 5th",
+   "items": ["Void Staff"],
+   "why": "Void Staff ignores 40% of magic resist. In build A it takes the place of Shadowflame, which has 15 flat magic penetration."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Every High Note, Beat Drop and Encore applies Grievous Wounds to each enemy hit. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Rylai's."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy 4th",
+   "items": ["Banshee's Veil"],
+   "why": "Banshee's Veil blocks one ability every 40 seconds, against a hook or a single engage spell, with 105 ability power and 40 magic resist. Rylai's, already in both builds, adds 400 health and slows."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, so it becomes the largest haste item as well as the largest damage item. More casts also reach the third-spell double cast sooner."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Nashor's Tooth"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Nashor's Tooth has 50% attack speed, which becomes 32 ability haste on top of its own 15, with 80 ability power. It takes the place of Liandry's Torment."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge"],
+   "why": "Upgrade Stormsurge does nothing until Stormsurge is owned. Buy it in place of Shadowflame."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the best-winning cores are Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter (9.1% of games, 58.5% won) and Malignance, Rylai's, Liandry's (6.0%, 55.8%). Rylai's (56%) and Liandry's (56%) are her most built items. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: ability power builds won 49.2% of 18,501 games and heal and shield builds 48.8% of 1,320. The data does not favour heal and shield, so build A is ability power and build B is heal and shield for teams that already have damage.",
+  "Build A takes the Blackfire Torch core over Malignance: Encore's 120 to 160 second cooldown limits how often Malignance's zone appears, while Blackfire Torch fires on every ability. Luden's Echo, the most common standard-ARAM first item (60%), is left out: its Mayhem core with Liandry's and Rylai's won 54.4%, below the Blackfire Torch core, though the page gives no game counts to measure the gap.",
+  "Zhonya's Hourglass, Redemption and Shurelya's Battlesong are left out because their effect is a button. No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

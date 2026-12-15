@@ -1,0 +1,69 @@
+{
+ "champion": "Quinn",
+ "title": "Quinn",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of the build. Boots build into Berserker's Greaves, second. This is Blitz's most common crit start (1,150 games). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster", "Immortal Shieldbow"],
+   "why": "Her most common Mayhem core in its order (The Collector, Infinity Edge, Lord Dominik's Regards: 12.2% of games, 52.4% won), and Blitz's most common standard ARAM core (The Collector, Berserker's Greaves, Infinity Edge: 1,066 games). Blinding Assault deals up to 120% of bonus attack damage and Harrier adds damage to the first attack on each marked target, so attack damage is her damage. The Collector first: 50 attack damage, 10 lethality, 25% crit chance and the execute at 5% health. Berserker's Greaves second: 30% attack speed on top of Heightened Senses' 80%. Infinity Edge third, at 50% crit chance, for 75 attack damage and 30% crit damage. Lord Dominik's Regards fourth: 35% armor penetration. Bloodthirster fifth: 80 attack damage, 15% life steal and a shield; it won 54% of the 17% of Blitz crit games that built it. Immortal Shieldbow last: 55 attack damage, the fourth 25% of crit chance, and a shield of 320 to 560 below 30% health."
+  },
+  {
+   "kind": "options",
+   "label": "VS 0-1 TANKS: swap Lord Dominik's for",
+   "items": ["Voltaic Cyclosword"],
+   "why": "55 attack damage and 10 lethality, which removes a fixed amount of armor and is worth most against enemies who buy none. Moving and attacking build an energized attack, and dashes build it 75% faster; Vault is a dash every 8 seconds at rank 5. The energized attack deals 100 more damage and slows. Blitz rates it in its top Mayhem tier on her. The Collector, Voltaic Cyclosword, Infinity Edge is 3.1% of her Mayhem games (49.1% won), a small share."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Blade of The Ruined King", "Lord Dominik's Regards"],
+   "why": "Blade of The Ruined King deals 6% of current health per attack, 25% attack speed and 10% life steal; it is in 45% of her Mayhem builds (49.8% won) and 44% of Blitz crit builds (54% won). It takes Immortal Shieldbow's place. Lord Dominik's Regards moves up before Infinity Edge: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every attack and Blinding Assault cuts the target's healing. A player can hold only one of the two. The Collector, Infinity Edge, Mortal Reminder is 3.4% of her Mayhem games (50.5% won)."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Bloodthirster", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Immortal Shieldbow moves up from last. Bloodthirster moves up from fifth. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Vault leaps her off a diver, interrupts it and lands her near her attack range away."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Blade of The Ruined King"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Zealot, Tank It Or Leave It, Soul Siphon and Critical Rhythm (25% each), all rated A- or better on her. Jeweled Gauntlet lets Blinding Assault and Vault crit, for 145% plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments. Drop Immortal Shieldbow first, and fill the place with Bloodthirster, or with Blade of The Ruined King against tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on her. It makes her melee and gives attack damage, attack speed, health and 20% life steal, and she now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ and Upgrade Collector A on her. Both are in the build. With Upgrade Infinity Edge, buy Infinity Edge right after boots."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Quinn wins 46.7% of games. The most common core is The Collector, Infinity Edge, Lord Dominik's Regards (12.2% of games, 52.4% won); no other core is above 3.4%.",
+  "Blitz, standard ARAM without augments: crit builds won 51.4% of 5,808 games, attack damage builds 52.0% of 629, on-hit 51.3% of 620 and crit with lethality 48.4% of 1,573. The win rates are close and the crit sample is the largest. That queue has no augments.",
+  "The set has one build row because no second build wins clearly more in either source. Lethality is an options row for teams with 0 or 1 tanks, and Blade of The Ruined King is kept to the tank row: it is in 45% of her Mayhem builds but in none of her five most common cores.",
+  "Statikk Shiv is in 27% of her Mayhem builds and those win 46.8%, the lowest of her five most built items; it is left out.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters."
+ ]
+}

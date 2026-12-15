@@ -1,0 +1,81 @@
+{
+ "champion": "Jhin",
+ "title": "Jhin",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A, and into Hubris, the first item of build B. Boots build into Boots of Swiftness, second in both. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Boots of Swiftness", "Infinity Edge", "Lord Dominik's Regards", "Stormrazor", "Bloodthirster"],
+   "why": "Whisper fires at a fixed rate and holds four shots, and the fourth always critically strikes, so the build is attack damage and crit chance, not attack speed. Dancing Grenade, Deadly Flourish and Curtain Call all scale with total attack damage. The Collector first: 50 attack damage, 10 lethality, 25% crit chance, and an execute at 5% health that Curtain Call triggers from extreme range. Boots of Swiftness second: 55 move speed and 25% slow resist; the attack speed on Berserker's Greaves does not make Whisper fire faster. Infinity Edge third: 75 attack damage, and its 30% crit damage applies to every fourth shot whatever the crit chance. Lord Dominik's Regards fourth: 35% armor penetration for abilities and attacks. Stormrazor fifth: 50 attack damage, the fourth 25% of crit chance, and an energized attack that gives 45% move speed for 1.5 seconds. Bloodthirster last: 80 attack damage, life steal and a shield."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Boots of Swiftness", "The Collector", "Infinity Edge", "Axiom Arc", "Edge of Night"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Hubris first: 55 attack damage and 18 lethality, and each champion kill gives more attack damage for a time. The Collector third adds 10 lethality, 25% crit chance and the execute. Infinity Edge fourth: 75 attack damage, and the fourth shot of Whisper and of Curtain Call always crit, so its 30% crit damage is used at 50% crit chance. Axiom Arc fifth: 55 attack damage, 18 lethality and 20 ability haste, and each takedown refunds about 22% of Curtain Call's cooldown (120, 105 and 90 seconds by rank) with this build's lethality. Edge of Night last: 50 attack damage, 15 lethality, 250 health, and a spell shield that blocks one ability every 40 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build A, buy this 2nd",
+   "items": ["Lord Dominik's Regards"],
+   "why": "Move it up before Infinity Edge: 35% armor penetration and up to 15% more damage against enemies with bonus health. Build B is not for these games. Blade of The Ruined King is not here: it works per attack, and Whisper fires at a fixed slow rate."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 25% crit chance, and every shot and ability cuts the target's healing. Dancing Grenade bounces to up to four targets and applies it to each. In build A it replaces Lord Dominik's Regards: a player can hold only one of the two. In build B it takes Axiom Arc's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG SHIELDS: buy this 4th",
+   "items": ["Serpent's Fang"],
+   "why": "55 attack damage and 15 lethality. Any damage he deals cuts the target's shields by 35% for 3 seconds. It takes Stormrazor's place in build A and Axiom Arc's place in build B. Blitz rates it in its top tier for him in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Edge of Night", "Immortal Shieldbow", "Bloodthirster"],
+   "why": "All three carry attack damage. Edge of Night blocks the hook or engage spell that starts the dive, and adds 250 health; in build B move it up from last. Immortal Shieldbow shields for 320 to 560 when he drops below 30% health and adds 25% crit chance. Bloodthirster moves up from last in build A. Deadly Flourish roots a diver he or an ally has already damaged for 1.25 to 2.25 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Axiom Arc"],
+   "why": "For It's Critical (50% crit chance) and for Zealot, Tank It Or Leave It, Soul Siphon, Jeweled Gauntlet, Jeweled Bracelet and Twin Fire (25% each). Jeweled Gauntlet lets his abilities critically strike and Jeweled Bracelet his ultimate, for 145% damage plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments. In build A drop Stormrazor first, then Lord Dominik's Regards if the enemy has no tanks, and fill the place with Bloodthirster or Axiom Arc, which give attack damage and no crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Death's Dance"],
+   "why": "Draw Your Sword makes his attacks melee and gives attack damage, health and 20% life steal. He now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Immortal Shieldbow's shield is larger on melee champions (400 to 700). Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Back to Basics (no R): B swaps Axiom",
+   "items": ["Serylda's Grudge"],
+   "why": "Back to Basics seals the ultimate, and Axiom Arc's passive only refunds the ultimate's cooldown. Serylda's Grudge gives 45 attack damage, 35% armor penetration and 15 ability haste, and ability hits slow enemies below half health by 30%, which sets up Deadly Flourish's root. The augment adds 35% to ability damage, so penetration on abilities is worth more."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Both items are in both builds. With Upgrade Collector, buy The Collector first in build B as well. With Upgrade Infinity Edge, buy Infinity Edge right after boots."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Jhin wins 49.4% of games. The most common core is The Collector, Infinity Edge, Lord Dominik's Regards (17.2% of games, 48.7% won). The same core with Rapid Firecannon is 16.2% (47.5% won). Hubris, The Collector, Infinity Edge is 9.8% (49.4% won).",
+  "Blitz, standard ARAM without augments: crit builds won 50.7% of 24,276 games, crit with lethality 51.1% of 7,609 and lethality 53.4% of 1,015. The lethality sample is the smallest of the three.",
+  "Build A is the most common Mayhem core. Rapid Firecannon is left out, although it is in 49.9% of Mayhem builds: those win 47.2%, the lowest of his five most built items. Stormrazor has its place: it won 53% of about 3,600 standard ARAM games and gives 50 attack damage where Rapid Firecannon gives none.",
+  "Build B opens like the Mayhem Hubris core and ends with Axiom Arc and Edge of Night from Blitz's lethality builds (54% won in 91% of those games, and 57% in 34%, about 350 games). Youmuu's Ghostblade is left out because part of its value is a button.",
+  "Boots of Swiftness are in 78% of standard ARAM crit builds and both builds here. No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters. The diving row holds items that carry attack damage."
+ ]
+}

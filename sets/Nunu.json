@@ -1,0 +1,108 @@
+{
+ "champion": "Nunu",
+ "title": "Nunu & Willump",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A, B (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of builds A and B. It was the start in 10.3% of Mayhem games (50.4% won), the best of Nunu's common starts."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Spirit Visage",
+    "Winter's Approach",
+    "Unending Despair",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Consume deals 5% of bonus health and heals for up to 15% of bonus health, and Absolute Zero shields for 50% of bonus health, so health is damage, healing and shield. Spirit Visage third raises Consume's heal by 25%; Heartsteel, Mercury's Treads, Spirit Visage won 54.5% of 76 Blitz tank games, a small sample, and Spirit Visage was in 69% of them. Nunu uses mana, and Winter's Approach turns 15% of bonus mana into health; it won 57% of the 33% of Blitz tank games that bought it. Unending Despair and Jak'Sho add armor and magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Frozen Heart",
+    "Unending Despair",
+    "Thornmail",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10% and won 55% of the 18% of Blitz tank games that bought them. Frozen Heart's 400 mana is used, and it slows the attack speed of every enemy within 700 units by 20%; it won 61% of the 11% of Blitz tank games that bought it. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it."
+  },
+  {
+   "kind": "start",
+   "label": "START for C (1400g)",
+   "items": [
+    "Boots",
+    "Hextech Alternator"
+   ],
+   "why": "Hextech Alternator builds into Luden's Echo, Stormsurge and Shadowflame, the first three damage items of build C, and Boots into Sorcerer's Shoes. It was the most common Blitz AP start, 2020 games."
+  },
+  {
+   "kind": "build",
+   "label": "C: AP DAMAGE - team has another tank",
+   "items": [
+    "Luden's Echo",
+    "Sorcerer's Shoes",
+    "Stormsurge",
+    "Shadowflame",
+    "Rabadon's Deathcap",
+    "Void Staff"
+   ],
+   "why": "Take this only when another ally can stand in front. It is the most common Mayhem build: Luden's Echo, Stormsurge, Shadowflame in 16.1% of games. Absolute Zero deals up to 1275 + 300% AP and Biggest Snowball Ever up to 150% AP, so AP is multiplied by large ratios. Stormsurge triggers once an enemy loses 25% of maximum health in 2.5 seconds. Rabadon's Deathcap fifth, once there is AP to multiply; Void Staff last, when enemies have built magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS 3+ MAGIC DAMAGE: swap in 4th",
+   "items": [
+    "Kaenic Rookern",
+    "Force of Nature"
+   ],
+   "why": "For build A when most enemies deal magic damage: replace Winter's Approach and Unending Despair. Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health and won 61% of the 10% of Blitz tank games that bought it. Force of Nature gives 55 magic resist and 400 health."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Morellonomicon"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Nunu and is in build B. Nunu deals 90% of his damage as magic damage, so Morellonomicon applies the cut with every ability; it suits build C and also gives 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Stormsurge / Eureka: build C",
+   "items": [
+    "Stormsurge",
+    "Luden's Echo",
+    "Rabadon's Deathcap"
+   ],
+   "why": "Upgrade Stormsurge adds an area strike of 10% of the target's maximum health, Eureka turns 30% of AP into ability haste, BEES!!! scales with 70% AP, and Jeweled Gauntlet lets abilities critically strike with 4.5% more chance per 100 AP. Each rewards build C; take C with them if the team has another frontline."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd in build A or B: Sunfire Aegis against physical damage, Hollow Radiance against magic. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Nunu is tier C with 45.5% won. Most players build AP (Shadowflame in 52% of games, 45.2% won); the tank core Heartsteel, Unending Despair, Spirit Visage is in 2.6% with 49.0% won. The site gives no game counts, so the gap is not measured.",
+  "Blitz, standard ARAM without augments: the Tank build won 51.9% of 1512 games and the AP build 49.2% of 7271. Both sources favor the tank build, so it is the default; the AP build is build C for games where the team already has a frontline.",
+  "The usual third tank build, AP heavy, is an options row so that the AP damage build fits as build C.",
+  "Banshee's Veil (19% of Blitz AP games, 50% won) is left out for Void Staff because the AP build is taken behind another tank; Zhonya's Hourglass is press-to-use and is not bought."
+ ]
+}

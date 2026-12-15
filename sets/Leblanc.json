@@ -1,0 +1,64 @@
+{
+ "champion": "Leblanc",
+ "title": "LeBlanc",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo, the first item of both builds. Luden's Echo is first in 88% of standard ARAM LeBlanc games. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Stormsurge", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Her combo is Q, then W or R to detonate the mark: 130 + 80% AP from Q alone plus 75 + 70% AP from W. Luden's Echo adds 75 + 5% AP to the first hit. That combo takes a quarter of a fragile target's health within 2.5 seconds, which triggers Stormsurge every 30 seconds. Shadowflame then strikes for 120% on targets below 40% health. Rabadon's Deathcap fifth, when there is the most ability power to multiply. Void Staff last, once enemies have built magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Burst does not finish a tank. Liandry's burns 1% of maximum health every 0.5 seconds for 3 seconds and each of her five casts renews it. It adds 300 health. Void Staff fourth because tanks build magic resist early. Shadowflame last because tanks spend little time below 40% health."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability; it won 48% in standard ARAM against her 45% average. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 90% of her damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (Blitz tier 1) needs Stormsurge; it is already second in build A. The Wooglet's Witchcap quest (Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: LeBlanc is tier C at 44.0% won. Luden's Echo, Stormsurge, Shadowflame is in 24.3% of games (43.4% won) and Luden's Echo, Shadowflame, Rabadon's Deathcap in 21.7% (44.7%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: Luden's Echo, Sorcerer's Shoes, Stormsurge won 45.6% of 4,610 games against 44.5% of 3,399 with Shadowflame third. Build A takes Stormsurge third from that larger sample.",
+  "Every common build wins below 50% on her; the item choices move the rate by one or two points. Rabadon's Deathcap (47%) and Banshee's Veil (48%) win most in standard ARAM.",
+  "Build B is not from the data: Liandry's Torment is in 4% of standard ARAM games at 45%. It is there because her burst does not finish two tanks.",
+  "Zhonya's Hourglass (22% of standard builds) is left out because its effect is a button. No purely defensive items."
+ ]
+}

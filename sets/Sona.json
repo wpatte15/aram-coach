@@ -1,0 +1,90 @@
+{
+ "champion": "Sona",
+ "title": "Sona",
+ "patch": "16.24",
+ "written": "2026-12-13",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": [
+    "Tear of the Goddess",
+    "Bandleglass Mirror"
+   ],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer. The Tear starts counting mana for Whispering Circlet from the first minute."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": [
+    "Moonstone Renewer",
+    "Ionian Boots of Lucidity",
+    "Whispering Circlet",
+    "Ardent Censer",
+    "Staff of Flowing Water",
+    "Dawncore"
+   ],
+   "why": "Moonstone first: every Aria of Perseverance heal chains to a second ally. Whispering Circlet third: heal and shield power, and the mana to keep casting. Ardent Censer gives every healed ally attack speed and Staff of Flowing Water gives them ability power, so between them every kind of teammate is covered. Dawncore last: it gains heal power and ability power from the mana regeneration on the four items before it, so it is worth the most when bought after them."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": [
+    "Echoes of Helia"
+   ],
+   "why": "Ardent Censer only helps allies who basic attack. On a team of mages, Echoes of Helia stores part of the damage from Hymn of Valor and adds it to the next heal."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": [
+    "Lost Chapter"
+   ],
+   "why": "Lost Chapter builds into Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": [
+    "Luden's Echo",
+    "Sorcerer's Shoes",
+    "Shadowflame",
+    "Rabadon's Deathcap",
+    "Lich Bane",
+    "Void Staff"
+   ],
+   "why": "Hymn of Valor poke with Luden's Echo and Shadowflame first. Rabadon's Deathcap fourth, when there is ability power for it to multiply. Lich Bane fifth: it adds 40% of ability power to the attack after every ability, which is strong late and dangerous early because it means walking into attack range."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": [
+    "Morellonomicon"
+   ],
+   "why": "Cuts the healing of every enemy her magic damage touches. Hymn of Valor hits two enemies per cast."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 3rd",
+   "items": [
+    "Rabadon's Deathcap"
+   ],
+   "why": "Eureka gives ability haste equal to 30% of ability power, so ability power becomes cooldown as well as bigger heals."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Sword of Blossoming Dawn"
+   ],
+   "why": "Upgrade Sword of Blossoming Dawn does nothing until the item is owned."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 16.24: the most common core is Moonstone Renewer, Whispering Circlet, Ardent Censer (15.3% of games, 53.4% won). The ability power core Luden's Echo, Lich Bane, Shadowflame won 46.6%.",
+  "Blitz, standard ARAM: heal and shield builds won 57.1% of 5,284 games and ability power builds 46.4% of 3,025. Build B is kept for teams with no other magic damage, and its label says so.",
+  "Build A leaves the common build in two places. Dawncore is bought last, not third, because of how its passive scales. Redemption, Mikael's Blessing, Shurelya's Battlesong and Locket of the Iron Solari are left out because their effect is a button and the player does not press item buttons.",
+  "Build B puts Lich Bane fifth. In standard ARAM, Luden's Echo, Sorcerer's Shoes, Lich Bane won 41.3% of 472 games.",
+  "No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "champion": "Gragas",
+ "title": "Gragas",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Catalyst of Aeons"],
+   "why": "Catalyst of Aeons builds into Rod of Ages, the first item of build A: 300 health and 375 mana. Rod of Ages gains stats every minute for 10 minutes, so it is bought first. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BRUISER - default",
+   "items": ["Rod of Ages", "Sorcerer's Shoes", "Cosmic Drive", "Riftmaker", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Gragas is melee: Body Slam puts him next to the enemy team, so the first three items carry ability power and health. Rod of Ages first: 45 ability power, 350 health and 500 mana, growing to 75, 450 and 800 over 10 minutes. Cosmic Drive second: 70 ability power, 350 health, 25 ability haste, and movement speed after each hit to reach the next target. Riftmaker third: 70 ability power, 350 health, 2% of bonus health as ability power, up to 8% more damage and then 10% omnivamp. Drunken Rage (5 second cooldown) hits for 7% of the target's maximum health and cuts damage taken by up to 18% + 4% per 100 AP. Shadowflame and Rabadon's Deathcap last, when the health is there. Cosmic Drive won 54% of 26% of standard ARAM bruiser builds, a small sample."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo, the first item of build B. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURST - your team has a tank",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Stormsurge", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "When another player holds the front, Gragas can throw Barrel Roll (up to 360 + 120% AP) and Explosive Cask (400 + 80% AP) from range. Luden's Echo adds 75 + 5% AP to the first ability that lands. Stormsurge strikes any target who loses a quarter of their health within 2.5 seconds. Shadowflame adds 20% damage on targets below 40% health. Rabadon's Deathcap fifth, Void Staff last. Blitz's standard ARAM AP build won 50.3% of 9,097 games with this opening (50.5% of 1,498); the Mayhem core Luden's, Shadowflame, Rabadon's won 50.6% in 7.2%."
+  },
+  {
+   "kind": "start",
+   "label": "START for C (1400g)",
+   "items": ["Giant's Belt", "Tear of the Goddess"],
+   "why": "Giant's Belt builds into Heartsteel and Winter's Approach; Tear of the Goddess builds into Winter's Approach. 250 standard ARAM tank games used this start. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "C: TANK - your team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Winter's Approach", "Spirit Visage", "Unending Despair", "Thornmail"],
+   "why": "Heartsteel first: 900 health and an empowered attack of 70 + 6% of maximum health every 30 seconds per target; Drunken Rage's 7% of the target's maximum health lands on the same attack. Winter's Approach second: 550 health, 500 mana and 15% of bonus mana as health. Spirit Visage third: 400 health, 50 magic resist and 25% more healing from Happy Hour. Unending Despair fourth: 400 health, 50 armor, and every 4 seconds drains 3% of bonus health from nearby enemies. Thornmail last, which also cuts enemy healing. Blitz's standard ARAM tank build won 51.9% of 3,314 games, but Heartsteel won 46.8% in Mayhem, so this is the build for when nobody else can stand in front."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "It ignores 40% of magic resist and gives 95 ability power. 86% of his damage is magic. In build A it takes Shadowflame's place; in build B, move it up from last."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 4th",
+   "items": ["Morellonomicon", "Thornmail"],
+   "why": "Morellonomicon gives 75 ability power and 350 health, and every instance of magic damage cuts the target's healing; use it in builds A and B in place of Shadowflame. Thornmail cuts the healing of anyone who attacks him; in build C, move it up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com, Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage once most hits crit. Use with build A or B, in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEALTH (Goliath, Lich Brain): 3rd",
+   "items": ["Heartsteel", "Warmog's Armor"],
+   "why": "Goliath (S-) gives 35% bonus health and Lich Brain (A+) gives 4% of bonus health as ability power. Riftmaker turns 2% more into ability power. In build A, buy one in place of Shadowflame. Heartsteel gives 900 health and its empowered attack; Warmog's gives 1000 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge. The Wooglet's Witchcap quest (Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Gragas is tier C at 48.9%. The AP cores lead: Luden's Echo, Shadowflame, Stormsurge (7.8%, 48.9% won) and Luden's Echo, Shadowflame, Rabadon's Deathcap (7.2%, 50.6%). Heartsteel is in 50% of builds but wins 46.8%, and the tank cores win 47.0% to 47.2%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the tank build won 51.9% of 3,314 games, the AP build 50.3% of 9,097, and the bruiser build 49.6% of 730, a small sample.",
+  "Build A is the bruiser build. It is the default because Gragas is melee and the player's friends require health in a melee fighter's default build, and because tank items win less in Mayhem than in standard ARAM. Its order is reasoning from the kit; the bruiser sample is small.",
+  "Build B is the AP burst build for games where a teammate tanks, and build C the tank build for games where none does. The public pages do not split builds by team, so those conditions are reasoning.",
+  "Zhonya's Hourglass (15% of standard AP builds, 46% won) is left out because its effect is a button. Lich Bane (30%, 51% won) is left out of build B to keep Stormsurge; it is in the Spellblade group with no other item in this set."
+ ]
+}

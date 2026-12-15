@@ -1,0 +1,74 @@
+{
+ "champion": "Karma",
+ "title": "Karma",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer, the first item. Tear of the Goddess builds into Whispering Circlet. It is the most common Mayhem start (9.0% of games, 56.1% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water", "Dawncore"],
+   "why": "Inspire shields an ally for 80 to 280 plus 60% of ability power on an 8 to 10 second cooldown, and with Mantra it shields and speeds every ally near the target. Moonstone Renewer first: each shield chains 35% of its strength to another ally, and it gives 20 ability haste. Whispering Circlet third for heal and shield power. Ardent Censer fourth: every shielded ally gains 25% attack speed and 20 magic damage per hit, and Mantra-Inspire reaches several allies at once. Staff of Flowing Water fifth gives her and each shielded ally 45 ability power. Dawncore last (19% of standard builds, 54% won): it gains heal power and ability power from the mana regeneration on the items before it."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer only helps allies who basic attack. Echoes of Helia stores 35% of the damage from Inner Flame and Focused Resolve and adds it to the next shield as a heal. In standard ARAM it won 60% of the 11% of heal and shield builds that had it."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance and Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - team needs magic damage",
+   "items": ["Malignance", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Luden's Echo", "Void Staff"],
+   "why": "Inner Flame deals 60 to 260 plus 70% of ability power on a 5 to 9 second cooldown, and Mantra adds a second explosion. Malignance first: 90 ability power, 15 ability haste and 20 ultimate haste for Mantra's 34 to 40 seconds; it is in 66% of Mayhem builds. Shadowflame third: 110 ability power and 15 magic penetration. Rabadon's Deathcap fourth, when there is ability power for its 30% to multiply. Luden's Echo fifth adds 75 plus 5% of ability power to the first hit. Void Staff last once enemies have magic resist. This order follows the most common Mayhem core, Malignance, Shadowflame, Rabadon's Deathcap (7.9% of games, 48.0% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Inner Flame and Focused Resolve apply Grievous Wounds to every enemy hit. 75 ability power, 350 health and 15 ability haste. It takes the place of Staff of Flowing Water in build A or Luden's Echo in build B."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's makes Inner Flame and Focused Resolve slow by a further 30% and adds 400 health and 65 ability power. Banshee's Veil blocks one ability every 40 seconds, with 105 ability power and 40 magic resist. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 4th",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, which shortens Inner Flame, Inspire and Mantra and adds 60% of its ability power to each shield. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power, about 16 ability haste with Whispering Circlet, plus its own 15 ability haste and 12% heal and shield power. For build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Sword of Blossoming Dawn"],
+   "why": "Upgrade Stormsurge (rated A+ on her) and Upgrade Sword of Blossoming Dawn do nothing until the item is owned. Stormsurge fits build B in place of Luden's Echo; Sword of Blossoming Dawn fits build A."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the ability power cores lead, Malignance, Luden's Echo, Shadowflame (9.1% of games, 45.6% won) and Malignance, Shadowflame, Rabadon's Deathcap (7.9%, 48.0%). Karma wins 49.1% overall. The page lists no heal and shield core and gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 51.0% of 2,365 games and ability power builds 46.2% of 16,050. Both samples are large, so build A is heal and shield. Blitz rates Ardent Censer, Moonstone Renewer and Dawncore tier 1 for her in Mayhem, as well as the ability power items.",
+  "Build B follows the best-winning Mayhem ability power core and is labelled for teams short on magic damage. Her damage is 93% magic in ARAM.",
+  "Redemption, Mikael's Blessing, Locket of the Iron Solari and Zhonya's Hourglass are left out because their effect is a button. No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

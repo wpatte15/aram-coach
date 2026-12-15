@@ -1,0 +1,75 @@
+{
+ "champion": "Irelia",
+ "title": "Irelia",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Vampiric Scepter", "Boots"],
+   "why": "Vampiric Scepter builds into Blade of The Ruined King, the first item of build A, and into Ravenous Hydra, the first item of build B. Boots build into Mercury's Treads. This is the most common standard ARAM start in every build type (635 on-hit games)."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT BRUISER - default",
+   "items": ["Blade of The Ruined King", "Mercury's Treads", "Death's Dance", "Sundered Sky", "Wit's End", "Sterak's Gage"],
+   "why": "Blade of The Ruined King first: 40 attack damage, 25% attack speed, 10% life steal, and 9% of the target's current health on every attack. Ionian Fervor gives stacking attack speed after each ability hit, and Bladesurge resets on Marked targets, so she attacks and dashes many times per fight. Death's Dance second: 60 attack damage, 50 armor, and 30% of the damage she takes is delayed and removed by a takedown, which a Bladesurge reset often brings. Sundered Sky third: 400 health, and the first attack on each enemy every 10 seconds is a guaranteed critical strike that heals for 100% of base attack damage plus 6% of missing health. Wit's End fourth: 50% attack speed, 45 magic resist, 20% tenacity and 45 magic damage on every attack. Sterak's Gage last: 400 health, 20% tenacity, attack damage equal to 45% of base, and a shield of 60% of bonus health below 30% health."
+  },
+  {
+   "kind": "build",
+   "label": "B: HYDRA BRUISER - enemy has 0-1 tanks",
+   "items": ["Ravenous Hydra", "Mercury's Treads", "Sundered Sky", "Death's Dance", "Endless Hunger", "Sterak's Gage"],
+   "why": "Against enemies with small health pools, Blade of The Ruined King's share of current health is worth less. Ravenous Hydra first: 65 attack damage, 15 ability haste, 12% life steal, and every attack deals 40% of attack damage to enemies within 350 units of the target, with life steal on that damage. Its press-to-use part is not needed for the item to be worth buying. Bladesurge takes her into groups, so the cleave hits several enemies. Sundered Sky second for 400 health and its heal. Death's Dance third. Endless Hunger fourth: 65 attack damage, 20% tenacity, 5% omnivamp that rises by 15% for 8 seconds after a takedown, and ability haste from bonus attack damage. Sterak's Gage last for 400 health and its shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Spirit Visage", "Maw of Malmortius", "Jak'Sho, The Protean"],
+   "why": "Build A already has Wit's End. Spirit Visage gives 400 health and 50 magic resist and raises Sundered Sky's heal, Bladesurge's heal, life steal and Sterak's Gage's shield by 25%; it won 60% of the standard ARAM on-hit games it was in. Maw of Malmortius gives 60 attack damage, 40 magic resist and a shield against magic; it takes Sterak's Gage's place, because a player can hold only one of the two. Jak'Sho gives 350 health, 45 armor and 45 magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Blade of The Ruined King, Plated Steelcaps, Death's Dance won 57.4% of 237 standard ARAM games. Defiant Dance also cuts physical damage while she charges it. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack her. Buy one in place of Wit's End in build A or Endless Hunger in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: play A, or B adds one 3rd",
+   "items": ["Blade of The Ruined King", "Black Cleaver"],
+   "why": "Build A opens with Blade of The Ruined King, which is the item for large health pools. In build B buy one in place of Endless Hunger. Black Cleaver gives 400 health and 20 ability haste, and five physical hits cut the target's armor by 30% for the whole team."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 3rd item. VS SHIELDS: 3rd",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy she deals physical damage to and carries 450 health, 45 attack damage and 15 ability haste. Serpent's Fang halves the shields of enemies she damages, and Vanguard's Edge hits several of them. Buy either in place of Wit's End in build A or Endless Hunger in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon...): one 3rd",
+   "items": ["Wit's End", "Kraken Slayer", "Terminus"],
+   "why": "Ethereal Weapon makes her abilities apply on-hit effects, once per second per target, so Bladesurge applies Blade of The Ruined King. Dual Wield and Typhoon fire extra hits that apply on-hit effects. Move Wit's End up to third. Kraken Slayer gives 45 attack damage and 40% attack speed and every third attack deals 150 to 350 bonus damage; it won 64% of the standard ARAM on-hit games it was in, a small share. Terminus gives 35% attack speed, 30 magic damage on every attack and up to 30% armor and magic penetration."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Sterak's Gage", "Overlord's Bloodmail", "Titanic Hydra", "Heartsteel"],
+   "why": "For Goliath, Tank Engine, Celestial Body, Mad Scientist's large form and Heavy Hitter, whose attacks deal 3.5% of her maximum health. Sterak's Gage moves up: its shield is 60% of bonus health. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage. Titanic Hydra gives 600 health and adds 1% of maximum health to every attack; its press-to-use part is not needed for the item to be worth buying, and it cannot be held with Ravenous Hydra. Heartsteel gives 900 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "Trinity Force"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40%. Upgrade Sundered Sky halves its cooldown to 5 seconds. Upgrade Ravenous Hydra makes its cleave trigger on ability hits and raises its life steal to 20%. Upgrade Sheen adds 4% of the target's maximum health to Trinity Force's attack. Ultra Hydra is a quest to own Ravenous Hydra, Titanic Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Irelia wins 50.1% of games. Blade of The Ruined King is in 80.6% of builds (43.8% won), Death's Dance in 58% (45.8%), Sundered Sky in 46.6% (44.1%). The most common core is Blade of The Ruined King, Sundered Sky, Death's Dance (14.6% of games, 46.3% won). Every common core and every common item wins below her average, so the page does not show which build wins. It gives no game counts.",
+  "Blitz, standard ARAM without augments: on-hit builds won 57.6% of 2,622 games, bruiser builds 55.1% of 2,652, and AD builds 54.1% of 799. Blade of The Ruined King is in nearly every build.",
+  "Build A follows the most common core in both sources with Wit's End from the on-hit build and Sterak's Gage for a second health item. Blade of The Ruined King is in the default because it is in her most common core.",
+  "Build B leans on Blitz's AD build, where Ravenous Hydra is in 28% of games and Endless Hunger won 57% of a small share, and on Blitz's top Mayhem tier, which holds both. It is an indication, not a measured result for Mayhem.",
+  "Ability power items in Blitz's top tier (Rabadon's Deathcap, Shadowflame) are left out: the most common ability power item there, Hextech Gunblade, needs its button pressed, and no common Mayhem core uses ability power."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "champion": "Ekko",
+ "title": "Ekko",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Sheen", "Ruby Crystal"],
+   "why": "Sheen and Ruby Crystal both build into Dusk and Dawn, the first item of the build. 5.7% of Mayhem Ekko games start with these two (55.7% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: DUSK AND DAWN AP - default",
+   "items": ["Dusk and Dawn", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "82% of his damage in ARAM is magic. Timewinder deals 120 to 280 + 90% AP over two passes, Phase Dive's attack 40% AP, and Chronobreak 200 to 500 + 175% AP. Z-Drive Resonance triggers on every third hit on one target. Dusk and Dawn first: after each ability his next attack deals 75% base AD + 10% AP and applies on-hit effects a second time, which counts toward Z-Drive Resonance; it adds 60 AP, 300 health and 20% attack speed. It is in 82% of Mayhem Ekko builds. Shadowflame third: 110 AP, 15 magic penetration, and 120% damage below 40% health. Rabadon's Deathcap fourth: Dusk and Dawn, Shadowflame, Rabadon's Deathcap won 54.0% in 24.2% of Mayhem games. Stormsurge fifth and Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Banshee's Veil", "Riftmaker", "Rylai's Crystal Scepter"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability every 40 seconds. Riftmaker gives 70 AP, 350 health and up to 10% omnivamp in long fights; it won 54% in Blitz bruiser games. Rylai's Crystal Scepter gives 65 AP and 400 health and slows every target his abilities hit by 30%. All three are ability power items. The one bought takes Stormsurge's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy his magic damage touches, and adds 75 AP and 350 health. It takes Stormsurge's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy these 4th and 5th",
+   "items": ["Void Staff", "Liandry's Torment"],
+   "why": "Void Staff ignores 40% of magic resist; move it up from last. Liandry's Torment burns 1% of maximum health every 0.5 seconds for 3 seconds on every ability hit, and Timewinder hits twice. It takes Stormsurge's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: buy 4th and 5th",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP; Zealot (S-) adds 25% plus 5% per 100 AP. Rite of Ruin adds 25% and up to 20% more while he casts. Infinity Edge adds 25% chance and 30% crit damage. They take the places of Stormsurge and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Marksmage, Ethereal Weapon: 4th",
+   "items": ["Nashor's Tooth"],
+   "why": "Marksmage (A on arammayhem.com, Blitz tier 1) adds 75% of ability power to every basic attack. Ethereal Weapon (A+, Blitz tier 1) makes his abilities apply on-hit effects once per second per target. Nashor's Tooth gives 80 AP, 50% attack speed and 15 + 15% AP on-hit, which both augments multiply. It takes Stormsurge's place. Lich Bane is not an option: it shares the Spellblade group with Dusk and Dawn."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Dusk and Dawn", "Rabadon's Deathcap"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Stormsurge (A+ on arammayhem.com, Blitz tier 1): buy Stormsurge third. Upgrade Sheen upgrades every Spellblade item, so Dusk and Dawn already counts. The Wooglet's Witchcap quest (A+) needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Ekko wins 53.3%, tier S. Dusk and Dawn, Shadowflame, Rabadon's Deathcap is the most common core (24.2% of games, 54.0% won). Dusk and Dawn is in 82.3% of builds. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: Dusk and Dawn builds won 54.5% of 462 games, ability power builds 50.5% of 13,795, tank builds 54.8% of 420 and bruiser builds 50.9% of 226.",
+  "The build follows the most common Mayhem core, which also matches the best Blitz build type with a fair sample.",
+  "The tank build (Heartsteel, Mercury's Treads, Spirit Visage, Unending Despair) won the most in Blitz but is left out under the player's rule: Ekko is an assassin and mage, and those items are purely defensive. The set has one build because the data shows no second build type that the rule allows. Hextech Rocketbelt and Zhonya's Hourglass are left out because their effects are buttons."
+ ]
+}

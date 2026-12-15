@@ -1,0 +1,69 @@
+{
+ "champion": "Renekton",
+ "title": "Renekton",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Tunneler", "Glowing Mote"],
+   "why": "Tunneler builds into Sundered Sky, the first item, and into Sterak's Gage. Glowing Mote builds into Death's Dance. This is the most common start in Blitz's bruiser build (1,492 games)."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Sundered Sky", "Mercury's Treads", "Death's Dance", "Sterak's Gage", "Spirit Visage", "Eclipse"],
+   "why": "Sundered Sky first: 40 attack damage, 400 health, and the first attack on each champion every 10 seconds crits for 60% more and heals for 100% of base attack damage plus 6% of missing health. Cull the Meek heals more when he is low, so the two stack. Death's Dance third: 60 attack damage, 50 armor, and 30% of incoming damage delayed and wiped by a takedown. Sterak's Gage fourth: attack damage equal to 45% of base attack damage and a shield of 60% of bonus health; Dominus adds 300-700 health that counts toward it. Spirit Visage fifth: 50 magic resist, 400 health and 25% more healing from Cull the Meek (enhanced cap 200-600) and Sundered Sky. Eclipse last: two hits in 2 seconds deal 6% of the target's maximum health and give a shield, and Slice and Dice, Ruthless Predator and Cull the Meek each count as a hit."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Kaenic Rookern"],
+   "why": "Maw of Malmortius replaces Sterak's Gage: 60 attack damage, 40 magic resist and a magic shield. Only one Lifeline item can be held. Kaenic Rookern replaces Eclipse and moves up to fourth: 80 magic resist, 400 health and a magic shield worth 15% of maximum health, which Dominus raises."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; in Blitz's bruiser build, Sundered Sky, Plated Steelcaps, Death's Dance won 58.7% of 375 games. Buy Randuin's Omen in place of Spirit Visage against crit marksmen: 75 armor, 350 health and 30% less critical strike damage. Its press-to-use slow is not needed for the item to be worth buying. Thornmail in its place against melee attackers who heal."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: Cleaver 4th, Eclipse 5th",
+   "items": ["Black Cleaver", "Eclipse"],
+   "why": "Black Cleaver replaces Sterak's Gage: 45 attack damage, 400 health, 20 ability haste, and 30% armor reduction after five hits. Cull the Meek, Slice and Dice and three Ruthless Predator slashes apply the stacks within one rotation. Move Eclipse up to fifth: its 6% maximum health damage grows with tank health. In Blitz, Eclipse, Mercury's Treads, Black Cleaver won 54.2% of 306 games."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Chempunk Chainsword", "Thornmail"],
+   "why": "Chempunk Chainsword cuts healing with every physical hit and carries 45 attack damage and 450 health; buy it in place of Sterak's Gage. Thornmail cuts the healing of attackers who hit him and adds 75 armor; buy it in place of Spirit Visage when the healers attack in melee. No shield row: Ruthless Predator with 50 Fury destroys the target's shields."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Heartsteel", "Overlord's Bloodmail", "Titanic Hydra"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine and Mad Scientist's large form. Heartsteel adds 900 health and an attack for 70 + 6% of maximum health. Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Titanic Hydra adds 1% of maximum health to each attack and 3% to enemies behind the target; its press-to-use part is not needed for that. Buy one in place of Eclipse."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon...): buy 3rd",
+   "items": ["Blade of The Ruined King"],
+   "why": "Ethereal Weapon makes his abilities apply on-hit effects, so Cull the Meek and Slice and Dice add 9% of each target's current health. The Boom and the Bass and Flow of Spirit raise attack speed after each ability. Buy it in place of Eclipse."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Ravenous Hydra makes Cleave trigger on ability hits and raises life steal to 20%, which fits Cull the Meek; buy it third. Only one Hydra can be held, except with Ultra Hydra, which is a quest to own Profane, Ravenous and Titanic Hydra. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; only one can be held, except with Icathia's Fall, a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Renekton wins 45.68% of games. Sundered Sky is in 54% of builds and Death's Dance in 51%. The most common core is Sundered Sky, Eclipse, Death's Dance (6% of games, 48.3% won). Heartsteel is in 37% of builds (42.2% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 54.6% of 7,106 games, AD builds 52.2% of 594 and tank builds 48.6% of 762. Sundered Sky, Mercury's Treads, Death's Dance won 56.2% of 1,003 games. Spirit Visage (38%, 57% won) and Sterak's Gage (37%, 56% won) are the most common later items.",
+  "Build A follows that bruiser core with Sterak's Gage and Spirit Visage, which have health and win most often in standard ARAM. Those figures come from a queue without augments, so they are an indication for Mayhem.",
+  "There is no build B. The tank build wins least in both sources, and the AD and lethality builds win less than the bruiser build in Blitz; the lethality cores on arammayhem.com are within 1 point of the bruiser cores and carry no game counts.",
+  "Heartsteel is kept to the health augment row: its builds win 42.2% in Mayhem. Spear of Shojin (26%, 46.2% won) is left out in favour of Sterak's Gage and Spirit Visage."
+ ]
+}

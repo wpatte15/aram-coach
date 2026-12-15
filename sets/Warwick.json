@@ -1,0 +1,75 @@
+{
+ "champion": "Warwick",
+ "title": "Warwick",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1200g)",
+   "items": ["Tiamat"],
+   "why": "Tiamat builds into Stridebreaker, the first item of build A, and its cleave hits every enemy around the target. It is Blitz's most common bruiser start (560 games with or without a potion)."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Stridebreaker", "Mercury's Treads", "Blade of The Ruined King", "Spirit Visage", "Death's Dance", "Sterak's Gage"],
+   "why": "Stridebreaker first: 40 attack damage, 25% attack speed, 450 health and a cleave on every attack. Its press-to-use slow is not needed for the item to be worth buying. Blade of The Ruined King third: 9% of current health on every attack and 10% life steal. Blood Hunt's 70-220% attack speed against low-health targets raises how often it hits. It is in the most common core in both sources. Spirit Visage fourth: 50 magic resist, 400 health and 25% more from Jaws of the Beast's heal (25-75% of its damage), Eternal Hunger's heal and life steal. Death's Dance fifth for 50 armor and delayed damage. Sterak's Gage last: 45% of base attack damage and a shield worth 60% of bonus health. In Blitz, Stridebreaker, Mercury's Treads, Blade of The Ruined King won 54.1% of 318 games."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. Ruby Crystal builds into Spirit Visage. This is Blitz's most common tank start (203 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: TANK - when the team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Blade of The Ruined King", "Spirit Visage", "Titanic Hydra", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health and an attack for 70 + 6% of maximum health on each champion every 30 seconds. Blade of The Ruined King third keeps his damage; Heartsteel, Mercury's Treads, Blade of The Ruined King won 57.1% of 119 standard ARAM games. Spirit Visage fourth raises all his healing by 25%. Titanic Hydra fifth: 600 health, 1% of maximum health on each attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Jak'Sho last for both resists, raised by 30% after 5 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Wit's End", "Force of Nature", "Kaenic Rookern"],
+   "why": "Wit's End: 50% attack speed, 45 magic resist, 20% tenacity and 45 magic damage on every hit; buy it in place of Death's Dance in A. Blitz rates it in its top tier on him. Force of Nature (55 magic resist, 400 health, movement speed for Infinite Duress's leap) or Kaenic Rookern (80 magic resist and a magic shield) in place of Jak'Sho in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Stridebreaker, Plated Steelcaps, Blade of The Ruined King won 56.2% of 137 standard ARAM games. Randuin's Omen against crit marksmen: 75 armor, 350 health and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Thornmail against melee attackers who heal. Buy one in place of Sterak's Gage in A or Jak'Sho in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy this 4th",
+   "items": ["Thornmail"],
+   "why": "75 armor, 150 health and a healing cut on every enemy who attacks him; Blitz rates it in its top tier on Warwick, and it is in 42% of Blitz's bruiser builds. Buy it in place of Sterak's Gage in A or Jak'Sho in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Dual Wield, Deft...): 4th",
+   "items": ["Wit's End", "Kraken Slayer"],
+   "why": "For Dual Wield and Typhoon, which fire extra bolts that apply on-hit effects, Ethereal Weapon, which makes abilities apply them, and Deft (60% attack speed) and Still Here. Eternal Hunger's magic damage and Blade of The Ruined King already apply on every hit. Wit's End adds 45 magic damage per hit and Kraken Slayer a hit of 150-350 every third attack. Buy one in place of Death's Dance in A or Titanic Hydra in B. Blitz's on-hit build won 56.2% of 267 games."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play B",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine and Mad Scientist's large form. Play build B and buy Warmog's Armor (1000 health plus 12% of bonus health from items) or Overlord's Bloodmail (attack damage equal to 2.5% of bonus health) in place of Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises Ignore Pain to 40%. Upgrade Ravenous Hydra raises life steal to 20% and makes Cleave trigger on Jaws of the Beast; it replaces Stridebreaker or Titanic Hydra. Only one Hydra can be held, except with Ultra Hydra, a quest to own Profane, Ravenous and Titanic Hydra. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; only one can be held, except with Icathia's Fall."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Warwick wins 48.36% of games. Blade of The Ruined King is in 59% of builds and Heartsteel in 54%. The most common core is Heartsteel, Blade of The Ruined King, Spirit Visage (6.7%, 45.8% won); Sundered Sky, Blade of The Ruined King, Death's Dance is 1.9% (49.2% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 53.6% of 2,266 games, on-hit builds 56.2% of 267, AD builds 52.6% of 1,473 and tank builds 51.4% of 1,808.",
+  "Build A is Blitz's bruiser build, the largest sample with an above-average rate. Build B is the tank build for games with no other frontline; its Heartsteel, Mercury's Treads, Blade of The Ruined King core won 57.1% of 119 games. Both builds hold Blade of The Ruined King because it is in the most common core in both sources.",
+  "The on-hit build wins most in Blitz but on 267 games, and its cores have 9-20 games each; its items are in the on-hit augment row. The Mayhem Heartsteel cores win below his average.",
+  "There is no row for enemy tanks: Blade of The Ruined King, Jaws of the Beast (6-10% of maximum health) and Heartsteel already deal damage that grows with enemy health."
+ ]
+}

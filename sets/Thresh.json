@@ -1,0 +1,75 @@
+{
+ "champion": "Thresh",
+ "title": "Thresh",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of every build below. Giant's Belt also builds into Warmog's Armor and Jak'Sho."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Unending Despair", "Jak'Sho, The Protean", "Kaenic Rookern"],
+   "why": "Heartsteel first: 900 health, and his 450 range keeps him inside the 700 units it needs to charge, so each empowered attack adds permanent health. Warmog's Armor second: 1000 health, 12% more health from every item, and full regeneration between fights, which matters in a mode with no recall. Unending Despair third: 50 armor, and every 4 seconds a drain of 3% of bonus health from each enemy within 650 units that heals him for 250% of the damage dealt. He has no other healing. Jak'Sho fourth adds 45 armor and 45 magic resist and raises his bonus resists by 30% after five seconds of combat; the armor from Damnation souls is bonus armor, so it counts. Kaenic Rookern last: 80 magic resist and a shield against magic worth 15% of maximum health."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Kaenic Rookern", "Warmog's Armor", "Spirit Visage", "Unending Despair"],
+   "why": "Kaenic Rookern second: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage, so it grows with every health item. Spirit Visage fifth: 50 magic resist, and it raises Warmog's regeneration and Unending Despair's healing by 25%. Unending Despair stays as the last item for its healing and for the one or two enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Unending Despair", "Warmog's Armor", "Frozen Heart", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Unending Despair moves up to second for its 50 armor. Frozen Heart fifth: 75 armor, a 20% attack speed cut on every enemy champion within 700 units, and 20 ability haste; he uses its 400 mana. Jak'Sho last, so the build still has some magic resist. On arammayhem.com Plated Steelcaps are in 12% of his builds and Mercury's Treads in 33%; the site gives no game counts, so their win rates are not compared here."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail cuts the healing of enemies who basic attack him and gives 75 armor. Morellonomicon applies the same cut with magic damage, and 76% of his damage is magic: Death Sentence, Flay and The Box all apply it, so it reaches healers who never attack him. Its 75 ability power adds to Death Sentence (90% ratio), Flay (70%) and The Box (100%)."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 3rd item. FED MAGE: 2nd",
+   "items": ["Randuin's Omen", "Kaenic Rookern"],
+   "why": "For build A when one enemy does most of the damage. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Kaenic Rookern moves up from last."
+  },
+  {
+   "kind": "options",
+   "label": "TEAM DEALS MOSTLY MAGIC: buy this 4th",
+   "items": ["Abyssal Mask"],
+   "why": "Enemy champions within 700 units take 12% more magic damage from all sources. Thresh stands in front and holds enemies with Death Sentence and The Box, so the mark is on the enemies his team is hitting. It gives 350 health and 45 magic resist. Buy it in place of Jak'Sho when three or more allies deal magic damage. Blitz rates it in its second tier for him in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Both burn within 325 units plus bonus size, so he must stand close to enemies to use it. Buy it third. Icathia's Fall is a quest to own both. Blitz rates both items in its first tier for him."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability. Fortified raises bonus armor by 25% and adds 20. The armor from Damnation souls is bonus armor and grows all match. With either augment, buy two of these 75-armor items in place of Warmog's Armor and Kaenic Rookern."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Tank Engine, Goliath and Mad Scientist's large form; arammayhem.com rates the first three S on him. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage. Flay's charged attack deals up to 90% to 210% of his attack damage as bonus magic damage, so the attack damage is used. Titanic Hydra is left out: at his range its cleave is halved."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Thresh wins 51.6% of games. The most common core is Heartsteel, Warmog's Armor, Unending Despair (17.2% of games, 47.0% won). Build A follows it in its most common order.",
+  "Blitz, standard ARAM without augments: tank builds won 52.0% of 18,156 games and crit builds 38.3% of 379, so the crit build is left out. Heartsteel, Mercury's Treads, Warmog's Armor won 53.8% of 1,412 games, against 51.8% of 1,492 with Winter's Approach third.",
+  "Winter's Approach is left out: its Mayhem core wins 46.1% against 47.0% for the core without it, and leaving it out lets one start row serve all three builds.",
+  "Thornmail is in 32% of Mayhem builds and those win 43.1%. It is bought in reaction to a losing matchup, so the figure does not show the item is bad. It is kept for the healing row and the armor augment row.",
+  "Locket of the Iron Solari and Knight's Vow are left out because their effect is a button. Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

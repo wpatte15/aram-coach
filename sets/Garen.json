@@ -1,0 +1,81 @@
+{
+ "champion": "Garen",
+ "title": "Garen",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Phage", "Boots"],
+   "why": "Phage builds into Stridebreaker, the first item of both builds. Boots build into either pair."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["Stridebreaker", "Berserker's Greaves", "Phantom Dancer", "Infinity Edge", "Mortal Reminder", "Dead Man's Plate"],
+   "why": "Stridebreaker first: attack damage, attack speed and 450 health, and a cleave on every attack. Its press-to-use slow is not needed for the item to be worth buying. Judgment spins more times with attack speed and its spins can critically strike, so Phantom Dancer (65% attack speed, 25% crit chance, and walking through minions to reach a target) and then Infinity Edge (30% crit damage) raise his main damage ability. Mortal Reminder fifth: 30% armor penetration, a third 25% of crit chance, and a healing cut that most Mayhem games call for. Dead Man's Plate last for armor, health and the speed to reach a target."
+  },
+  {
+   "kind": "build",
+   "label": "B: BRUISER - when the team has no tank",
+   "items": ["Stridebreaker", "Mercury's Treads", "Black Cleaver", "Dead Man's Plate", "Spirit Visage", "Sterak's Gage"],
+   "why": "Black Cleaver second: each spin of Judgment adds a stack, so the 30% armor cut is up within one cast and the whole team hits into it. Dead Man's Plate and Spirit Visage cover both damage types, and Spirit Visage raises his passive regeneration and Courage's shield by 25%. Sterak's Gage last: attack damage equal to 45% of his base attack damage, and a shield from bonus health when he drops low."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Force of Nature", "Spirit Visage"],
+   "why": "In build A, buy Mercury's Treads in place of Berserker's Greaves and one of these in place of Dead Man's Plate, fourth instead of last. Force of Nature gives more magic resist and speed; Spirit Visage also raises his regeneration and shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Dead Man's Plate", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Move Dead Man's Plate up to fourth. Randuin's Omen in its place when the damage comes from crit marksmen: it cuts the damage of critical strikes."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A swaps Mortal Reminder for",
+   "items": ["Lord Dominik's Regards"],
+   "why": "35% armor penetration against Mortal Reminder's 30%, and up to 15% more damage against enemies with bonus health. A player can hold only one of Lord Dominik's Regards, Mortal Reminder and Black Cleaver. Build B already has Black Cleaver."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 1st (build B). VS SHIELDS: 2nd",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Build A cuts healing with Mortal Reminder. In build B, Chempunk Chainsword cuts healing and carries 450 health; buy it in place of Sterak's Gage. Serpent's Fang halves the shields of enemies he damages, and Judgment hits all of them."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy this 2nd",
+   "items": ["Infinity Edge"],
+   "why": "For It's Critical (50% crit chance) and for Soul Siphon, Tank It Or Leave It, Twin Fire, Zealot and Jeweled Bracelet (25% each). Crit damage is worth the most when the chance came free. With 50% or more from augments, Sterak's Gage can take Mortal Reminder's place in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Overlord's Bloodmail", "Sterak's Gage"],
+   "why": "For Goliath, Tank Engine and Mad Scientist's large form. Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Sterak's Gage shields for 60% of bonus health. Courage's shield also grows with bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays gold for each enemy burning, and Garen stands among them while he spins. Icathia's Fall is a quest that needs both items. Buy them in build B after Stridebreaker."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "The Collector", "Death's Dance", "Sundered Sky", "Ravenous Hydra", "Trinity Force"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Ravenous Hydra replaces Stridebreaker: a player can hold only one of them. Upgrade Sheen works with Trinity Force, which Decisive Strike triggers."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Garen wins 45.8% of games. The most common core is Stridebreaker, Phantom Dancer, Infinity Edge (25% of games, 51.3% won). Heartsteel is in 28% of builds (45.1% won).",
+  "Blitz, standard ARAM without augments: crit builds won 55.8% of 2,105 games, bruiser builds 54.1% of 3,694 and tank builds 50.6% of 5,776.",
+  "Build A follows the common core. Build B is Blitz's bruiser build with Spirit Visage and Sterak's Gage in the last two places, for games where he is the only frontline.",
+  "Heartsteel is in no row: it opens the tank build, which wins least in both sources.",
+  "Thornmail is left out, although Blitz rates it in its top tier here: Mortal Reminder and Chempunk Chainsword cut healing and add attack damage."
+ ]
+}

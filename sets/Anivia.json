@@ -1,0 +1,70 @@
+{
+ "champion": "Anivia",
+ "title": "Anivia",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Blasting Wand", "Tear of the Goddess"],
+   "why": "Blasting Wand builds into Rod of Ages, the first item, and Tear of the Goddess into Archangel's Staff, the third. Tear starts gaining mana from the first minute. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: MANA STACKING - default",
+   "items": ["Rod of Ages", "Sorcerer's Shoes", "Archangel's Staff", "Liandry's Torment", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Glacial Storm drains mana every second it is on and has a 2 to 4 second cooldown, so her damage depends on keeping it running. Rod of Ages first: 45 ability power, 350 health and 500 mana, growing by 30 ability power and 100 health over 10 minutes, and it heals her for a quarter of mana spent. Archangel's Staff third: 70 ability power and 600 mana, up to 360 more from Manaflow, and ability power equal to 1% of bonus mana. Liandry's Torment fourth: the storm hits every target in it again and again, so the burn of 1% of maximum health every 0.5 seconds never drops. Rabadon's Deathcap fifth, Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: Void Staff 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last to fourth. It ignores 40% of magic resist, and the storm deals its damage in many small ticks that each lose to magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health and adds a 30% slow to every storm tick, on top of the storm's own 20% to 60%. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Rebirth turns her into an egg once; both items keep the egg from being reached as fast."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every storm tick applies Grievous Wounds to each enemy inside it."
+  },
+  {
+   "kind": "options",
+   "label": "AUG MANA (Mind to Matter, Blue Barrier)",
+   "items": ["Malignance"],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana. Blue Barrier shields her for mana spent, and the storm spends mana every second. Malignance gives 600 more mana, 90 ability power and 20 ultimate haste, and the storm leaves a cursed zone under enemy champions it damages. Buy it in place of Liandry's Torment."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, so move Rabadon's Deathcap and its 30% up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Every storm tick can crit. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Liandry's Torment and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge; Flash Frost and a doubled Frostbite take a quarter of a fragile enemy's health. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button. Upgrade Zhonya's improves the button and is not worth taking.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Anivia wins 44.8%. The most common core is Rod of Ages, Archangel's Staff, Liandry's Torment (19.1% of games, 47.6% won). Malignance cores won 44.4% to 47.2%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 48.1% of 17,475 games, with Rod of Ages, Sorcerer's Shoes, Archangel's Staff at 48.8% of 2,007. A smaller build of 647 games with Rabadon's Deathcap third won 55.5%; Rabadon's won 57% there.",
+  "The set has one build, the common Mayhem core, with Rabadon's Deathcap fifth. Malignance is in the mana augment row instead of a second build, because neither source shows it winning more.",
+  "Zhonya's Hourglass is in 12% of standard ARAM builds and Blitz rates it in its top Mayhem tier here. It is left out because its effect is a button.",
+  "No purely defensive items, as the player decided for damage champions. Warmog's Armor and Kaenic Rookern from the standard-ARAM bruiser build are left out under that rule."
+ ]
+}

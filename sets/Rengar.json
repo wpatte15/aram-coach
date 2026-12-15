@@ -1,0 +1,75 @@
+{
+ "champion": "Rengar",
+ "title": "Rengar",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into Hubris, the first item of both builds. Long Sword builds into Caulfield's Warhammer, the other half of Hubris. This start was used in 704 and 589 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Hubris", "Mercury's Treads", "Sundered Sky", "Edge of Night", "Death's Dance", "Ravenous Hydra"],
+   "why": "Hubris first: 55 AD, 18 lethality and more AD per kill; it is in 87% of Mayhem Rengar builds. Sundered Sky third: his leap attack is the first attack on a target, and the item makes it a guaranteed crit for 60% bonus damage that heals him, once per 10 seconds per target; it adds 400 health. Edge of Night fourth: 250 health, 15 lethality and a spell shield. Death's Dance fifth: 50 armor, 30% of damage taken delayed, and the delay wiped with a heal on a takedown; it won 60% in Blitz bruiser games. Ravenous Hydra last: 12% life steal, and each Savagery attack cleaves 40% AD to enemies within 350 units. Its press-to-use part is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "Voltaic Cyclosword", "The Collector", "Profane Hydra", "Lord Dominik's Regards"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Voltaic Cyclosword third: leaps count as dashes for its energized attack, which deals 100 bonus damage and slows by 99% for 0.75 seconds. Hubris, Voltaic Cyclosword then Mercury's Treads won 56.7% of 178 Blitz games. The Collector fourth: an execute below 5% health. Profane Hydra fifth: 18 lethality and a cleave on every attack; its press-to-use part is not needed. Lord Dominik's Regards last: 35% armor penetration once enemies hold armor from levels and items; it won 58% in Blitz lethality games."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then this 3rd",
+   "items": ["Plated Steelcaps", "Death's Dance"],
+   "why": "Buy Plated Steelcaps in place of Mercury's Treads, and move Death's Dance up to third in build A or buy it in place of Profane Hydra in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Spirit Visage"],
+   "why": "Maw of Malmortius gives 60 AD, 40 magic resist and a magic shield below 30% health. Spirit Visage gives 400 health and 50 magic resist and raises healing received by 25%, which includes Battle Roar's heal."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Black Cleaver", "Lord Dominik's Regards"],
+   "why": "Black Cleaver cuts armor by up to 30% for the whole team and adds 400 health; take it in build A. Lord Dominik's Regards gives 35% armor penetration and up to 15% more damage to targets with bonus health; move it up in build B. Both are in the Fatality group; only one can be held."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 3rd. VS SHIELDS: 4th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts enemy healing with his physical damage and carries 450 health. Serpent's Fang halves the shields of enemies he damages and gives 15 lethality."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy 3rd and 4th",
+   "items": ["Infinity Edge", "The Collector", "Lord Dominik's Regards"],
+   "why": "For It's Critical (50%), Soul Siphon, Tank It Or Leave It and Zealot (25% each). Infinity Edge raises crit damage by 30%, which is worth the most when the chance came free; Hubris, The Collector, Infinity Edge is the most common Mayhem core (25.5%, 50.4% won). Lord Dominik's Regards only against armor."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Goliath or Tank Engine: buy one 3rd",
+   "items": ["Heartsteel", "Overlord's Bloodmail"],
+   "why": "Goliath (S on arammayhem.com, Blitz tier 1) gives 35% bonus health and Tank Engine adds 5% maximum health per takedown. Heartsteel gives 900 health and an attack every 30 seconds per target for 70 + 6% maximum health. Overlord's Bloodmail gives 550 health and AD equal to 2.5% of bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge", "Ravenous Hydra", "Death's Dance", "Sundered Sky"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Ravenous Hydra makes Cleave trigger on ability hits; in build B it replaces Profane Hydra, because only one Cleave item can be held."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Rengar wins 49.9%. The most common core is Hubris, The Collector, Infinity Edge (25.5% of games, 50.4% won). Hubris is in 87% of builds and The Collector in 82%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: lethality builds won 51.1% of 2,403 games, crit with lethality 48.5% of 2,533, crit 48.4% of 366 and bruiser 51.1% of 189. Death's Dance won 60% and Mercury's Treads 57% in the bruiser sample, which is small.",
+  "Build A keeps Hubris first, as in nearly every Mayhem build, and then adds Sundered Sky, Edge of Night and Death's Dance for health and armor. This follows the player's rule that a melee fighter's default build has health. Blitz rates Death's Dance, Edge of Night and Ravenous Hydra tier 1 on Rengar in Mayhem.",
+  "Build B is the lethality build, which won the most in the large Blitz samples; that queue has no augments. The Collector and Infinity Edge are kept for the crit augment row.",
+  "Sterak's Gage (tier 3) and Blade of The Ruined King are left out of the main rows; Blade is not in his common cores."
+ ]
+}

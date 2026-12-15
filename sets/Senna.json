@@ -1,0 +1,69 @@
+{
+ "champion": "Senna",
+ "title": "Senna",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Pickaxe", "Dagger"],
+   "why": "Pickaxe builds into Statikk Shiv, the first item of build A. Dagger builds into Berserker's Greaves. This is the most common start in her standard ARAM AD build (1,465 games) and 6.88% of Mayhem starts (50.6% won). The 275 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AD - default",
+   "items": ["Statikk Shiv", "Berserker's Greaves", "Black Cleaver", "Rapid Firecannon", "Infinity Edge", "Bloodthirster"],
+   "why": "Her attacks fire slowly and deal bonus damage, and Mist adds attack damage, range and crit chance as the match goes on. Piercing Darkness deals 40% of bonus attack damage and heals allies for 40% of bonus attack damage + 50% of ability power, Last Embrace deals 70% of bonus attack damage and roots, and Dawning Shadow 115%. Statikk Shiv first: 45 attack damage, 45 ability power for her heals and shields, 30% attack speed, and three empowered attacks of 60 magic damage that bounce to 5 targets. Black Cleaver third: 45 attack damage, 400 health, 20 ability haste, and up to 30% armor reduction that helps every physical damage dealer on the team. Rapid Firecannon fourth: 35% attack speed, 25% crit chance, and energized attacks with 35% more range, up to 150. Infinity Edge fifth: 75 attack damage, 25% crit chance and 30% crit damage. Bloodthirster last: 80 attack damage and 15% life steal."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Kindlegem", "Forbidden Idol"],
+   "why": "Both build into Sword of Blossoming Dawn, the first item of build B. Kindlegem also builds into Moonstone Renewer. Kindlegem and Forbidden Idol is 4.15% of Mayhem starts and wins 55.6%, the highest of her five common starts."
+  },
+  {
+   "kind": "build",
+   "label": "B: HEALER - team has damage, no healer",
+   "items": ["Sword of Blossoming Dawn", "Ionian Boots of Lucidity", "Moonstone Renewer", "Ardent Censer", "Dawncore", "Staff of Flowing Water"],
+   "why": "Piercing Darkness heals allies for 100 + 50% of ability power every 15 seconds and Dawning Shadow shields every ally on the map for 200 + 50% of ability power. Take this build when the team already has four damage dealers. Sword of Blossoming Dawn first: 45 ability power, 200 health, 12% heal and shield power, attack speed from heal and shield power, and every attack heals the ally nearby with the least health. Ionian Boots of Lucidity second for 10 ability haste. Moonstone Renewer third: each heal or shield chains 30% of a heal or 35% of a shield to a second ally. Ardent Censer fourth: allies she heals or shields gain 25% attack speed and 20 magic damage on-hit for 6 seconds. Dawncore fifth: 16% heal and shield power plus more from mana regeneration. Staff of Flowing Water last: allies she heals gain 45 ability power for 6 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A, buy this 4th",
+   "items": ["Blade of The Ruined King"],
+   "why": "6% of the target's current health per attack, with 40 attack damage, 25% attack speed and 10% life steal. Black Cleaver already removes up to 30% armor. It takes Rapid Firecannon's place. It is in 94% of her standard ARAM on-hit builds."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: A, swap Black Cleaver for",
+   "items": ["Mortal Reminder", "Chempunk Chainsword"],
+   "why": "Both apply Grievous Wounds with her physical damage. Mortal Reminder gives 30% armor penetration and 25% crit chance. Chempunk Chainsword keeps 450 health and 15 ability haste with 45 attack damage. Mortal Reminder cannot be held with Black Cleaver."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: A, buy one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Bloodthirster moves up from last. Immortal Shieldbow shields for 320 to 560 below 30% health and gives 25% crit chance. Maw of Malmortius against magic burst; it cannot be held with Immortal Shieldbow. She has 530 base health, the lowest of these marksmen. Last Embrace roots the diver and Curse of the Black Mist makes her unselectable."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BOOSTS HEALS/SHIELDS: use build B",
+   "items": ["Sword of Blossoming Dawn", "Moonstone Renewer", "Ardent Censer"],
+   "why": "For Spirit Bomb, Enchanting Butterflies, First-Aid Kit (20% heal and shield power), All For You (30% stronger heals and shields on allies), Critical Healing and Wee Woo Wee Woo. These scale with healing done, which build B maximizes. These are the first three items of build B. Mercy's Strike adds 2% of the target's maximum health per 10% heal and shield power to an empowered attack, so it also favors build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn", "Infinity Edge", "The Collector"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sword of Blossoming Dawn (Blitz tier 1 on her) raises its ally healing by 250% and gives 100% attack speed: buy it first, and in build A in Black Cleaver's place. Upgrade Infinity Edge: buy it third in build A. Upgrade Collector: The Collector takes Bloodthirster's place in build A."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Senna wins 47.52% of games. The most common core is The Collector, Rapid Firecannon, Infinity Edge (7.2% of games, 45% won). Statikk Shiv, Runaan's Hurricane, Titanic Hydra is 1.9% (52.8% won), and Statikk Shiv has the best win rate of her five most built items (43.91%, 51.6% won).",
+  "Blitz, standard ARAM without augments: AD builds won 52.4% of 5,020 games, led by Statikk Shiv, Boots of Swiftness, Black Cleaver (54.2% of 1,543). On-hit builds won 54.3% of 1,513 and crit builds 49.0% of 11,435.",
+  "Build A is the Blitz AD build: Statikk Shiv first wins more than The Collector first in both data sets. It uses Berserker's Greaves, not the more common Boots of Swiftness (58% of AD builds, 53% won), because the player's rule for champions that are neither tanks nor fighters asks for the offensive pair. Lord Dominik's Regards is left out because it cannot be held with Black Cleaver.",
+  "Build B is the healer build. Blitz has no standard ARAM figures for it; its support is the Mayhem start (Kindlegem and Forbidden Idol, 4.15% of games, 55.6% won) and Blitz's Mayhem tiers (Sword of Blossoming Dawn and Moonstone Renewer tier 1, Ardent Censer, Dawncore and Staff of Flowing Water tier 2). That sample is small.",
+  "Titanic Hydra is left out: its main effect is a button and its passive is small on a ranged champion. Randuin's Omen and Jak'Sho, The Protean are left out under the player's rule against purely defensive items."
+ ]
+}

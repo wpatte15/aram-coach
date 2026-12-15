@@ -1,0 +1,68 @@
+{
+ "champion": "Qiyana",
+ "title": "Qiyana",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into Hubris, the first item. Long Sword builds into Caulfield's Warhammer, the other half of Hubris. This start was used in 1,183 Blitz lethality games."
+  },
+  {
+   "kind": "build",
+   "label": "A: LETHALITY - default",
+   "items": ["Hubris", "Ionian Boots of Lucidity", "Axiom Arc", "Voltaic Cyclosword", "Profane Hydra", "Serylda's Grudge"],
+   "why": "85% of her damage in ARAM is physical. Edge of Ixtal deals 90% bonus AD, Audacity 50%, and Supreme Display of Talent 125% bonus AD plus 10% of the target's maximum health. Hubris first: it is in 94% of Mayhem Qiyana builds. Ionian Boots for 10 ability haste. Axiom Arc third: each takedown within 3 seconds refunds 15% + 0.15% per lethality of her 120 second ultimate. Voltaic Cyclosword fourth: Terrashape and Audacity are dashes, which build its energized attack faster for 100 damage and a 99% slow; it is in 67% of Blitz lethality builds (49% won). Profane Hydra fifth: 18 lethality and a 40% AD cleave on every attack; its press-to-use part is not needed for the item to be worth buying. Hubris, Axiom Arc, Profane Hydra won 51.6% in Mayhem. Serylda's Grudge last: 35% armor penetration once enemies hold armor."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy this 4th",
+   "items": ["Edge of Night"],
+   "why": "50 AD, 15 lethality, 250 health and a spell shield that blocks one ability every 40 seconds. It takes Voltaic Cyclosword's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: buy this 4th",
+   "items": ["Death's Dance"],
+   "why": "60 AD and 50 armor, and 30% of damage taken is delayed and wiped by a takedown. It takes Profane Hydra's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy this 4th",
+   "items": ["Maw of Malmortius"],
+   "why": "60 AD, 40 magic resist and a magic shield below 30% health. It takes Profane Hydra's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy this 5th",
+   "items": ["Lord Dominik's Regards"],
+   "why": "35% armor penetration and up to 15% more damage to targets with bonus health. It takes Serylda's Grudge's place, because both are in the Fatality group. It won 56% in 5% of Blitz lethality builds, a small share."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 4th. VS SHIELDS: 4th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts enemy healing with her physical damage and carries 45 AD and 450 health. Serpent's Fang halves the shields of enemies she damages and gives 15 lethality; Blitz rates it tier 1 on Qiyana in Mayhem. Either takes Profane Hydra's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet or crit: 4th, 5th",
+   "items": ["The Collector", "Infinity Edge", "Lord Dominik's Regards"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets her abilities crit and gives 25% crit chance; It's Critical gives 50%. The Collector, Infinity Edge and Lord Dominik's Regards each add 25% chance; Infinity Edge adds 30% crit damage. They take the places of Voltaic Cyclosword, Profane Hydra and Serylda's Grudge; Lord Dominik's Regards and Serylda's Grudge cannot be held together."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is A+ on arammayhem.com. Upgrade Ravenous Hydra makes its cleave trigger on ability hits; Ravenous Hydra then replaces Profane Hydra, because only one Cleave item can be held."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Qiyana wins 47.9%. The most common core is Hubris, The Collector, Axiom Arc (25.1% of games, 45.5% won). Hubris, Axiom Arc, Serylda's Grudge wins 49.9% (10.1%) and Hubris, Axiom Arc, Profane Hydra 51.6% (2.9%). The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: lethality builds won 47.7% of 5,604 games and crit builds 38.3% of 441. In lethality builds, Voltaic Cyclosword won 49% and Profane Hydra 52%; The Collector won 46%.",
+  "The build follows the Hubris and Axiom Arc cores and leaves out The Collector, which wins less than the other third items in both sources; it is in the crit augment row.",
+  "The data shows no second build type with a better result, so the set has one build. Qiyana is an assassin only, so no purely defensive item is in this set and the boots are the offensive pair."
+ ]
+}

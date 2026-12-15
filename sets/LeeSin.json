@@ -1,0 +1,69 @@
+{
+ "champion": "LeeSin",
+ "title": "Lee Sin",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Caulfield's Warhammer", "Long Sword"],
+   "why": "Caulfield's Warhammer builds into Eclipse and Hubris, the first items of the two builds. Long Sword builds into Eclipse. Blitz shows this start in 3,417 games of his bruiser build."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Eclipse", "Mercury's Treads", "Sundered Sky", "Black Cleaver", "Death's Dance", "Sterak's Gage"],
+   "why": "Eclipse first: two hits within 2 seconds deal 6% of maximum health and give a shield, and Sonic Wave into Resonating Strike is two hits. Sundered Sky third: 400 health, and the first attack on each champion, once per 10 seconds, crits and heals him. Flurry gives his two attacks after each ability extra attack speed. Black Cleaver fourth: 400 health and a 30% armor cut for the team. Death's Dance fifth for 50 armor. Sterak's Gage last: 400 health and a shield of 60% of bonus health below 30% health."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "Eclipse", "Axiom Arc", "Death's Dance", "Serpent's Fang"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Hubris first: bonus attack damage per kill. Eclipse third for its shield and maximum-health hit. Axiom Arc fourth: each takedown refunds part of Dragon's Rage's 110/85/60s cooldown, and the refund grows with lethality. Death's Dance fifth for armor. Serpent's Fang last for 15 lethality and halved enemy shields."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Spirit Visage", "Kaenic Rookern"],
+   "why": "Both builds already have Mercury's Treads. Maw of Malmortius gives attack damage, 40 magic resist and a magic shield; only one of it and Sterak's Gage can be held. Spirit Visage gives 400 health and 50 magic resist and raises Iron Will's omnivamp healing and Safeguard's shield by 25%. Kaenic Rookern gives 80 magic resist and a magic shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Death's Dance", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Blitz's core Eclipse, Plated Steelcaps, Death's Dance won 48.4% of 413 games, his best bruiser core. Move Death's Dance up to fourth. Randuin's Omen cuts crit damage by 30%; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 5th. VS SHIELDS: 5th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword gives 450 health and inflicts Grievous Wounds on every physical hit; in build A it replaces Sterak's Gage. Serpent's Fang halves the shields of enemies he damages; build B already has it."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT (Jeweled Gauntlet): 3rd",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "Jeweled Gauntlet is rated S on him: his abilities can crit, including Dragon's Rage at 200% bonus AD. The Collector adds 25% crit chance; Infinity Edge adds 30% crit damage. Buy them in build B in place of Axiom Arc and Serpent's Fang."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 4th",
+   "items": ["Overlord's Bloodmail", "Heartsteel"],
+   "why": "Goliath (35% bonus health) is rated S- on him. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, and Heartsteel's stacking hit adds permanent health. Blitz rates Heartsteel in his top tier. Buy one in build A in place of Death's Dance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "The Collector", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is rated A+ on him. Upgrade Ravenous Hydra lets the cleave trigger on ability hits; the Hydra's press-to-use part is not needed for its stats to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Lee Sin wins 46.08%, tier C. Hubris is in 80.2% of builds at 44.2% won. The best-won common core is Hubris, Eclipse, Death's Dance (5.9% of games, 46.7%). arammayhem.com gives no game counts. Blitz ranks him in its lowest Mayhem tier.",
+  "Blitz, standard ARAM without augments: Bruiser won 46.4% of 9,370 games, Lethality 45.0% of 3,084, Bruiser/Lethality 43.6% of 2,344 and Crit/Lethality 39.5% of 794.",
+  "Build A is the bruiser build: it won the most in the largest sample, and it carries health, which the player's rule asks for in a melee fighter's default. The gaps between builds are small and every build is below 50%.",
+  "Build B keeps the Hubris build that most Mayhem players buy, for games with 0-1 tanks, and drops The Collector: the Crit/Lethality build won 39.5%.",
+  "Ally-trigger support items are left out: Safeguard shields one ally on an 8-second cooldown, and its shield scales only with ability power, which this set does not buy."
+ ]
+}

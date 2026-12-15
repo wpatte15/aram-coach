@@ -1,0 +1,75 @@
+{
+ "champion": "Janna",
+ "title": "Janna",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer, the first item. Tear of the Goddess builds into Whispering Circlet and starts its mana stacking at once. It is the most common Mayhem start (23% of games, 57.4% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water", "Dawncore"],
+   "why": "Eye of the Storm shields one ally for 80 to 240 plus 55% of ability power on a 12 to 16 second cooldown, and Monsoon heals 300 to 600 plus 150% of ability power. Moonstone Renewer first: every shield chains 35% of its strength to a second ally, and it gives 20 ability haste. Whispering Circlet third: 8% heal and shield power plus more from its stacked mana. Ardent Censer fourth: the shielded ally gains 25% attack speed and 20 magic damage per hit, and Eye of the Storm also gives that ally 10 to 30 attack damage. Staff of Flowing Water gives her and the shielded ally 45 ability power. Dawncore last: it gains heal power and ability power from the mana regeneration on the items before it."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer only helps allies who basic attack. Echoes of Helia stores 35% of the damage from Howling Gale and Zephyr and adds it to the next shield as a heal, and gives 20 ability haste."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Horizon Focus", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Howling Gale deals up to 285 plus 80% of ability power and Zephyr 175 plus 50%. Luden's Echo first: 100 ability power and an extra 75 plus 5% of ability power on the first hit. Horizon Focus third: a charged Howling Gale travels past 600 units, so it marks targets for 10% more damage. Shadowflame fourth, Rabadon's Deathcap fifth when there is ability power for its 30% to multiply, Void Staff last once enemies have magic resist. Her damage is 89% magic in ARAM."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Howling Gale and Zephyr apply Grievous Wounds to every enemy they hit. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's makes Howling Gale and Zephyr slow by a further 30% and adds 400 health and 65 ability power. Banshee's Veil blocks one ability every 40 seconds, against a hook or a single engage spell, with 105 ability power and 40 magic resist. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 4th",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap is 130 ability power and 30% more of the total, so it shortens every cooldown and adds 55% of its ability power to each shield. It takes the place of Staff of Flowing Water in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power; with Whispering Circlet that is above 24% attack speed, about 16 ability haste, on top of its own 15 ability haste and 12% heal and shield power."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn", "Stormsurge"],
+   "why": "Upgrade Sword of Blossoming Dawn and Upgrade Stormsurge do nothing until the item is owned. Sword of Blossoming Dawn fits build A and Stormsurge fits build B."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Moonstone Renewer, Whispering Circlet, Ardent Censer (6.1% of games, 56.4% won). The ability power core Luden's Echo, Horizon Focus, Shadowflame won 46.9%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 51.8% of 5,550 games and ability power builds 47.0% of 3,776. Build A is the default; build B is kept for teams with no other magic damage.",
+  "Build A follows the common core and adds Staff of Flowing Water (9% of standard builds, 62% won, a small share) and Dawncore last for its scaling. Imperial Mandate (34% of Mayhem builds, 51.8% won) is left out: Howling Gale is her only immobilizing ability and its cooldown is 14 seconds.",
+  "Redemption, Mikael's Blessing, Shurelya's Battlesong and Locket of the Iron Solari are left out because their effect is a button and the player does not press item buttons. Diadem of Songs is in 42% of Mayhem builds but is not on this patch's ARAM shop sheet.",
+  "No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

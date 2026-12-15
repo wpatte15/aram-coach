@@ -1,0 +1,141 @@
+{
+  "champion": "Rakan",
+  "title": "Rakan",
+  "patch": "16.24",
+  "written": "2026-12-14",
+  "rows": [
+    {
+      "kind": "start",
+      "label": "START for A (1400g)",
+      "items": [
+        "Giant's Belt",
+        "Ruby Crystal"
+      ],
+      "why": "Both build into Heartsteel, the first item of build A. The 100 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "A: TANK ENGAGE - default",
+      "items": [
+        "Heartsteel",
+        "Mercury's Treads",
+        "Warmog's Armor",
+        "Unending Despair",
+        "Zeke's Convergence",
+        "Jak'Sho, The Protean"
+      ],
+      "allow": [
+        "Heartsteel",
+        "Warmog's Armor",
+        "Unending Despair",
+        "Zeke's Convergence",
+        "Jak'Sho, The Protean"
+      ],
+      "why": "This is how Rakan is built in both sources: Heartsteel is in 73% of Mayhem builds, Heartsteel, Warmog's Armor, Unending Despair is the most common Mayhem core (10.8% of games, 49.1% won, the best of his listed cores), and tank builds are 6,675 of his standard ARAM games (52.5% won). He engages by dashing into the enemy team at 300 range, so he has to live through the seconds after Grand Entrance. Heartsteel first: 900 health and an empowered attack of 70 + 6% of maximum health on each champion he dives. Mercury's Treads: 64% of standard ARAM tank builds, 54% won. Warmog's Armor third: 1000 health, 12% more health from items and full regeneration between fights. Unending Despair fourth: 400 health, 50 armor and a drain of 3% of bonus health from every enemy within 650 units every 4 seconds. Zeke's Convergence fifth (51% of standard tank builds, 53% won): casting The Quickness starts a 5-second storm around him that damages and slows enemies within 350 units by 30%, with no button. Jak'Sho last: 45 armor and 45 magic resist, raised by 30% after 5 seconds in a fight. The rule against purely defensive items is for fragile champions; Rakan is a melee engage champion built as a tank in most games, so it is not applied to this build."
+    },
+    {
+      "kind": "start",
+      "label": "START for B (1400g)",
+      "items": [
+        "Lost Chapter"
+      ],
+      "why": "Lost Chapter builds into Malignance, the first item of build B. The 200 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "B: AP ENGAGE - your team has another tank",
+      "items": [
+        "Malignance",
+        "Ionian Boots of Lucidity",
+        "Stormsurge",
+        "Cosmic Drive",
+        "Rylai's Crystal Scepter",
+        "Rabadon's Deathcap"
+      ],
+      "why": "Grand Entrance dashes in and knocks up for 70 to 270 plus 80% of ability power, and The Quickness charms everyone he touches for 100 to 300 plus 50%. Malignance first: The Quickness deals ultimate damage, so its burning zone appears under each charmed enemy, and 20 ultimate haste shortens the 90 to 130 second cooldown. Stormsurge third: Grand Entrance plus The Quickness often deal 25% of a target's health in 2.5 seconds, which calls its lightning. Cosmic Drive fourth: 350 health, 25 ability haste and movement speed after each hit. Rylai's fifth: 400 health and a 30% slow on every hit. He fights at 300 range, so two health items are in the default. Rabadon's Deathcap last. Standard ARAM ability power builds won 54.7% of 433 games against 52.5% of 6,675 for tank builds; the sample is small and comes from games where a player chose it, so it is the alternative and not the default."
+    },
+    {
+      "kind": "options",
+      "label": "VS MOSTLY MAGIC: A buys one 3rd",
+      "items": [
+        "Kaenic Rookern",
+        "Force of Nature"
+      ],
+      "allow": [
+        "Kaenic Rookern",
+        "Force of Nature"
+      ],
+      "why": "For build A when three or more enemies deal magic damage. Kaenic Rookern: 80 magic resist, 400 health and a shield against magic worth 15% of maximum health; it won 53% in 16% of standard ARAM tank builds. Force of Nature: 55 magic resist, 400 health and movement speed, with more magic resist after taking ability damage."
+    },
+    {
+      "kind": "options",
+      "label": "VS MOSTLY PHYSICAL: A boots, then one 3rd",
+      "items": [
+        "Plated Steelcaps",
+        "Randuin's Omen",
+        "Thornmail"
+      ],
+      "allow": [
+        "Randuin's Omen",
+        "Thornmail"
+      ],
+      "why": "For build A when three or more enemies deal physical damage. Plated Steelcaps in place of Mercury's Treads (23% of standard ARAM tank builds, 50% won). Randuin's Omen against critical strikes: 75 armor, 350 health and 30% less damage from crits. Thornmail against attackers who heal: 75 armor, and Grievous Wounds on whoever attacks him."
+    },
+    {
+      "kind": "options",
+      "label": "TEAM OF ATTACKERS: buy 4th",
+      "items": [
+        "Ardent Censer"
+      ],
+      "why": "Battle Dance shields an ally for 50 to 150 plus 70% of ability power and can be recast for free onto a second ally, and Gleaming Quill heals allies he touches after it hits. Ardent Censer gives each of them 25% attack speed and 20 magic damage per hit. It takes the place of Cosmic Drive. Blitz rates it tier 3 for him in Mayhem, so buy it only for allies who basic attack."
+    },
+    {
+      "kind": "options",
+      "label": "VS BIG HEALING: buy one 4th",
+      "items": [
+        "Thornmail",
+        "Morellonomicon"
+      ],
+      "why": "Build A takes Thornmail: 75 armor, 150 health, and champions who attack him get Grievous Wounds, which cuts their healing. Build B takes Morellonomicon: 75 ability power and 350 health, and his magic damage applies Grievous Wounds. Thornmail won 45% in Mayhem and 49% in standard ARAM, so buy it only against heavy healing.",
+      "allow": [
+        "Thornmail"
+      ]
+    },
+    {
+      "kind": "options",
+      "label": "ENEMIES BUY MAGIC RESIST: B buys this 4th",
+      "items": [
+        "Void Staff"
+      ],
+      "why": "Void Staff ignores 40% of magic resist. In build A it takes the place of Rylai's."
+    },
+    {
+      "kind": "options",
+      "label": "AUG Eureka (haste from AP): B buys 3rd",
+      "items": [
+        "Rabadon's Deathcap"
+      ],
+      "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, which shortens Grand Entrance and The Quickness."
+    },
+    {
+      "kind": "options",
+      "label": "AUG NAMES AN ITEM: buy that item",
+      "items": [
+        "Stormsurge",
+        "Sunfire Aegis",
+        "Hollow Radiance"
+      ],
+      "why": "Upgrade Stormsurge does nothing until Stormsurge is owned. It is already third in both builds; buy it second. Upgrade Immolate upgrades Sunfire Aegis or Hollow Radiance; with it, build A buys one of them 3rd: Sunfire Aegis against physical damage, Hollow Radiance against magic damage.",
+      "allow": [
+        "Sunfire Aegis",
+        "Hollow Radiance"
+      ]
+    }
+  ],
+  "basis": [
+    "arammayhem.com, Mayhem games, patch 26.24: the common cores are tank items, Heartsteel, Warmog's Armor, Unending Despair (10.8% of games, 49.1% won). Rakan wins 47.8%. Blitz, standard ARAM without augments: tank builds won 52.5% of 6,675 games and ability power builds 54.7% of 433, a small sample.",
+    "The game classes Rakan as a support only. The player's rule against purely defensive items is about fragile champions, and Rakan is a melee engage champion built as a tank in most games in both sources, so build A is the tank build, through `allow`. Build B is the ability power build that the smaller sample favours, for games where another ally can stand in front.",
+    "Because he fights at 300 range, build B carries 750 health through Cosmic Drive and Rylai's, both ability power items. The ability power build with no health (Luden's Echo, Shadowflame) is left out.",
+    "Locket of the Iron Solari, Knight's Vow, Shurelya's Battlesong, Hextech Rocketbelt and Zhonya's Hourglass are left out because their effect is a button. Winter's Approach is in 36% of Mayhem builds and 62% of standard ARAM tank builds; build A leaves it out because the Mayhem core with it won 46.5% against 49.1% for the core with Warmog's Armor."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+ "champion": "Malphite",
+ "title": "Malphite",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A, B (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of builds A and B. It was the start in 1558 standard-ARAM tank games on Blitz."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Unending Despair",
+    "Thornmail",
+    "Warmog's Armor",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "On Blitz, Heartsteel, Mercury's Treads, Unending Despair won 59.8% of 482 standard-ARAM games, the best of the tank cores. Malphite's damage comes from armor: Ground Slam deals 40% of armor, Thunderclap's attacks add 15% of armor twice, and Thunderclap raises bonus armor by up to 30%, or 90% while active. Unending Despair and Thornmail give 50 and 75 armor, so they come before Warmog's Armor. Jak'Sho last gives 45 armor and 45 magic resist that grow 30% in long fights."
+  },
+  {
+   "kind": "build",
+   "label": "B: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Thornmail",
+    "Frozen Heart",
+    "Unending Despair",
+    "Randuin's Omen"
+   ],
+   "why": "Against physical damage every armor point is defense and Ground Slam damage. Plated Steelcaps cut basic attack damage by 10% and won 52.3% in Mayhem against 49.4% for Mercury's Treads. Malphite uses mana, so Frozen Heart's 400 mana is used, and it slows enemy attack speed by 20% on top of Ground Slam's 30-50% cripple. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor and passive alone justify it."
+  },
+  {
+   "kind": "start",
+   "label": "START for C (1400g)",
+   "items": [
+    "Lost Chapter"
+   ],
+   "why": "Lost Chapter builds into Malignance, the first item of build C. Lost Chapter with or without a potion was the start in 8611 of 13177 standard-ARAM AP games on Blitz."
+  },
+  {
+   "kind": "build",
+   "label": "C: AP DAMAGE - team has another tank",
+   "items": [
+    "Malignance",
+    "Sorcerer's Shoes",
+    "Stormsurge",
+    "Shadowflame",
+    "Rabadon's Deathcap",
+    "Void Staff"
+   ],
+   "why": "Take this only when another ally can stand in front. It is the most common Mayhem build: Malignance in 58% of games, with Stormsurge and Shadowflame. Malignance gives 20 ultimate haste and Unstoppable Force (200-400 + 90% AP) creates its burning zone. Stormsurge adds a strike once an enemy loses 25% of maximum health in 2.5 seconds, which the ultimate and Seismic Shard reach. Rabadon's Deathcap fifth, once there is AP to multiply; Void Staff last, when enemies have built magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS 3+ MAGIC DAMAGE: swap in 3rd",
+   "items": [
+    "Kaenic Rookern",
+    "Force of Nature",
+    "Spirit Visage"
+   ],
+   "why": "For build A when most enemies deal magic damage: replace Thornmail and Warmog's Armor. Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health; Heartsteel, Mercury's Treads, Kaenic Rookern won 55.1% of 688 Blitz games. Force of Nature gives 55 magic resist and 400 health."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Morellonomicon"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Malphite and is already in builds A and B; move it up. Morellonomicon is the cut for build C: Malphite's abilities deal magic damage, and it applies the cut on every hit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Randuin's Omen",
+    "Thornmail",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability; Fortified and Stay Resolute raise armor further. Malphite already turns armor into damage, so with these augments buy armor items in place of Warmog's Armor."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis's 50 armor also feeds Ground Slam, Hollow Radiance against magic. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Stormsurge / Eureka: build C",
+   "items": [
+    "Stormsurge",
+    "Malignance",
+    "Rabadon's Deathcap"
+   ],
+   "why": "Upgrade Stormsurge adds an area strike of 10% of the target's maximum health, Eureka turns 30% of AP into ability haste, and BEES!!! scales with 70% AP. Each rewards build C; take C with them if the team has another frontline."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: most Malphite players build AP, with Malignance in 58% of games, but those builds won about 46-47%. The tank cores are rarer (Heartsteel, Unending Despair, Warmog's Armor in 3.4%, 51.9% won) and won more; the site gives no game counts, so the gap is not measured.",
+  "Blitz, standard ARAM without augments: the Tank build won 53.7% of 7310 games and the AP build 47.6% of 13177 games. That is why the tank build is the default and AP is build C.",
+  "The usual third tank build, AP heavy, is an options row here so that the AP damage build fits as build C. Malphite's own damage scales with armor, so the AD-heavy build is the second build.",
+  "Luden's Echo (52% of Blitz AP games, 48% won) is left out for Stormsurge and Shadowflame, which the Mayhem cores use more."
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "champion": "Nocturne",
+ "title": "Nocturne",
+ "patch": "16.24",
+ "written": "2026-12-13",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": [
+    "Tunneler",
+    "Dagger"
+   ],
+   "why": "Both build into Experimental Hexplate, the first item of build A."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default, or 2+ enemy tanks",
+   "items": [
+    "Experimental Hexplate",
+    "Mercury's Treads",
+    "Stridebreaker",
+    "Sundered Sky",
+    "Death's Dance",
+    "Endless Hunger"
+   ],
+   "why": "Hexplate first: 30 ultimate haste brings Paranoia back about a quarter sooner, and each cast gives 50% attack speed for 8 seconds, which is when Nocturne is on his target. Stridebreaker second for attack damage, attack speed and health together, and a cleave on every attack that adds to the area damage of his passive. Its press-to-use slow is not needed for the item to be worth buying. Sundered Sky third: the first attack on each enemy, once per 10 seconds, is a guaranteed crit that heals him, which fits a champion who lands in the middle of five enemies. Death's Dance fourth: armor, and 30% of the damage taken is delayed and wiped by a takedown. Endless Hunger last: its ability haste scales with the attack damage already bought, and takedowns give 15% omnivamp."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": [
+    "Serrated Dirk",
+    "Long Sword"
+   ],
+   "why": "Serrated Dirk builds into Hubris. Long Sword builds into Caulfield's Warhammer, the other half of Hubris."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": [
+    "Hubris",
+    "Mercury's Treads",
+    "Axiom Arc",
+    "Experimental Hexplate",
+    "Edge of Night",
+    "Serylda's Grudge"
+   ],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Hubris first: each kill gives bonus attack damage that grows with his kill count. Axiom Arc second: each takedown refunds part of the ultimate's cooldown, and the refund grows with lethality. Hexplate fourth for 450 health and more ultimate haste on top of Axiom Arc. Edge of Night gives a second spell shield beside Shroud of Darkness. Serylda's Grudge last: by then every enemy has armor from levels, and 35% armor penetration applies before lethality."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 3rd or 4th",
+   "items": [
+    "Maw of Malmortius",
+    "Wit's End"
+   ],
+   "why": "Maw gives attack damage, magic resist and a shield against magic burst. Wit's End gives attack speed, magic resist and tenacity. Take Maw in build B and either one in build A."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then this 3rd",
+   "items": [
+    "Plated Steelcaps",
+    "Death's Dance"
+   ],
+   "why": "Buy Plated Steelcaps in place of Mercury's Treads, and move Death's Dance up to third."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd in build A",
+   "items": [
+    "Black Cleaver",
+    "Blade of The Ruined King"
+   ],
+   "why": "Black Cleaver cuts the target's armor by up to 30% for the whole team and adds health. Blade of The Ruined King deals a share of the target's current health per attack, so it is only worth buying against enemies with large health pools."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 1st item. VS SHIELDS: 2nd",
+   "items": [
+    "Chempunk Chainsword",
+    "Serpent's Fang"
+   ],
+   "why": "Chempunk Chainsword cuts enemy healing and carries health. Serpent's Fang halves the shields of enemies he damages."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy 3rd and 4th",
+   "items": [
+    "Infinity Edge",
+    "The Collector",
+    "Lord Dominik's Regards"
+   ],
+   "why": "For It's Critical, Jeweled Gauntlet, Jeweled Bracelet and other augments that grant crit chance. Infinity Edge raises crit damage, which is worth the most when the chance came free. Lord Dominik's Regards only against tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Death's Dance",
+    "Sundered Sky",
+    "Hubris",
+    "The Collector",
+    "Infinity Edge",
+    "Ravenous Hydra"
+   ],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Ravenous Hydra replaces Stridebreaker: a player can hold only one of them."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 16.24: the most common core is Hubris, Axiom Arc, The Collector (36% of games, 50.5% won). Experimental Hexplate is in 36% of builds (49.4% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 55.5% of 647 games and lethality builds 48.2% of 2,817. The most common bruiser core was Stridebreaker, Mercury's Treads, Experimental Hexplate (57.3% of 110 games).",
+  "Build A is the default because of that gap and because the earlier complaint about this champion was a build with no health. The gap comes from standard ARAM and the bruiser sample is small, so it is an indication and not a measured result for Mayhem.",
+  "Build B leaves the common build at The Collector. Its win rate is no better than the champion's average, and Hexplate adds health and ultimates in its place. The Collector is in the crit augment row.",
+  "Blade of The Ruined King is only in the tank row, after the friends' feedback that it is wrong when the enemy has no tanks.",
+  "Sterak's Gage is left out: Blitz rates it in the lowest tiers on Nocturne in Mayhem, and it cannot be held together with Maw of Malmortius."
+ ]
+}

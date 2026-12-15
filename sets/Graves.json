@@ -1,0 +1,69 @@
+{
+ "champion": "Graves",
+ "title": "Graves",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into The Collector, first in build A, and into Hubris, first in build B. Long Sword builds into Eclipse, Axiom Arc and Edge of Night. The two are Blitz's most common start for him (Long Sword, Serrated Dirk, 2,080 crit games). The 50 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster", "Immortal Shieldbow"],
+   "why": "The Collector, Infinity Edge, Lord Dominik's Regards is his second most common Mayhem core (21.7% of games, 54.8% won). End of the Line deals up to 220% of bonus attack damage and Collateral Damage 150%, so attack damage is worth most to him. The Collector first: 50 attack damage, 10 lethality, 25% crit chance, and the execute at 5% health. Berserker's Greaves second: 30% attack speed makes the two-shot reload cycle come back faster, and each attack lowers Quickdraw's cooldown. Infinity Edge third: 75 attack damage and 30% crit damage at 50% crit chance. Lord Dominik's Regards fourth: 35% armor penetration. Bloodthirster fifth: 80 attack damage, 15% life steal and a shield; four bullets per attack hit at close range. Immortal Shieldbow last: 55 attack damage, the fourth 25% of crit chance, and a shield of 320 to 560 when he drops below 30% health, for a champion who fights at 425 range."
+  },
+  {
+   "kind": "build",
+   "label": "B: HUBRIS - enemy has 0-1 tanks",
+   "items": ["Hubris", "Berserker's Greaves", "The Collector", "Infinity Edge", "Axiom Arc", "Bloodthirster"],
+   "why": "His most common Mayhem core (Hubris, The Collector, Infinity Edge: 24.6% of games, 54.5% won). Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Hubris first: 55 attack damage, 18 lethality, and temporary attack damage on each champion kill. The Collector third adds 10 lethality, crit chance and the execute. Infinity Edge fourth. Axiom Arc fifth: 55 attack damage, 18 lethality and 20 ability haste, and each takedown refunds 15% plus 0.15% per lethality of Collateral Damage's cooldown (60 seconds at rank 3)."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build A, buy one 3rd",
+   "items": ["Lord Dominik's Regards", "Eclipse"],
+   "why": "Move Lord Dominik's Regards before Infinity Edge: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health. Eclipse is rated in Blitz's top Mayhem tier on him: 60 attack damage, and two hits on a champion within 2 seconds, an attack and End of the Line, deal 4% of the target's maximum health. It takes Immortal Shieldbow's place. Build B is not for these games."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every bullet and ability cuts the target's healing. A player can hold only one of the two. In build B it takes Axiom Arc's place."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Maw of Malmortius", "Bloodthirster", "Edge of Night"],
+   "why": "All four carry attack damage, and the first three are in Blitz's top Mayhem tier on him. Immortal Shieldbow moves up from last. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Bloodthirster moves up from fifth. Edge of Night blocks one ability every 40 seconds and adds 250 health; in build B it takes Axiom Arc's place. Quickdraw gives up to 128 armor and magic resist at rank 5 while he keeps attacking."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Axiom Arc"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Jeweled Bracelet, Zealot, Tank It Or Leave It and Soul Siphon (25% each), all rated A+ or better on him. Jeweled Gauntlet lets End of the Line crit and Jeweled Bracelet lets Collateral Damage crit, for 145% plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments. In build A drop Immortal Shieldbow first, and fill the place with Bloodthirster or Axiom Arc, which give attack damage and no crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on him. It makes him melee and gives attack damage, attack speed, health and 20% life steal, and he now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes, not 10%, and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ and Upgrade Collector A on him. Both items are in both builds. With Upgrade Collector in build B, buy The Collector first."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Graves wins 51.1% of games. The most common cores are Hubris, The Collector, Infinity Edge (24.6% of games, 54.5% won) and The Collector, Infinity Edge, Lord Dominik's Regards (21.7%, 54.8% won). arammayhem.com gives no game counts, so the gap between them is not a measured difference.",
+  "Blitz, standard ARAM without augments: crit builds won 50.0% of 9,655 games, crit with lethality 47.7% of 4,507, and lethality 50.7% of 487. The Hubris start won 45.5% of 596 games there. That queue has no augments.",
+  "Build A is the crit core because it wins at least as often in Mayhem and keeps its value against armor. Build B is the Hubris core for teams with 0 or 1 tanks.",
+  "Berserker's Greaves replace Mercury's Treads, his most common Mayhem boots (14.1%): the player's rule is the offensive pair on champions that are neither tanks nor fighters. No armor, magic resist or health items in any row for the same reason; Randuin's Omen and Jak'Sho are left out.",
+  "Blade of The Ruined King is in neither of his common cores and is left out. Essence Reaver is in Blitz's top Mayhem tier but in 19% of standard ARAM crit builds at 49% won; it is left out."
+ ]
+}

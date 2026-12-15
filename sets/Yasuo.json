@@ -1,0 +1,69 @@
+{
+ "champion": "Yasuo",
+ "title": "Yasuo",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Cloak of Agility", "Amplifying Tome", "Dagger"],
+   "why": "Cloak of Agility and Amplifying Tome build into Rite of Ruin, the first item. arammayhem.com shows this start winning 63.41%. Dagger builds into Berserker's Greaves and Blade of The Ruined King."
+  },
+  {
+   "kind": "build",
+   "label": "A: RITE OF RUIN - default",
+   "items": ["Rite of Ruin", "Berserker's Greaves", "Blade of The Ruined King", "Death's Dance", "Infinity Edge", "Jak'Sho, The Protean"],
+   "why": "Rite of Ruin first: 25% crit chance and 2.5% more per spell cast up to 20%, and Steel Tempest has a 4-second cooldown at rank 5, so the stacks stay up. Its 55 ability power adds to Sweeping Blade (60% AP per dash). His passive raises the crit chance he gets from items. Blade of The Ruined King third: Steel Tempest is treated as a basic attack and applies its 9% current-health hit. Death's Dance fourth: 60 attack damage and 50 armor, and 30% of damage taken is delayed and wiped on a takedown. Infinity Edge fifth, once two items give crit chance. Jak'Sho last for 350 health and both resistances, raised by 30% after 5 seconds in a fight."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Wit's End", "Maw of Malmortius"],
+   "why": "Mercury's Treads in place of Berserker's Greaves; Blitz rates them in his top tier. Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on-hit, and Steel Tempest applies it. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield. Buy one in place of Death's Dance and move Death's Dance to sixth."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then 5th",
+   "items": ["Plated Steelcaps", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen in place of Jak'Sho cuts crit damage by 30% against crit marksmen; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS BURST: buy one 4th",
+   "items": ["Immortal Shieldbow", "Bloodthirster"],
+   "why": "Immortal Shieldbow gives 25% crit chance and a 400 to 700 shield below 30% health; it is in 79% of Blitz's standard-ARAM crit builds. Bloodthirster turns excess life steal into a shield. Buy one in place of Death's Dance when one combo kills him."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: swap Infinity Edge for",
+   "items": ["Lord Dominik's Regards"],
+   "why": "35% armor penetration and up to 15% more damage against enemies with bonus health. Last Breath also grants bonus armor penetration on crits. Blitz shows it in 7% of crit builds at 58% won."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: swap IE for. VS SHIELDS: 5th",
+   "items": ["Mortal Reminder", "Serpent's Fang"],
+   "why": "Mortal Reminder gives 25% crit chance and inflicts Grievous Wounds on every physical hit; only one of it and Lord Dominik's Regards can be held. Serpent's Fang halves the shields of enemies he damages, and Steel Tempest hits a line of them."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT: IE 3rd",
+   "items": ["Infinity Edge", "Bloodthirster"],
+   "why": "For Zealot, Tank It Or Leave It and Soul Siphon (25% each, rated S- to A+ on him). His passive raises item crit chance, so with the augment and Rite of Ruin he reaches a high crit chance early and Infinity Edge third adds the most. Bloodthirster then replaces Jak'Sho only if he is not the frontline."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "Death's Dance", "The Collector", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge and Upgrade Death's Dance are rated A+ on him. Ravenous Hydra's press-to-use part is not needed for its 12% life steal and cleave to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Yasuo wins 58.93%. Rite of Ruin is in 67.6% of builds (60.3% won). The most common core is Rite of Ruin, Blade of The Ruined King, Death's Dance (9.9% of games, 61.6% won). arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Crit won 57.0% of 8,467 games and Crit/On-Hit 56.2% of 1,809. Those builds open with Immortal Shieldbow, but Rite of Ruin is a Mayhem item that Blitz's standard data does not show.",
+  "Build A follows the Mayhem core and adds Jak'Sho for health, as the player's rule for melee fighters requires. Blitz rates Jak'Sho in his top Mayhem tier.",
+  "There is one build. The Shieldbow build is a different first item rather than a different game, so it is the VS BURST row.",
+  "Experimental Hexplate, Stridebreaker and Black Cleaver are left out: Blitz rates them in his lowest tiers."
+ ]
+}

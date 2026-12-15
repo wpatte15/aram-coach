@@ -1,0 +1,70 @@
+{
+ "champion": "Heimerdinger",
+ "title": "Heimerdinger",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item, and is the most common Mayhem start on him (28.5% of games). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Rylai's Crystal Scepter", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Micro-Rockets fire several rockets that each hit, and the grenade hits an area, so both burns reach several enemies. Blackfire Torch first: 80 ability power, 20 ability haste, 600 mana, and 4% more ability power for each burning champion. Liandry's Torment third: a burn of 1% of maximum health every 0.5 seconds, the damage that works on tanks, up to 6% more damage after 3 seconds of fighting, and 300 health. Rylai's Crystal Scepter fourth: 65 ability power, 400 health, and a 30% slow on every ability hit, which holds enemies in turret range. Rabadon's Deathcap fifth. Shadowflame last for 20% more damage on enemies below 40% health."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy one 4th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Only one can be held. Void Staff ignores 40% of magic resist. Bloodletter's Curse gives 65 ability power and 400 health and removes 7.5% magic resist per ability hit, up to 30%, which also helps his team. Buy one in place of Rylai's Crystal Scepter."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy this 4th",
+   "items": ["Banshee's Veil"],
+   "why": "Rylai's slow is already in the build. Banshee's Veil adds 105 ability power, 40 magic resist and a shield that blocks one ability every 40 seconds. In standard ARAM it won 57% of the 2% of builds that bought it, a small sample. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every rocket and grenade applies Grievous Wounds. Buy it in place of Rylai's Crystal Scepter."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt, Witchful): 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. Witchful Thinking adds 20 to 80. Each makes a point of ability power worth more, so move Rabadon's Deathcap up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NO MANA, NO PROBLEM: buy one 3rd",
+   "items": ["Archangel's Staff", "Malignance"],
+   "why": "No Mana, No Problem turns item mana into 1 ability power per 10 mana and raises ability power by 15%. Blitz rates it in its top Mayhem tier on him. Archangel's Staff gives 600 mana that grows by up to 360, up to 96 ability power from the conversion on top of its 70. Malignance gives 600 mana and 90 ability power. Buy one in place of Rylai's Crystal Scepter."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Every rocket can crit. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Rylai's and Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button. Upgrade Zhonya's improves the button and is not worth taking.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Heimerdinger wins 50.5%. The most common core by far is Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter (32.9% of games, 51.2% won). Blackfire, Liandry's, Shadowflame is rarer (3.8%) and won 52.6%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 52.1% of 19,287 games. Blackfire Torch, Liandry's Torment, Sorcerer's Shoes won 53.5% of 1,257 games, and the same with Sorcerer's Shoes second won 51.1% of 2,320.",
+  "The set has one build, the common Mayhem core. No second build is offered because the alternatives are rare or win within two points.",
+  "Zhonya's Hourglass is in 25% of standard ARAM builds and won 49%. It is left out because its effect is a button.",
+  "No purely defensive items, as the player decided for damage champions. Heimerdinger has the Support class but does not heal or shield allies, so no ally items are listed."
+ ]
+}

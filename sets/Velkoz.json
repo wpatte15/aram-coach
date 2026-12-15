@@ -1,0 +1,96 @@
+{
+ "champion": "Velkoz",
+ "title": "Vel'Koz",
+ "patch": "16.24",
+ "written": "2026-12-13",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Lost Chapter"
+   ],
+   "why": "Lost Chapter builds into Blackfire Torch and into Luden's Echo, so it serves both builds. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default, best vs tanks",
+   "items": [
+    "Blackfire Torch",
+    "Sorcerer's Shoes",
+    "Liandry's Torment",
+    "Shadowflame",
+    "Rabadon's Deathcap",
+    "Void Staff"
+   ],
+   "why": "His abilities hit many times: Void Rift twice, the ray several times a second. Each hit renews both burns. Blackfire Torch adds 4% ability power for every enemy burning, and the ray can burn all five. Liandry's burn is a share of the target's maximum health, which is the damage that works on tanks, and it adds 300 health. Shadowflame makes magic and true damage 20% stronger on enemies below 40% health. Rabadon's Deathcap fifth, when there is the most ability power to multiply."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURST - enemy has 0-1 tanks",
+   "items": [
+    "Luden's Echo",
+    "Sorcerer's Shoes",
+    "Stormsurge",
+    "Shadowflame",
+    "Rabadon's Deathcap",
+    "Void Staff"
+   ],
+   "why": "Against five fragile enemies, damage up front is worth more than burn over time. Luden's Echo adds a burst to the first ability that lands, and recharges between casts. Stormsurge strikes any enemy who loses a quarter of their health within 2.5 seconds, which only happens to fragile targets."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": [
+    "Rylai's Crystal Scepter",
+    "Banshee's Veil"
+   ],
+   "why": "Rylai's makes every ability hit slow by 30% and adds 400 health. Banshee's Veil blocks one ability, for enemies who start on him with a hook or a single engage spell. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": [
+    "Void Staff"
+   ],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": [
+    "Morellonomicon"
+   ],
+   "why": "Cuts the healing of every enemy his magic damage touches."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": [
+    "Rite of Ruin",
+    "Infinity Edge"
+   ],
+   "why": "Jeweled Gauntlet lets abilities crit and gives crit chance that grows with ability power. Rite of Ruin adds up to 45% more chance. Infinity Edge adds 25% chance and 30% crit damage, which is a larger gain than another ability power item once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Stormsurge",
+    "Rabadon's Deathcap",
+    "Zhonya's Hourglass"
+   ],
+   "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass, and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": [
+    "Zhonya's Hourglass"
+   ]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 16.24: the most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (11.3% of games, 49.1% won). Blackfire Torch, Liandry's Torment, Shadowflame is second (6.8%, 52.6% won). Among finished items, Blackfire Torch (53.1%) and Liandry's Torment (52.0%) win more than Luden's Echo (50.3%) and Shadowflame (49.8%).",
+  "Build A is the second most common core, not the first, because it wins about three points more and its burns fit how the kit deals damage. The page gives no game counts, so the size of that gap is uncertain.",
+  "Blitz, standard ARAM: Luden's Echo, Sorcerer's Shoes, Stormsurge won 54.3% of 834 games, against 49.8% of 2,567 with Shadowflame third. Build B uses that order.",
+  "Zhonya's Hourglass is in 11% of standard ARAM builds. It is left out of both builds because its effect is a button.",
+  "No purely defensive items, as the player and friends decided for damage champions. The two items in the dive row are ability power items."
+ ]
+}

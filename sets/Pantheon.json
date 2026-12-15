@@ -1,0 +1,69 @@
+{
+ "champion": "Pantheon",
+ "title": "Pantheon",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Caulfield's Warhammer", "Boots"],
+   "why": "Caulfield's Warhammer builds into Eclipse and Hubris, the first items of the two builds. Boots build into Mercury's Treads. Blitz shows this start in 1,913 games of his bruiser build."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Eclipse", "Mercury's Treads", "Sundered Sky", "Black Cleaver", "Death's Dance", "Spear of Shojin"],
+   "why": "Eclipse first: two hits within 2 seconds deal 6% of maximum health and give a shield, and Shield Vault into Comet Spear is two hits. Mercury's Treads: his base magic resist is 28. Sundered Sky third: 400 health, and the first attack on each champion, once per 10 seconds, crits and heals him. Black Cleaver fourth: 400 health and a 30% armor cut for the team. Death's Dance fifth for 50 armor. Spear of Shojin last: 450 health, 25 basic ability haste on Comet Spear (8s at rank 5) and up to 12% more ability damage. Shield Vault deals 0.4% more maximum-health damage per 100 bonus health."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "The Collector", "Voltaic Cyclosword", "Death's Dance", "Serylda's Grudge"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Hubris first: bonus attack damage per kill. The Collector third: an execute below 5% health, and Hubris, The Collector is the most common Mayhem pair (74% and 53% of builds). Voltaic Cyclosword fourth: dashes build its energized hit faster, which slows the target by 99%; Blitz shows it at 54% to 57% won. Death's Dance fifth for armor. Serylda's Grudge last for 35% armor penetration and a slow on targets below half health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Kaenic Rookern", "Spirit Visage"],
+   "why": "Both builds already have Mercury's Treads. Maw of Malmortius gives attack damage, 40 magic resist and a magic shield; Blitz rates it in his top tier. Kaenic Rookern gives 400 health and 80 magic resist. Spirit Visage gives 400 health and 50 magic resist and raises Sundered Sky's healing by 25%. Take Kaenic or Visage in build A in place of Black Cleaver."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Blitz's core Eclipse, Plated Steelcaps, Sundered Sky won 55.3% of 548 games. Randuin's Omen cuts crit damage by 30%; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying. Thornmail also cuts the healing of attackers."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 5th. VS SHIELDS: 5th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword gives 450 health and inflicts Grievous Wounds on every physical hit; in build A it replaces Spear of Shojin. Serpent's Fang halves the shields of enemies he damages; in build B it replaces Voltaic Cyclosword."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 4th",
+   "items": ["Heartsteel", "Overlord's Bloodmail", "Sterak's Gage"],
+   "why": "Goliath (35% bonus health), Tank Engine and Heavy Hitter (3.5% of maximum health per attack) are rated S on him. Heartsteel adds permanent health, Overlord's Bloodmail turns 2.5% of bonus health into attack damage, and Sterak's Gage shields for 60% of bonus health. Shield Vault also grows with bonus health. Buy one in build A in place of Black Cleaver."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT (Jeweled Gauntlet): 3rd",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "Jeweled Gauntlet is rated S on him: his abilities can crit, and Comet Spear and Aegis Assault carry most of his damage. The Collector adds 25% crit chance; Infinity Edge adds 30% crit damage. Buy Infinity Edge in build B in place of Voltaic Cyclosword."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "The Collector", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is rated A+ on him; Upgrade Sundered Sky halves its cooldown to 5 seconds. Upgrade Ravenous Hydra lets the cleave trigger on ability hits; the Hydra's press-to-use part is not needed for its stats to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Pantheon wins 50.6%. Hubris is in 74.2% of builds at 49.8% won. The best-won common core is Hubris, The Collector, Lord Dominik's Regards (3.2% of games, 52.9%). arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Bruiser won 53.1% of 9,028 games, Bruiser/Lethality 50.2% of 2,477, Lethality 49.7% of 2,435 and Crit/Lethality 48.3% of 716.",
+  "Build A is the bruiser build: it has the largest sample and the best win rate, and it carries health, which the player's rule asks for in a melee fighter's default.",
+  "Build B keeps the Hubris and The Collector pair that most Mayhem players buy, for games with 0-1 tanks.",
+  "Experimental Hexplate and Stridebreaker are left out: Blitz rates them in his lowest tiers."
+ ]
+}

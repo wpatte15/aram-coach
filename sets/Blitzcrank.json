@@ -1,0 +1,75 @@
+{
+ "champion": "Blitzcrank",
+ "title": "Blitzcrank",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Giant's Belt", "Tear of the Goddess"],
+   "why": "Both build into Winter's Approach, the third item of every build below, and Giant's Belt also builds into Heartsteel. Tear of the Goddess starts its mana stacking at once. This is the most common start in standard ARAM, 4,550 games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Winter's Approach", "Warmog's Armor", "Jak'Sho, The Protean", "Kaenic Rookern"],
+   "why": "Heartsteel first: 900 health, and Power Fist and Rocket Grab put him inside the 700 units it needs to charge, so each empowered attack adds permanent health. Winter's Approach third: 550 health and 500 mana, health equal to 15% of bonus mana, and mana that grows with every ability; Mana Barrier's shield is based on his mana. Warmog's Armor fourth: 1000 health, 12% more health from every item, and full regeneration between fights. Jak'Sho adds 45 armor and 45 magic resist and raises bonus resists by 30% after five seconds of combat. Kaenic Rookern last: 80 magic resist and a shield against magic worth 15% of maximum health."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Winter's Approach", "Kaenic Rookern", "Warmog's Armor", "Force of Nature"],
+   "why": "Kaenic Rookern fourth: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage. Winter's Approach, Mercury's Treads, Kaenic Rookern is the best standard ARAM core for him, 55.7% of 918 games. Force of Nature last: 400 health and 55 magic resist, and more magic resist each time a champion hits him with magic. He has no healing for Spirit Visage to raise."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Winter's Approach", "Frozen Heart", "Randuin's Omen", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Frozen Heart fourth: 75 armor, 400 mana that Winter's Approach and Mana Barrier both use, a 20% attack speed cut on every enemy champion within 700 units, and 20 ability haste. In standard ARAM it is in 22% of his builds and those won 53%. Randuin's Omen fifth: 350 health, 75 armor and 30% less damage from critical strikes; its press-to-use slow is not needed for the item to be worth buying. Jak'Sho last, so the build still has some magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 4th",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail cuts the healing of enemies who basic attack him and gives 75 armor. Morellonomicon applies the same cut with magic damage: Rocket Grab and Static Field deal magic damage, so it reaches healers who never attack him. Its 75 ability power adds to Rocket Grab (120% ratio) and Static Field (100%)."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 4th item. FED MAGE: 4th",
+   "items": ["Randuin's Omen", "Kaenic Rookern"],
+   "why": "For build A when one enemy does most of the damage. Randuin's Omen cuts crit damage taken by 30%; its press-to-use slow is not needed. Kaenic Rookern moves up from last. Either takes the place of Warmog's Armor, which moves down one."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Rocket Grab pulls enemies into the 325-unit burn. Buy it second. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability, and Power Fist is an attack after an ability every 5 to 7 seconds. Fortified raises bonus armor by 25% and adds 20. With either, buy two of these 75-armor items in place of Warmog's Armor and Kaenic Rookern."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Goliath, Tank Engine, Celestial Body and Mad Scientist's large form. Titanic Hydra gives 600 health and adds 1% of his maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, and Power Fist deals double attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Mind to Matter: buy this 4th",
+   "items": ["Frozen Heart"],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana. With Winter's Approach, Frozen Heart's 400 mana becomes 200 health through the augment and more through Winter's Approach, on top of its 75 armor. Mind to Matter is rated A+ on him at arammayhem.com."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Blitzcrank wins 46.7% of games. The most common core is Heartsteel, Winter's Approach, Warmog's Armor (13.9% of games, 47.0% won). The ability-power core Malignance, Stormsurge, Shadowflame is 4.9% of games and wins 45.5%.",
+  "Blitz, standard ARAM without augments: tank builds won 52.2% of 14,360 games, ability-power builds 45.4% of 5,883. The ability-power build is left out for that reason.",
+  "Winter's Approach is in 69% of standard ARAM tank builds and those won 53%. It is in all three builds here because Mana Barrier and Static Field both scale with his mana.",
+  "Thornmail is in 54% of standard ARAM tank builds and those won 50%, below the 52% of the builds as a whole. It is kept for the healing row and the armor augment row.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team. Locket of the Iron Solari and Knight's Vow are left out because their effect is a button."
+ ]
+}

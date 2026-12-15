@@ -1,0 +1,75 @@
+{
+ "champion": "RekSai",
+ "title": "Rek'Sai",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build A. Ruby Crystal builds into Unending Despair. This start is 24.7% of Mayhem games (52.2% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEALTH - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Unending Despair", "Titanic Hydra", "Warmog's Armor", "Spirit Visage"],
+   "why": "Heartsteel first: 900 health and an attack for 70 + 6% of maximum health on each champion every 30 seconds. Unending Despair third: 50 armor and a drain of 3% of bonus health from every enemy within 650 units every 4 seconds, healing for 250% of it. Titanic Hydra fourth: 600 health, 1% of maximum health on each attack and 3% to enemies behind the target; Queen's Wrath's three empowered attacks also hit nearby enemies. Its press-to-use part is not needed for the item to be worth buying. Warmog's Armor fifth: 1000 health plus 12% of bonus health from items. Spirit Visage last: 50 magic resist and 25% more from Fury healing and Unending Despair's drain. In Blitz, Heartsteel, Mercury's Treads, Unending Despair won 54.9% of 213 games."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Tunneler", "Glowing Mote"],
+   "why": "Tunneler builds into Sundered Sky, the first item of build B, and Sterak's Gage. Glowing Mote builds into Death's Dance. This is Blitz's most common bruiser start (105 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: BRUISER - team has another tank",
+   "items": ["Sundered Sky", "Mercury's Treads", "Titanic Hydra", "Death's Dance", "Sterak's Gage", "Spirit Visage"],
+   "why": "For games where an ally holds the front. Sundered Sky first: 40 attack damage, 400 health, and a crit on the first attack against each champion that heals for base attack damage plus 6% of missing health. Furious Bite and Void Rush scale with bonus attack damage. Titanic Hydra third, Death's Dance fourth for 50 armor and delayed damage. Sterak's Gage fifth: 45% of base attack damage and a shield worth 60% of bonus health. Spirit Visage last. In Blitz's bruiser build, Sterak's Gage won 57% of the games that had it (27%) and Titanic Hydra 55% (34%)."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Force of Nature", "Spirit Visage"],
+   "why": "Kaenic Rookern: 80 magic resist, 400 health and a magic shield worth 15% of maximum health, which build A's health makes large. Force of Nature: 55 magic resist, 400 health and movement speed. Move Spirit Visage up to fourth in either build. Buy Kaenic Rookern or Force of Nature in place of Warmog's Armor in A or Death's Dance in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Heartsteel, Plated Steelcaps, Unending Despair won 58.0% of 67 standard ARAM games. Randuin's Omen against crit marksmen: 75 armor, 350 health and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Thornmail against melee attackers who heal. Buy one in place of Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: B buys Cleaver 4th",
+   "items": ["Black Cleaver"],
+   "why": "45 attack damage, 400 health and 30% armor reduction after five hits for the whole team; Queen's Wrath's three attacks and Furious Bite apply it quickly. Buy it in place of Death's Dance. Void Rush already deals 15-25% of the target's maximum health, and build A's Heartsteel and Titanic Hydra deal maximum health damage."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy this 4th",
+   "items": ["Thornmail"],
+   "why": "75 armor, 150 health and a healing cut on every enemy who attacks her; Blitz rates it in its top tier on Rek'Sai and the damage healing cuts in its lowest. Buy it in place of Warmog's Armor in A or Death's Dance in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play A",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine, Celestial Body, Steel Your Heart (a quest that needs Heartsteel and then triples its health gain) and Mad Scientist's large form. Build A holds Heartsteel and Warmog's Armor. Overlord's Bloodmail turns 2.5% of bonus health into attack damage; buy it in place of Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sunfire Aegis", "Hollow Radiance", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "Death's Dance", "Sundered Sky"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Immolate (rated S- on Rek'Sai) pays 12 gold a tick for each enemy champion burning; buy Sunfire Aegis or Hollow Radiance third. Only one can be held, except with Icathia's Fall, a quest to own both. Upgrade Ravenous Hydra replaces Titanic Hydra; only one Hydra can be held, except with Ultra Hydra, a quest to own Profane, Ravenous and Titanic Hydra."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Rek'Sai wins 48.88% of games. Heartsteel is in 56% of builds. The most common cores are Heartsteel, Unending Despair, Spirit Visage (9.8%, 48.6% won) and Heartsteel, Unending Despair, Titanic Hydra (3.3%, 49.4% won); Heartsteel, Unending Despair, Warmog's Armor is 2.3% (51.5% won).",
+  "Blitz, standard ARAM without augments: tank builds won 54.5% of 1,205 games, bruiser and tank builds 49.7% of 304, AD and bruiser builds 49.6% of 524 and lethality builds 47.8% of 83. In the tank build, Unending Despair is in 60% of games (57% won) and Titanic Hydra in 29% (56% won).",
+  "Build A is the health build because it is the most common in Mayhem and wins most in Blitz. Titanic Hydra and Warmog's Armor come before Spirit Visage because both win more with it in both sources.",
+  "Build B is Blitz's bruiser build, which wins about 5 points less in standard ARAM; it is for games where an ally already tanks.",
+  "The lethality build (Hubris, The Collector) is left out: it wins below her average in both sources and has no health."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "champion": "Tristana",
+ "title": "Tristana",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A. Long Sword builds into Bloodthirster. The 50 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Navori Flickerblade", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "Explosive Charge deals 100% to 140% of bonus attack damage plus stacks from her attacks, and Rocket Jump 100% of bonus attack damage, so attack damage and attack speed feed both. The Collector first: 50 attack damage, 10 lethality, 25% crit chance, and an execute at 5% health. Navori Flickerblade third: 40% attack speed, 25% crit chance, and each attack cuts 15% off the remaining cooldowns of Rapid Fire, Rocket Jump and Explosive Charge (16, 14 and 14 seconds at rank 5). Infinity Edge fourth, at 50% crit chance: 75 attack damage and 30% crit damage. Lord Dominik's Regards fifth: 35% armor penetration and the fourth 25% of crit chance. Bloodthirster last: 80 attack damage, 15% life steal and a shield from healing above full health."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Hearthbound Axe"],
+   "why": "Hearthbound Axe builds into Kraken Slayer, the first item of build B. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: ON-HIT - 2+ tanks",
+   "items": ["Kraken Slayer", "Berserker's Greaves", "Infinity Edge", "Blade of The Ruined King", "Runaan's Hurricane", "Lord Dominik's Regards"],
+   "why": "Against two or more tanks, damage that scales with the target's health matters more than an execute. Kraken Slayer first: 45 attack damage, 40% attack speed, and every third attack deals 120 to 280 more, and Rapid Fire's 60% to 120% attack speed brings the third attack sooner. Infinity Edge third: 75 attack damage and 25% crit chance. Blade of The Ruined King fourth: 6% of the target's current health per attack and 10% life steal. Runaan's Hurricane fifth: two bolts per attack that apply on-hit effects. Lord Dominik's Regards last: 35% armor penetration and up to 15% more damage against targets with bonus health. This follows the standard ARAM on-hit core Kraken Slayer, Berserker's Greaves, Infinity Edge (58.8% of 250 games)."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: use B, or LDR 4th in A",
+   "items": ["Lord Dominik's Regards", "Blade of The Ruined King"],
+   "why": "Build B is the build against tanks. When build A is already started, buy Lord Dominik's Regards before Infinity Edge for 35% armor penetration, and Blade of The Ruined King in Bloodthirster's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration and the same 25% crit chance, and her physical damage applies Grievous Wounds. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Bloodthirster moves up from last. Immortal Shieldbow shields for 320 to 560 below 30% health and keeps 25% crit chance. Maw of Malmortius against magic burst; it cannot be held with Immortal Shieldbow. Buster Shot knocks one diver back 600 to 1,000 units and Rocket Jump moves her away."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: swap LDR for one",
+   "items": ["Kraken Slayer", "Blade of The Ruined King", "Bloodthirster"],
+   "why": "For It's Critical (50% crit chance) and for Zealot, Tank It Or Leave It, Soul Siphon and Critical Rhythm (25% each). The Collector, Navori Flickerblade, Infinity Edge and Lord Dominik's Regards already make 100%, and chance above 100% does nothing. With a 25% augment, Lord Dominik's slot goes to one of these; with 50%, Bloodthirster's slot too. Blade of The Ruined King against tanks, Kraken Slayer otherwise."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword makes her melee and gives attack damage, health and 20% life steal. She now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of damage on a melee champion and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "The Collector"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge (rated A+ on her) gives 500 gold: buy Infinity Edge third. Upgrade Collector (rated A) gives 250 gold and raises the execute threshold by 0.5% per kill; in build B, The Collector takes Lord Dominik's Regards's place."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Tristana wins 47.32% of games. The most common core is The Collector, Navori Flickerblade, Infinity Edge (14.8% of games, 53.3% won), then The Collector, Infinity Edge, Lord Dominik's Regards (3.8%, 55%). Berserker's Greaves are in 43.77% of builds.",
+  "Blitz, standard ARAM without augments: crit builds won 54.4% of 22,067 games, on-hit builds 58.1% of 1,900 and AD builds 55.5% of 389.",
+  "Build A is the most common Mayhem core with Lord Dominik's Regards and Bloodthirster after it. Build B is the on-hit build for tank teams. Its 58.1% comes from 1,900 games in a queue without augments, a smaller sample than the crit builds, so it is the alternative and not the default.",
+  "Blade of The Ruined King (41.61% of Mayhem builds, 52.9% won) is not in her most common Mayhem core, so it stays in build B and the tank row.",
+  "No armor, magic resist or health-only items in any row: the player's rule for champions that are neither tanks nor fighters. Randuin's Omen and Mercurial Scimitar (Blitz tier 2) are left out: Randuin's gives only armor and health, and the Scimitar's effect is a button."
+ ]
+}

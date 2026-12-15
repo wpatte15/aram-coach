@@ -1,0 +1,74 @@
+{
+ "champion": "Kled",
+ "title": "Kled",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt and Ruby Crystal build into Heartsteel, the first item of build A: 500 health at the start. This is the most common Mayhem start (25.9% of games, 52.1% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEALTH BRUISER - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Titanic Hydra", "Overlord's Bloodmail", "Sterak's Gage", "Black Cleaver"],
+   "why": "Heartsteel first: 900 health, and every 30 seconds per target an attack that deals 70 plus 6% of maximum health and adds 8% of that to his health for good. Violent Tendencies' fourth attack deals a share of the target's maximum health that rises by 0.4% per 100 bonus health and 2% per 100 bonus attack damage, so this build raises it both ways. Titanic Hydra second: 40 attack damage, 600 health, and every attack adds 1% of his maximum health to the target and 3% to enemies behind it. Its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail third: 550 health and attack damage equal to 2.5% of bonus health. Bear Trap on a Rope scales with 180% of bonus attack damage and Chaaaaaaaarge!!!'s shield with up to 300%. Sterak's Gage fourth: 400 health and a shield of 60% of bonus health below 30% health. Black Cleaver last: 400 health, and five physical hits cut the target's armor by 30% for the whole team; 89% of his damage is physical."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Tiamat"],
+   "why": "Tiamat builds into Titanic Hydra, the first item of build B, and gives 25 attack damage and a cleave on every attack. This is the most common standard ARAM bruiser start (477 games with a potion)."
+  },
+  {
+   "kind": "build",
+   "label": "B: AD BRUISER - enemy has 2+ tanks",
+   "items": ["Titanic Hydra", "Mercury's Treads", "Black Cleaver", "Sterak's Gage", "Death's Dance", "Sundered Sky"],
+   "why": "The standard ARAM core Titanic Hydra, Mercury's Treads, Black Cleaver won 60.5% of 99 games, a small sample. Black Cleaver moves up to second, so the 30% armor cut is up early against armored enemies. Sterak's Gage third: 400 health, 20% tenacity, attack damage equal to 45% of base and a shield. Death's Dance fourth: 60 attack damage, 50 armor, and 30% of the damage he takes is delayed and removed by a takedown. Sundered Sky last: 400 health, and the first attack on each enemy every 10 seconds is a guaranteed critical strike that heals him. Every item but the boots and Death's Dance has health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Spirit Visage", "Force of Nature"],
+   "why": "Kaenic Rookern gives 400 health and 80 magic resist and a magic shield of 15% of maximum health, which grows with this build's health; it won 58% of the standard ARAM bruiser and tank games it was in. Spirit Visage gives 400 health and 50 magic resist and raises Sundered Sky's heal and Sterak's Gage's shield by 25%. Force of Nature gives 400 health and 55 magic resist. Buy one in place of Black Cleaver in build A or Sundered Sky in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Thornmail", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Thornmail gives 150 health and 75 armor and cuts the healing of enemies who attack him. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Buy one in place of Black Cleaver in build A or Sundered Sky in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 3rd item. VS SHIELDS: 4th",
+   "items": ["Chempunk Chainsword", "Thornmail", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy he deals physical damage to and carries 450 health, 45 attack damage and 15 ability haste. Thornmail cuts the healing of enemies who attack him. Serpent's Fang halves the shields of enemies he damages, and Titanic Hydra's cleave spreads his attacks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play build A",
+   "items": ["Warmog's Armor", "Heartsteel", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Tank Engine, Celestial Body, Mad Scientist's large form and Heavy Hitter, whose attacks deal 3.5% of his maximum health. Build A is already all health. Warmog's Armor gives 1000 health and 12% more health from items; buy it in place of Black Cleaver. Steel Your Heart is a quest that needs Heartsteel."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burning, and Kled fights in melee range. Icathia's Fall is a quest that needs both items and lifts the rule that a player can hold only one of them. Both give 350 to 400 health and burn enemies around him for 1% of bonus health per second. Buy them after the first item of either build."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "The Collector", "Titanic Hydra", "Ravenous Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40%. Upgrade Sundered Sky halves its cooldown to 5 seconds. Upgrade Collector raises The Collector's execute threshold with each kill. Ultra Hydra is a quest to own Titanic Hydra, Ravenous Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed. Titanic Hydra is already in both builds."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Kled wins 49.3% of games. The most common core is Heartsteel, Titanic Hydra, Overlord's Bloodmail (18% of games, 49.5% won), then Heartsteel, Titanic Hydra, Warmog's Armor (5.5%, 50.3%). Heartsteel is in 67% of builds and Titanic Hydra in 60%. The page gives no game counts. Blitz rates him in its top Mayhem tier.",
+  "Blitz, standard ARAM without augments: the Heartsteel and Titanic Hydra build won 57.4% of 782 games, Overlord's Bloodmail was in 67% of them (58% won) and Black Cleaver in 25% (59% won). Bruiser builds won 52.1% of 1,457, and those that opened with Stridebreaker won 41% to 42%.",
+  "Build A is the common core in both sources with Sterak's Gage and Black Cleaver after it. Build B is the Titanic Hydra and Black Cleaver bruiser build, for games against armored enemies; its sample is small.",
+  "Stridebreaker is left out because its standard ARAM builds won least. Blade of The Ruined King is left out: it is in no common core and Violent Tendencies already deals a share of maximum health."
+ ]
+}

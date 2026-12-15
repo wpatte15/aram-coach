@@ -1,0 +1,74 @@
+{
+ "champion": "Milio",
+ "title": "Milio",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer, the first item. Tear of the Goddess builds into Whispering Circlet. It is the most common Mayhem start (18.4% of games, 55.4% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water", "Dawncore"],
+   "why": "Warm Hugs shields an ally for 45 to 165 plus 45% of ability power with 2 charges, Cozy Campfire heals and adds attack range, and Breath of Life heals 150 to 350 plus 50% of ability power. Moonstone Renewer first: every shield and heal chains to a second ally, and it gives 20 ability haste. Whispering Circlet third for heal and shield power. Ardent Censer fourth: each shielded ally gains 25% attack speed and 20 magic damage per hit, and Cozy Campfire gives the same ally more range; Moonstone, Ionian Boots, Ardent Censer won 60.0% of 365 standard games. Staff of Flowing Water fifth (22% of standard builds, 60% won) and Dawncore last (23%, 61% won): Dawncore gains heal power and ability power from the mana regeneration on the items before it."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer only helps allies who basic attack. Echoes of Helia stores 35% of the damage from Ultra Mega Fire Kick and adds it to the next shield or heal. It is in 29% of standard heal and shield builds (56% won)."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "Ultra Mega Fire Kick deals 80 to 320 plus 120% of ability power on a 10 second cooldown; it is his only damaging ability. Luden's Echo first adds 75 plus 5% of ability power to the kick. Shadowflame third, Rabadon's Deathcap fourth when there is ability power to multiply, Stormsurge fifth, Void Staff last. The Mayhem core Luden's Echo, Shadowflame, Rabadon's Deathcap won 47.3%, more than the Stormsurge core (44.8%). This build wins less than build A in every source."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Ultra Mega Fire Kick applies Grievous Wounds to every enemy in its area. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's adds 400 health and 65 ability power and a further 30% slow on Ultra Mega Fire Kick. Banshee's Veil blocks one ability every 40 seconds, with 105 ability power and 40 magic resist. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 4th",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, which shortens Cozy Campfire's 21 to 29 seconds and Breath of Life's 130 to 160. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power, about 16 ability haste with Whispering Circlet, plus its own 15 ability haste and 12% heal and shield power."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn", "Stormsurge"],
+   "why": "Upgrade Sword of Blossoming Dawn and Upgrade Stormsurge do nothing until the item is owned. Sword of Blossoming Dawn fits build A and Stormsurge fits build B."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Moonstone Renewer, Whispering Circlet, Ardent Censer (11.6% of games, 54.3% won). The ability power cores won 44.8% and 47.3%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 57.3% of 4,815 games and ability power builds 44.8% of 2,451. Build A follows the heal and shield core.",
+  "Build A adds Staff of Flowing Water and Dawncore, the two best-winning heal and shield items in standard ARAM after the core. Redemption (39% of standard builds), Shurelya's Battlesong, Mikael's Blessing and Locket of the Iron Solari are left out because their effect is a button.",
+  "Diadem of Songs (40% of Mayhem builds) is not on this patch's ARAM shop sheet. No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

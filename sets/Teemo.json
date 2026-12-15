@@ -1,0 +1,76 @@
+{
+ "champion": "Teemo",
+ "title": "Teemo",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance, the first item of build A. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: POISON AP - default",
+   "items": ["Malignance", "Sorcerer's Shoes", "Liandry's Torment", "Blackfire Torch", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Malignance first: 90 ability power, 15 ability haste and 20 ultimate haste. Noxious Trap is his ultimate, so every mushroom that damages a champion makes a zone that deals 15 + 1.25% AP every 0.25 seconds and lowers magic resist by 10. Liandry's second: 300 health and a burn of 6% of maximum health over 3 seconds, renewed by Blinding Dart and the mushroom clouds. Blackfire Torch third: its burn and 4% ability power per burning enemy add up when mushrooms hit several enemies. Rabadon's Deathcap fourth, when there is ability power to multiply by 30%. Void Staff last, once enemies have built magic resist."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Aether Wisp", "Dagger"],
+   "why": "Aether Wisp builds into Statikk Shiv, the first item of build B. Dagger builds into Scout's Slingshot, its other part. 656 standard ARAM games used this start. The 250 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: STATIKK HYBRID - enemy has 0-1 tanks",
+   "items": ["Statikk Shiv", "Sorcerer's Shoes", "Malignance", "Liandry's Torment", "Nashor's Tooth", "Rabadon's Deathcap"],
+   "why": "Statikk Shiv first: 45 ability power, 30% attack speed, and its next 3 attacks bounce 60 magic damage across up to 5 enemies, reset by each takedown. Toxic Shot adds 65 + 30% AP on every hit and a poison, so attack speed raises his damage directly. Malignance and Liandry's keep the mushroom damage. Nashor's Tooth fifth: 80 ability power, 50% attack speed and 15 + 15% AP on every attack. The build is for fragile enemy teams, where the bounces reach several targets. Blitz's standard ARAM hybrid build won 51.3% of 2,818 games against 49.5% of 18,583 for the AP build; those games had no augments."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's gives 65 ability power and 400 health, and Blinding Dart and the mushrooms slow by 30%. Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 84% of his damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power and 350 health. Every Toxic Shot tick and mushroom tick applies the healing cut, so it stays on. Blitz rates it in its top Mayhem tier on Teemo."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon, Marksmage)",
+   "items": ["Nashor's Tooth", "Statikk Shiv"],
+   "why": "Ethereal Weapon (A+) makes abilities apply on-hit effects, so Blinding Dart also applies Toxic Shot and Nashor's 15 + 15% AP. Marksmage adds 75% of ability power to every attack. With either, attacks matter more: buy Nashor's Tooth 3rd in build A, or move it up to 3rd in build B. Statikk Shiv is the attack speed item to add in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S) gives ability haste equal to 30% of ability power. ADAPt (S-) raises ability power by 15%. Witchful Thinking adds up to 80. With any of them, move Rabadon's Deathcap and its 30% multiplier up to third. The core with Rabadon's third won 54.0% of Mayhem games in 3.1%, a small share."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Teemo is tier S+ at 53.7%. Liandry's Torment is in 83% of builds and Malignance in 80%. Malignance, Liandry's Torment, Blackfire Torch is the most common core (18.3%, 51.1% won); with Shadowflame third it is 16.2% at 49.9%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 49.5% of 18,583 games with Malignance, Sorcerer's Shoes, Liandry's Torment as the common opening. The hybrid build that opens Statikk Shiv won 51.3% of 2,818. On-hit builds won 47.6% of 309 and 49.1% of 511, small samples, and are not used.",
+  "Build A follows the most common Mayhem core. Build B is the Statikk Shiv build; the enemy-team condition is reasoning from how Statikk Shiv bounces, since the pages do not split by team.",
+  "Guinsoo's Rageblade and Blade of The Ruined King are left out: Blitz rates both in its second tier, below Nashor's Tooth and Statikk Shiv. Zhonya's Hourglass is left out because its effect is a button.",
+  "No purely defensive items. The dive row holds ability power items."
+ ]
+}

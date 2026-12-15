@@ -1,0 +1,69 @@
+{
+ "champion": "Leona",
+ "title": "Leona",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of every build below. It is the most common start in both sources: 32% of Mayhem games and 2,123 standard ARAM games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Unending Despair", "Jak'Sho, The Protean", "Kaenic Rookern"],
+   "why": "Heartsteel first: 900 health, and Zenith Blade puts her inside the 700 units it needs to charge, so each empowered attack adds permanent health. Warmog's Armor second: 1000 health, 12% more health from every item, and full regeneration between fights, which matters in a mode with no recall. Unending Despair third: 50 armor, and every 4 seconds a drain of 3% of bonus health from each enemy within 650 units that heals her for 250% of the damage dealt. She has no other healing. Jak'Sho fourth adds 45 armor and 45 magic resist and raises bonus resists by 30% after five seconds of combat; Eclipse adds a further 20% of bonus armor and bonus magic resist. Kaenic Rookern last: 80 magic resist and a shield against magic worth 15% of maximum health."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Kaenic Rookern", "Warmog's Armor", "Force of Nature", "Unending Despair"],
+   "why": "Kaenic Rookern second: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage. In standard ARAM it is in 29% of her builds and those won 54%. Force of Nature fifth: 400 health and 55 magic resist, and more magic resist each time a champion hits her with magic. She has no healing of her own for Spirit Visage to raise. Unending Despair stays as the last item for its healing and for the one or two enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Unending Despair", "Warmog's Armor", "Frozen Heart", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Unending Despair moves up to second for its 50 armor. Frozen Heart fifth: 75 armor, a 20% attack speed cut on every enemy champion within 700 units, and 20 ability haste; she uses its 400 mana. Jak'Sho last, so the build still has some magic resist. On arammayhem.com Plated Steelcaps are in 16% of her builds and Mercury's Treads in 34%."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail cuts the healing of enemies who basic attack her and gives 75 armor. Morellonomicon applies the same cut with magic damage: Shield of Daybreak, Eclipse, Zenith Blade and Solar Flare all deal magic damage, so it reaches healers who never attack her. Its 75 ability power adds to every ability."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 3rd item. FED MAGE: 2nd",
+   "items": ["Randuin's Omen", "Kaenic Rookern"],
+   "why": "For build A when one enemy does most of the damage. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Kaenic Rookern moves up from last."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Zenith Blade puts her on top of enemies, inside the 325-unit burn. Buy it second. Icathia's Fall is a quest to own both; arammayhem.com rates both augments S- on her. Hollow Radiance is in 14% of her standard ARAM builds and those won 56%."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability, and Shield of Daybreak is an attack after an ability every 5 seconds. Fortified raises bonus armor by 25% and adds 20, and Eclipse adds 20% of bonus armor on top. With either, buy two of these 75-armor items in place of Warmog's Armor and Kaenic Rookern."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Goliath, Tank Engine and Mad Scientist's large form; arammayhem.com rates all four S or S- on her. Titanic Hydra gives 600 health and adds 1% of her maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Leona wins 50.1% of games. The most common core is Heartsteel, Warmog's Armor, Unending Despair (24.1% of games, 51.7% won). Build A follows it in its most common order.",
+  "Blitz, standard ARAM without augments: tank builds won 52.5% of 9,935 games. Heartsteel, Mercury's Treads, Unending Despair won 53.2% of 1,379 games.",
+  "Thornmail is in 42% of Mayhem builds and those win 47.1%, below her 50.1%; the cores that hold it win 46.8% and 48.3%. It is bought in reaction to a losing matchup, so the figure does not show the item is bad. It is kept for the healing and armor rows.",
+  "Winter's Approach is left out: it is in no Mayhem core in the top four, and leaving it out lets one start row serve all three builds. Locket of the Iron Solari and Knight's Vow are left out because their effect is a button.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

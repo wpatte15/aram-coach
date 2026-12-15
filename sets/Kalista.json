@@ -1,0 +1,63 @@
+{
+ "champion": "Kalista",
+ "title": "Kalista",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Vampiric Scepter", "Dagger"],
+   "why": "Vampiric Scepter builds into Blade of The Ruined King, first in build A and third in build B, and its 7% life steal keeps her healthy in a mode with no recall. Dagger builds into Berserker's Greaves. It is her most common Mayhem start (6.4% of games, 54.1% won). The 250 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT - default, and best vs tanks",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Guinsoo's Rageblade", "Runaan's Hurricane", "Terminus", "Bloodthirster"],
+   "why": "Her most common Mayhem core (Blade of The Ruined King, Guinsoo's Rageblade, Runaan's Hurricane: 18.2% of games, 55.5% won). Every attack lodges a spear for Rend, which deals 70% of attack damage plus up to 40% per extra spear, so attack speed and on-hit effects are her damage. Blade of The Ruined King first: it is in 85% of her Mayhem builds, and gives 6% of current health per attack, 25% attack speed and 10% life steal. Guinsoo's Rageblade third: 30 magic damage on-hit, up to 32% more attack speed, and at full stacks every third attack applies on-hit effects again. Runaan's Hurricane fourth: two bolts per attack that apply on-hit effects. Terminus fifth: 30 magic damage on-hit and up to 30% armor and magic penetration; Blade of The Ruined King, Runaan's Hurricane, Terminus won 56.1% of 5.3% of Mayhem games. Bloodthirster last: 80 attack damage, 15% life steal and a shield; it won 57% of the 10% of Blitz on-hit games that built it."
+  },
+  {
+   "kind": "build",
+   "label": "B: STATIKK - enemy has 0-1 tanks",
+   "items": ["Statikk Shiv", "Berserker's Greaves", "Blade of The Ruined King", "Runaan's Hurricane", "Terminus", "Bloodthirster"],
+   "why": "Blitz's on-hit core Berserker's Greaves, Statikk Shiv, Blade of The Ruined King won 56.6% of 1,139 standard ARAM games, the best of her large samples; that queue has no augments. Statikk Shiv first: 45 attack damage, 30% attack speed, and 60 magic damage that bounces to 5 targets on 3 attacks, reset by takedowns. It does the most against a team of low-health champions standing together. Guinsoo's Rageblade is dropped to make room."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy this 4th",
+   "items": ["Wit's End"],
+   "why": "50% attack speed and 45 magic damage on-hit with 45 magic resist and 20% tenacity. It takes Runaan's Hurricane's place. It is in 31% of her standard ARAM on-hit builds (53% won) and in Blitz's top Mayhem tier on her."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Terminus for",
+   "items": ["Mortal Reminder"],
+   "why": "Every attack and Rend cuts the target's healing, with 30% armor penetration, 35 attack damage and 25% crit chance. It cannot be held together with Terminus."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Bloodthirster moves up from last. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Martial Poise lunges her a short distance with each attack, and Fate's Call pulls her Oathsworn ally to her."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 4th, LDR 5th",
+   "items": ["Infinity Edge", "Lord Dominik's Regards"],
+   "why": "For It's Critical (50% crit chance) and for Zealot, Critical Rhythm, Double Tap, Soul Siphon and Tank It Or Leave It (25% each); Zealot and Critical Rhythm are rated A- or better on her. Infinity Edge adds 25% chance, 30% crit damage and 75 attack damage, and takes Guinsoo's Rageblade's place. Crit chance above 100% does nothing: with one 25% augment, Runaan's Hurricane, Infinity Edge and Lord Dominik's Regards reach 100%, so buy Lord Dominik's Regards fifth in Terminus's place (a player can hold only one of the two). With It's Critical or two 25% augments, Infinity Edge alone reaches 100%: keep Terminus. Double Tap applies on-hit effects again on every crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge: buy Infinity Edge fourth, in Terminus's place. It adds 25% crit chance to Runaan's Hurricane's 25%. Other Upgrade augments name items her builds do not use."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Kalista wins 49.0% of games. The most common core is Blade of The Ruined King, Guinsoo's Rageblade, Runaan's Hurricane (18.2% of games, 55.5% won). Blade of The Ruined King is in 85% of builds and in all four of her most common cores, so it opens the default build.",
+  "Blitz, standard ARAM without augments: on-hit builds won 53.7% of 10,404 games, crit builds 51.3% of 1,582 and attack damage builds 46.7% of 338. The set has no crit build row because crit wins less there and is rare in Mayhem.",
+  "Build B follows the standard ARAM Statikk Shiv core, which won 56.6% of 1,139 games. It has no Mayhem core in the top five, so it is kept for teams with 0 or 1 tanks.",
+  "Jak'Sho, The Protean is in Blitz's top Mayhem tier on her and in 22% of standard ARAM on-hit builds (55% won). It is left out under the player's rule against purely defensive items on champions that are neither tanks nor fighters.",
+  "Draw Your Sword has no row: it is not rated on her in either source."
+ ]
+}

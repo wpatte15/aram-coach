@@ -1,0 +1,74 @@
+{
+ "champion": "Nami",
+ "title": "Nami",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer and Imperial Mandate, the first and third items. Tear of the Goddess builds into Whispering Circlet. It is the most common Mayhem start (23.6% of games, 53.1% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Imperial Mandate", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water"],
+   "why": "Ebb and Flow heals an ally for 55 to 155 plus 40% of ability power and bounces between allies and enemies on a 10 second cooldown. Moonstone Renewer first: every heal chains 30% to another ally, and it gives 20 ability haste. Imperial Mandate third: Aqua Prison stuns every enemy it lands on, which marks each as 7% Vulnerable and gives Aqua Prison 20 more ability haste; Imperial Mandate, Whispering Circlet, Moonstone Renewer is the most common Mayhem core (10.6%, 51.8% won). Whispering Circlet fourth for heal and shield power. Ardent Censer fifth: each healed ally gains 25% attack speed and 20 magic damage per hit, on top of Tidecaller's Blessing. Staff of Flowing Water last (23% of standard builds, 55% won): 45 ability power to her and the healed ally."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer only helps allies who basic attack. Echoes of Helia stores 35% of the damage from Aqua Prison and Ebb and Flow and adds it to the next heal."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance and Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": ["Malignance", "Sorcerer's Shoes", "Luden's Echo", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Tidal Wave deals 150 to 350 plus 60% of ability power, so Malignance's burning zone appears under every enemy it hits, and its 20 ultimate haste shortens the 100 to 120 second cooldown. Malignance, Sorcerer's Shoes, Luden's Echo is the best-winning standard ability power core (548 games, 49.5% won). Shadowflame fourth, Rabadon's Deathcap fifth when there is ability power to multiply, Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Aqua Prison, Ebb and Flow and Tidal Wave apply Grievous Wounds to every enemy hit. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's adds 400 health and 65 ability power, and Ebb and Flow slows each enemy it bounces to by 30%. Banshee's Veil blocks one ability every 40 seconds, with 105 ability power and 40 magic resist. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 4th",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, which shortens Aqua Prison and Ebb and Flow and adds 40% of its ability power to each heal. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power, about 16 ability haste with Whispering Circlet, plus its own 15 ability haste and 12% heal and shield power."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn", "Stormsurge"],
+   "why": "Upgrade Sword of Blossoming Dawn and Upgrade Stormsurge do nothing until the item is owned. Sword of Blossoming Dawn fits build A and Stormsurge fits build B in place of Shadowflame."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Imperial Mandate, Whispering Circlet, Moonstone Renewer (10.6% of games, 51.8% won), then Moonstone Renewer, Whispering Circlet, Ardent Censer (5.0%, 51.3%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 52.0% of 10,233 games and ability power builds 47.5% of 3,756. Build A is heal and shield with Imperial Mandate from the Mayhem core.",
+  "Build A buys Moonstone Renewer first, not Imperial Mandate: the heal is her main job and Moonstone chains every Ebb and Flow heal. Redemption (36% of standard builds), Mikael's Blessing, Shurelya's Battlesong and Locket of the Iron Solari are left out because their effect is a button.",
+  "Diadem of Songs (51% of Mayhem builds) is not on this patch's ARAM shop sheet. No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

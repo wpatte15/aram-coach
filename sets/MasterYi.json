@@ -1,0 +1,81 @@
+{
+ "champion": "MasterYi",
+ "title": "Master Yi",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A. Boots build into Berserker's Greaves. Blitz shows this start in 1,018 games of his crit build."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT ON-HIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Blade of The Ruined King", "Experimental Hexplate", "Infinity Edge", "Death's Dance"],
+   "why": "The Collector first: 50 attack damage, 10 lethality and 25% crit chance, and it executes below 5% health, which resets Highlander's duration and his cooldowns on takedowns. Blade of The Ruined King third: it is in 66.5% of his Mayhem builds, and Double Strike hits twice with its 9% current-health damage. Experimental Hexplate fourth for 450 health, 30 ultimate haste on Highlander (85s) and 50% attack speed for 8 seconds on each cast. Infinity Edge fifth: with The Collector's 25% the crit chance is 50%. Death's Dance last for 50 armor and 30% of damage delayed and wiped on a takedown. Wuju Style adds 35% of bonus attack damage as true damage, so every attack damage item raises it."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Berserker's Greaves", "Dagger"],
+   "why": "Berserker's Greaves are the second item of build B. Dagger builds into Blade of The Ruined King. Blitz shows this start in 721 games of his on-hit build."
+  },
+  {
+   "kind": "build",
+   "label": "B: ON-HIT - enemy has 2+ tanks",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Guinsoo's Rageblade", "Terminus", "Experimental Hexplate", "Death's Dance"],
+   "why": "Against health and resistances. Blade of The Ruined King's 9% current-health hit grows with the target's health. Guinsoo's Rageblade gives 30 magic damage on-hit and a Phantom Hit that applies on-hit effects again. Terminus gives up to 30% armor and magic penetration and resistances of his own. Experimental Hexplate and Death's Dance keep health and armor in the build. Blitz's standard-ARAM on-hit build won 56.6% of 5,537 games."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Wit's End", "Maw of Malmortius"],
+   "why": "Mercury's Treads in place of Berserker's Greaves. Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on-hit; Blitz rates it in his top tier. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield. Buy one in place of Experimental Hexplate."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Death's Dance", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Move Death's Dance up to fourth. Randuin's Omen cuts crit damage by 30% against crit marksmen; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build B, or 5th in A",
+   "items": ["Lord Dominik's Regards", "Terminus"],
+   "why": "Lord Dominik's Regards gives 35% armor penetration and up to 15% more damage against bonus health; Mayhem players who pair it with The Collector and Infinity Edge win 58.2%. Terminus gives armor and magic penetration on-hit. Only one of the two can be held: they share the Fatality group."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 5th. VS SHIELDS: 5th",
+   "items": ["Mortal Reminder", "Serpent's Fang"],
+   "why": "Mortal Reminder gives 25% crit chance and inflicts Grievous Wounds on every physical hit; buy it in place of Infinity Edge in build A or of Terminus in build B. Serpent's Fang halves the shields of enemies he damages."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT: IE 3rd, then LDR",
+   "items": ["Infinity Edge", "Lord Dominik's Regards", "Navori Flickerblade"],
+   "why": "For Tank It Or Leave It, Zealot, Soul Siphon and Critical Rhythm (25% each). With The Collector and the augment at 50%, Infinity Edge third adds the most. Navori Flickerblade brings Alpha Strike back sooner: each attack cuts its remaining cooldown by 15%, and Double Strike counts as attacks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon...): build B",
+   "items": ["Blade of The Ruined King", "Guinsoo's Rageblade", "Wit's End"],
+   "why": "Ethereal Weapon makes his abilities apply on-hit effects, and Alpha Strike hits several targets. Dual Wield fires a bolt that applies on-hit at 40%. Both reward on-hit damage over crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge", "Death's Dance", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance and Upgrade Infinity Edge are rated A+ on him, Upgrade Collector A. Ravenous Hydra's press-to-use part is not needed for its 12% life steal and cleave to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Master Yi wins 53.51%. Blade of The Ruined King (66.5%) and The Collector (65.8%) are the most bought items. The Collector, Infinity Edge, Lord Dominik's Regards is the best-won common core (3.4% of games, 58.2%); arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Crit/On-Hit won 57.4% of 1,428 games, On-Hit 56.6% of 5,537, Crit 55.7% of 5,517 and AD 53.3% of 1,173. The leading Crit/On-Hit core, The Collector, Berserker's Greaves, Blade of The Ruined King, won 60.1% of 396 games.",
+  "Build A follows that core. Experimental Hexplate is the health item the player's rule asks for; Blitz rates it in his top Mayhem tier and it won 60% in 15% of on-hit games.",
+  "Build B is the on-hit build for games with two or more tanks, where current-health damage and penetration on every attack are worth more than crit.",
+  "Heartsteel is left out despite its top tier: Blitz shows it in 2% to 6% of builds at 49% to 50% won."
+ ]
+}

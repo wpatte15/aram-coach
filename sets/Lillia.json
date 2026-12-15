@@ -1,0 +1,75 @@
+{
+ "champion": "Lillia",
+ "title": "Lillia",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item of both builds. 22% of Mayhem Lillia games start with it alone, and they won 54.2%. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Riftmaker", "Rylai's Crystal Scepter", "Rabadon's Deathcap"],
+   "why": "Every ability she casts burns. Blooming Blows (4 second cooldown) and Watch Out! Eep! hit everyone around her, so Blackfire Torch's 4% ability power per burning enemy is often 12% to 20%. Liandry's second: 300 health and a burn of 6% of maximum health over 3 seconds, renewed by every Blooming Blows. Riftmaker third: 70 ability power, 350 health, up to 8% more damage and 10% omnivamp in long fights, which is how she fights. Rylai's fourth: 65 ability power and 400 health, and every ability hit slows by 30%. Rabadon's Deathcap last, when its 30% multiplies four items of ability power. The build carries 1,050 health from items, which she needs at 325 range. Sorcerer's Shoes for the 12 magic penetration; Boots of Swiftness are the choice against heavy slows."
+  },
+  {
+   "kind": "build",
+   "label": "B: FRONTLINE - your team has no tank",
+   "items": ["Blackfire Torch", "Mercury's Treads", "Liandry's Torment", "Riftmaker", "Jak'Sho, The Protean", "Spirit Visage"],
+   "why": "The same three damage items, then two resist items. Lillia's Blooming Blows movement speed stacks let her run in and out, but with no tank on her team she is the one the enemy reaches first. Jak'Sho gives 350 health, 45 armor and 45 magic resist, and 30% more of both after 5 seconds in combat. Spirit Visage gives 400 health and 50 magic resist and raises Riftmaker's omnivamp healing by 25%. Mercury's Treads cut crowd control by 30%."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Void Staff ignores 40% of magic resist and gives 95 ability power. Bloodletter's Curse cuts the magic resist of every enemy she hits by up to 30% for the whole team and gives 400 health; Blitz rates it in its top Mayhem tier on Lillia. Both are in the Blight group, so only one can be held. Buy one in place of Rylai's. 20% of her damage is true damage and needs no penetration."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Blooming Blows hits every 4 seconds around her, so the healing cut stays on most of the enemy team. Buy it in place of Rylai's."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 5th",
+   "items": ["Banshee's Veil", "Kaenic Rookern", "Mercury's Treads"],
+   "why": "Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds. Kaenic Rookern gives 400 health, 80 magic resist and a magic shield of 15% of maximum health. Mercury's Treads replace Sorcerer's Shoes for 20 magic resist and 30% tenacity. Take one in place of Rabadon's Deathcap in build A."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 5th",
+   "items": ["Plated Steelcaps", "Jak'Sho, The Protean", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Jak'Sho gives 45 armor and 45 magic resist that grow by 30% after 5 seconds of fighting. Randuin's Omen gives 75 armor and cuts critical strike damage by 30%, for enemy crit marksmen; its press-to-use slow is not needed for the item to be worth buying. Take one in place of Rabadon's Deathcap in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S-) gives ability haste equal to 30% of ability power. ADAPt (S-) raises ability power by 15%. With either, ability power is worth more per point, so move Rabadon's Deathcap up from last to third. The core with Rabadon's third won 62.6% of Mayhem games in 4.8% of builds, a small share."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEALING (Goredrink, Juicebox): 4th",
+   "items": ["Spirit Visage"],
+   "why": "Goredrink (S-) gives 15% omnivamp and Warlock Juicebox (A+, Blitz tier 1) gives 10% plus 3% per 100 ability power. Her abilities hit many targets, so omnivamp heals her a lot. Spirit Visage raises that healing and Riftmaker's by 25%. Buy it in place of Rylai's."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "The Wooglet's Witchcap quest (Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Lillia is tier S at 53.5%. Liandry's Torment is in 90% of builds and Blackfire Torch in 83%. Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter is the most common core (20.0%, 57.4% won); with Riftmaker third it wins 62.0% in 11.6%. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: the AP build won 48.0% of 10,852 games, with Blackfire Torch, Sorcerer's Shoes, Liandry's Torment the common opening (47.0% of 2,026). The bruiser build that opens Rod of Ages won 44.1% of 642 and is not used.",
+  "Build A puts Riftmaker third because that core wins more and adds 350 health, then keeps Rylai's from the most common core. Build B keeps the same damage core and adds resist items when nobody else on the team can stand in front. The public pages do not split builds by team, so that condition is reasoning.",
+  "Zhonya's Hourglass is in 22% of standard ARAM builds and is left out because its effect is a button."
+ ]
+}

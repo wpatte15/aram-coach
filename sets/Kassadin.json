@@ -1,0 +1,87 @@
+{
+ "champion": "Kassadin",
+ "title": "Kassadin",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Blasting Wand",
+    "Tear of the Goddess"
+   ],
+   "why": "Blasting Wand builds into Rod of Ages and Malignance. Tear of the Goddess builds into Archangel's Staff and starts gathering its bonus mana from the first fight. 15% of Mayhem Kassadin games start with these two (53.2% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: MANA AP - default",
+   "items": [
+    "Rod of Ages",
+    "Sorcerer's Shoes",
+    "Archangel's Staff",
+    "Malignance",
+    "Rabadon's Deathcap",
+    "Void Staff"
+   ],
+   "why": "Riftwalk has a 2 to 5 second cooldown and deals up to 210 to 330 + 78% AP + 6% of maximum mana with stacks, and each stack costs more mana. Rod of Ages first: 45 AP, 350 health and 500 mana, growing for 10 minutes, and it heals for 25% of mana spent. Archangel's Staff third: 600 mana, up to 360 more from casting, and ability power equal to 1% of bonus mana; the mana also raises Riftwalk. Malignance fourth: 20 ultimate haste for Riftwalk, and each Riftwalk hit on a champion leaves a zone that deals 15 + 1.25% AP every 0.25 seconds and cuts 10 magic resist. Rabadon's Deathcap fifth, when there is ability power for its 30% to multiply; Rod of Ages, Archangel's Staff, Rabadon's Deathcap won 54.4% in Mayhem. Void Staff last, once enemies hold magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": [
+    "Banshee's Veil",
+    "Riftmaker"
+   ],
+   "why": "Banshee's Veil gives 105 AP and 40 magic resist and blocks one ability every 40 seconds. Riftmaker gives 70 AP, 350 health, up to 8% more damage and 10% omnivamp in long fights. Both are ability power items. Either takes Malignance's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy 4th",
+   "items": [
+    "Morellonomicon"
+   ],
+   "why": "Cuts the healing of every enemy his magic damage touches, and adds 75 AP and 350 health. It takes Malignance's place."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy 4th",
+   "items": [
+    "Void Staff"
+   ],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist, which is worth more than Rabadon's Deathcap once two or more enemies hold a magic resist item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Mind to Matter, Double Time: 5th",
+   "items": [
+    "Luden's Echo"
+   ],
+   "why": "Mind to Matter (A on arammayhem.com, Blitz tier 1) gives health equal to 50% of maximum mana. Double Time (Blitz tier 1) deals 10% of maximum mana as bonus damage and adds 25 maximum mana each time it triggers. Blue Barrier shields for mana spent. Luden's Echo adds 600 mana, 100 AP and an echo on the first ability hit. It takes Rabadon's Deathcap's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Marksmage: buy 4th",
+   "items": [
+    "Lich Bane",
+    "Nashor's Tooth"
+   ],
+   "why": "Marksmage adds 75% of ability power to every basic attack as physical damage, and Nether Blade empowers an attack every 7 seconds. Lich Bane adds 75% base AD + 40% AP to the attack after each ability. Nashor's Tooth adds 50% attack speed and 15 + 15% AP on-hit. Take one in Malignance's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Lich Bane",
+    "Rabadon's Deathcap"
+   ],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen upgrades every Spellblade item: buy Lich Bane fourth. The Wooglet's Witchcap quest (A+ on arammayhem.com, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set, so the quest cannot be finished from these rows."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Kassadin wins 50.0%. Rod of Ages, Archangel's Staff, Malignance is the most common core (29.3% of games, 53.1% won); with Rabadon's Deathcap in place of Malignance it wins 54.4% in 5.2%. Rod of Ages is in 83.8% of builds. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: ability power builds won 48.5% of 5,018 games; Rod of Ages, Archangel's Staff, Malignance won 56.5% of 338. Bruiser builds won 49.8% of 269 and tank builds 51.6% of 83, a small sample.",
+  "The build follows the most common Mayhem core and adds Rabadon's Deathcap and Void Staff.",
+  "The tank and bruiser builds rest on Winter's Approach, Frozen Heart and Abyssal Mask, which give health, armor, magic resist or mana and no damage. They are left out under the player's rule for assassins and mages, so the set has one build. Zhonya's Hourglass (32% of Blitz builds) is left out because its effect is a button. Mercury's Treads (Blitz tier 1) are left out for the same reason: the player's rule gives assassins and mages the offensive boots."
+ ]
+}

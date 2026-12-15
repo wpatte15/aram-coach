@@ -1,0 +1,69 @@
+{
+ "champion": "Katarina",
+ "title": "Katarina",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Hearthbound Axe"],
+   "why": "Hearthbound Axe builds into Kraken Slayer, the first item of build A, and into Terminus. 8.9% of Mayhem Katarina games start with it (52.3% won). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT - default",
+   "items": ["Kraken Slayer", "Gluttonous Greaves", "Blade of The Ruined King", "Terminus", "Death's Dance", "Ravenous Hydra"],
+   "why": "Death Lotus deals 16% bonus AD plus 50% per 100% bonus attack speed per dagger as physical damage, so attack damage and attack speed both raise her ultimate. Kraken Slayer first: 45 AD, 40% attack speed and 150 to 200 bonus damage every third attack, more on low-health targets. Gluttonous Greaves second: 4% omnivamp, up to 10% after takedowns; Kraken Slayer, Gluttonous Greaves, Blade of The Ruined King won 56.8% of 704 Blitz games. Blade of The Ruined King third: it is in 70% of Mayhem Katarina builds, deals 9% of current health per attack and gives 10% life steal. Terminus fourth: up to 30% armor and magic penetration, and her damage is both types. Death's Dance fifth: 60 AD and 50 armor, and a takedown wipes the delayed damage and heals her, which fits Voracity's resets; it won 57% in that Blitz sample. Ravenous Hydra last: 12% life steal and a 40% AD cleave on each attack. Its press-to-use part is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Hextech Alternator", "Boots"],
+   "why": "Hextech Alternator builds into Stormsurge and Shadowflame, the first ability power items of build B. Boots build into Sorcerer's Shoes. This start was used in 2,383 Blitz ability power games."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP BURST - AP augments, 0-1 tanks",
+   "items": ["Stormsurge", "Sorcerer's Shoes", "Shadowflame", "Lich Bane", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Death Lotus deals up to 375 to 750 + 285% AP as magic damage to three champions, Bouncing Blade 40% AP and each dagger pickup more. Stormsurge first: a full combo takes a quarter of a fragile target's health within 2.5 seconds, which triggers a lightning strike for 125 + 10% AP. Shadowflame third: 110 AP, 15 magic penetration, and 120% damage on targets below 40% health. Lich Bane fourth: after each ability her next attack deals 75% base AD + 40% AP, and Shunpo is followed by attacks. Rabadon's Deathcap fifth, when there is ability power for its 30% to multiply. Void Staff last, once enemies hold magic resist. She uses no mana, so Luden's Echo, Malignance and Blackfire Torch are left out. Take this build with ADAPt, Eureka or Witchful Thinking, or against a team of fragile champions."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Death's Dance", "Maw of Malmortius", "Banshee's Veil"],
+   "why": "Build A: move Death's Dance up to third against physical divers, or buy Maw of Malmortius against magic divers for 60 AD, 40 magic resist and a magic shield below 30% health. Build B: Banshee's Veil gives 105 AP and blocks one ability every 40 seconds. All three carry damage."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: A buys 4th, B buys 4th",
+   "items": ["Chempunk Chainsword", "Morellonomicon"],
+   "why": "Chempunk Chainsword (build A) cuts enemy healing with her physical damage and carries 45 AD and 450 health; it takes Terminus' place. Morellonomicon (build B) cuts healing with magic damage, and Death Lotus hits three champions; it gives 75 AP and 350 health and takes Lich Bane's place."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: B buys 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last in build B. It ignores 40% of magic resist, which is worth more than Shadowflame once two or more enemies hold a magic resist item. Build A already has Terminus."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Ethereal Weapon or Still Here: A",
+   "items": ["Kraken Slayer", "Blade of The Ruined King"],
+   "why": "Ethereal Weapon (A+ on arammayhem.com, Blitz tier 1) makes her abilities apply on-hit effects once per second per target, so Shunpo and dagger slashes carry Kraken Slayer and Blade of The Ruined King. Still Here gives up to 200% attack speed and 35% life steal by missing health, which raises Death Lotus' physical damage. Blunt Force (20% attack damage) also favors build A. These are its first and third items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Stormsurge", "Lich Bane"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance goes with build A. Upgrade Stormsurge goes with build B. Upgrade Sheen upgrades every Spellblade item; in build B, Lich Bane already counts."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Katarina wins 49.5%. The most common core is Kraken Slayer, Blade of The Ruined King, Terminus (17.1% of games, 48.3% won). Blade of The Ruined King is in 70.5% of builds and Kraken Slayer in 66.6%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: on-hit builds won 51.9% of 3,694 games, ability power builds 43.2% of 5,551, tank builds 43.0% of 763 and hybrid 39.3% of 384. Kraken Slayer, Gluttonous Greaves, Blade of The Ruined King won 56.8% of 704 games.",
+  "Build A is the on-hit build because it is the most common in Mayhem and wins the most in a large Blitz sample from a queue without augments. Blade of The Ruined King is in it because it is in her most common core.",
+  "Build B is the ability power build. Its Blitz builds open with Hextech Gunblade (64%), which is a button item, so Stormsurge opens it here. Zhonya's Hourglass (37%) and Hextech Rocketbelt are left out for the same reason.",
+  "Katarina is an assassin and mage, so no purely defensive item is in this set. Heartsteel and Titanic Hydra tank builds were left out: they won 43.0% in Blitz."
+ ]
+}

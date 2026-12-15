@@ -1,0 +1,75 @@
+{
+ "champion": "Caitlyn",
+ "title": "Caitlyn",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A. Boots build into Berserker's Greaves, second. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Lord Dominik's Regards", "Hexoptics C44", "Bloodthirster"],
+   "why": "Her most common Mayhem core in its order (11.2% of games, 53.8% won). Headshot's bonus damage scales with crit chance, and Piltover Peacemaker deals up to 205% of attack damage, so attack damage and crit chance are her damage. The Collector first: 50 attack damage, 10 lethality, 25% crit chance, and the execute at 5% health that Ace in the Hole reaches from long range. Infinity Edge third, at 50% crit chance, for 75 attack damage and 30% crit damage. Lord Dominik's Regards fourth: 35% armor penetration. Hexoptics C44 fifth: the fourth 25% of crit chance, and up to 10% more basic attack damage at long range, which her 650 range uses. Blitz rates it in its top Mayhem tier on her, and it won 53% of the 29% of standard ARAM crit games that built it. Bloodthirster last: 80 attack damage, 15% life steal and a shield."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["B. F. Sword"],
+   "why": "Builds into Yun Tal Wildarrows, the first item of build B. It is the most common start in Mayhem (10.5% of games) and in Blitz's crit builds (5,510 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: ON-HIT - enemy has 2+ tanks",
+   "items": ["Yun Tal Wildarrows", "Berserker's Greaves", "Blade of The Ruined King", "Runaan's Hurricane", "Infinity Edge", "Lord Dominik's Regards"],
+   "why": "Blitz's on-hit builds won 54.8% of 1,036 standard ARAM games, with Blade of The Ruined King in 80% and Runaan's Hurricane in 68%. Against tanks, current-health damage keeps its value where The Collector's lethality does not, so Yun Tal Wildarrows opens: 50 attack damage, 45% attack speed, and crit chance that grows to 25%. Its core with Infinity Edge won 53.3% of 1,866 crit games. Blade of The Ruined King third: 6% of current health per attack. Runaan's Hurricane fourth: two bolts per attack that apply the Blade's damage and can crit. Lord Dominik's Regards last: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build B, or in A buy this 3rd",
+   "items": ["Blade of The Ruined King"],
+   "why": "If build A is already started, buy Blade of The Ruined King third and Lord Dominik's Regards fourth, ahead of Infinity Edge. It deals 6% of current health per attack. It takes Hexoptics C44's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every attack and Peacemaker cuts the target's healing. A player can hold only one of the two. The Collector, Infinity Edge, Mortal Reminder is 3.2% of her Mayhem games (50.6% won)."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Bloodthirster", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health and keeps the crit chance. Bloodthirster moves up from last. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Yordle Snap Trap roots a diver for 1.5 seconds and 90 Caliber Net knocks her back."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Blade of The Ruined King"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Zealot, Tank It Or Leave It, Soul Siphon, Jeweled Bracelet and Critical Rhythm (25% each), all rated A- or better on her. Jeweled Gauntlet lets Peacemaker crit and Jeweled Bracelet lets Ace in the Hole crit, for 145% plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments, and fill the slot that frees up with Bloodthirster, or with Blade of The Ruined King against tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on her. It makes her melee and gives attack damage, attack speed, health and 20% life steal, and she now takes the damage a melee champion takes. Hexoptics C44's long-range bonus is lost: drop it. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ and Upgrade Collector A on her. In build B, The Collector takes Lord Dominik's Regards' place."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Caitlyn wins 50.0% of games. The most common cores are The Collector, Infinity Edge, Lord Dominik's Regards (11.2% of games, 53.8% won) and The Collector, Infinity Edge, Rapid Firecannon (10.8%, 50.3% won).",
+  "Blitz, standard ARAM without augments: crit builds won 51.3% of 27,568 games, on-hit builds 54.8% of 1,036 and lethality builds 47.1% of 1,454. That queue has no augments.",
+  "Build A is the Mayhem core that wins the most. Rapid Firecannon is left out: it is in 33% of her Mayhem builds and those win 49.3%, the lowest of her five most built items. Hexoptics C44 takes its place as the range item and adds 55 attack damage.",
+  "Build B is the on-hit build for games with 2 or more tanks. Lethality has no build row: it wins the least in standard ARAM.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters."
+ ]
+}

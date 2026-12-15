@@ -1,0 +1,81 @@
+{
+ "champion": "Kayle",
+ "title": "Kayle",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Berserker's Greaves", "Dagger"],
+   "why": "Berserker's Greaves are the second item of build A. Dagger builds into Blade of The Ruined King. Blitz shows this start in 2,807 games of her on-hit build."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT - default",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Guinsoo's Rageblade", "Terminus", "Nashor's Tooth", "Kraken Slayer"],
+   "why": "Divine Ascent gives her attack speed, range and waves of fire as she levels, so attack speed and on-hit damage pay the most. Blade of The Ruined King first: 9% of current health per attack and 10% life steal. Guinsoo's Rageblade third: 30 magic damage on-hit and a Phantom Hit that applies on-hit effects again. Terminus fourth: up to 30% armor and magic penetration, which fits a split of 48% physical and 51% magic damage. Nashor's Tooth fifth: 80 ability power for Starfire Spellblade (20% AP per attack) and 50% attack speed. Kraken Slayer last for 45 attack damage and a bonus hit every third attack."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Boots", "Recurve Bow", "Amplifying Tome"],
+   "why": "Recurve Bow and Amplifying Tome build into Nashor's Tooth, the first item of build B. Boots build into Berserker's Greaves. Blitz shows this start in 555 games of her AP build."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP - our team lacks magic damage",
+   "items": ["Nashor's Tooth", "Berserker's Greaves", "Dusk and Dawn", "Rabadon's Deathcap", "Shadowflame", "Void Staff"],
+   "why": "For teams with mostly physical damage. Nashor's Tooth first: 80 ability power, 50% attack speed and 15 + 15% AP magic damage on-hit. Dusk and Dawn third: after each ability the next attack deals 75% base AD + 10% AP and applies on-hit effects twice, and its 300 health is the only health in the build. Rabadon's Deathcap fourth raises all ability power by 30%. Shadowflame fifth: magic damage crits for 120% against enemies below 40% health, where Starfire Spellblade's missing-health damage is highest. Void Staff last for 40% magic penetration. Blitz: Nashor's Tooth, Berserker's Greaves, Dusk and Dawn won 59.0% of 400 games."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Bloodthirster", "Maw of Malmortius", "Banshee's Veil", "Rylai's Crystal Scepter"],
+   "why": "Each carries damage with a shield or defense. Build A: Bloodthirster (80 attack damage, 15% life steal, shield from excess healing) or Maw of Malmortius (60 attack damage, 40 magic resist, magic shield). Build B: Banshee's Veil (105 ability power, a spell shield) or Rylai's Crystal Scepter (65 ability power, 400 health, and Radiant Blast's slow is lengthened by its 30% slow)."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 5th",
+   "items": ["Wit's End", "Maw of Malmortius", "Banshee's Veil"],
+   "why": "Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on-hit; it is in 59% of Blitz's standard-ARAM on-hit builds. Take Wit's End or Maw in build A, Banshee's Veil in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: B swaps Shadowflame for",
+   "items": ["Riftmaker"],
+   "why": "Build A already has Blade of The Ruined King and Terminus. In build B, Riftmaker gives up to 8% more damage in long fights, 10% omnivamp at full stacks and 350 health. Blitz rates it in her top Mayhem tier."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: A swaps Terminus. B: 5th",
+   "items": ["Mortal Reminder", "Morellonomicon"],
+   "why": "Mortal Reminder in build A: Grievous Wounds on every physical hit; only one of it and Terminus can be held. Morellonomicon in build B: Grievous Wounds on magic damage, with 75 ability power and 350 health; it replaces Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ADAPt / MARKSMAGE: build B",
+   "items": ["Nashor's Tooth", "Rabadon's Deathcap"],
+   "why": "ADAPt (rated S- on her) turns bonus attack damage into ability power and adds 15% ability power, so attack damage items lose their value. Marksmage makes basic attacks deal 75% of ability power as physical damage. Both favor build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Dual Wield...): build A",
+   "items": ["Blade of The Ruined King", "Guinsoo's Rageblade", "Wit's End"],
+   "why": "Dual Wield (rated S- on her) fires a bolt that applies on-hit at 40%. Ethereal Weapon makes abilities apply on-hit effects, and Radiant Blast and Divine Judgment hit several enemies. Both reward build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Dusk and Dawn", "Stormsurge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen adds 4% of target maximum health and a heal to every Spellblade item, which Dusk and Dawn is. Upgrade Stormsurge makes Stormsurge strike an area; Blitz rates Stormsurge in her second tier."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Kayle wins 55.24%. Guinsoo's Rageblade (68.7%) and Blade of The Ruined King (62.6%) are the most bought items. The most common core is Blade of The Ruined King, Guinsoo's Rageblade, Terminus (9.4% of games, 53.9% won); Nashor's Tooth, Dusk and Dawn, Guinsoo's Rageblade won 55.3% in 2.8%. arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: On-Hit won 56.8% of 7,986 games, AP 55.6% of 2,617, AP/Bruiser 57.5% of 482 and Crit 57.4% of 235.",
+  "Build A is the on-hit build because its sample is the largest and its win rate is close to the best. Build B is the AP build, for teams that need magic damage.",
+  "Kayle is neither a Tank nor a Fighter, so the set has no purely defensive items and her boots are always Berserker's Greaves. The diving row holds items with damage and a defense.",
+  "Crit is left out: its Blitz sample is 235 games."
+ ]
+}

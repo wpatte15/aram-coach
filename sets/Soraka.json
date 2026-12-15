@@ -1,0 +1,74 @@
+{
+ "champion": "Soraka",
+ "title": "Soraka",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer, the first item. Tear of the Goddess builds into Whispering Circlet. It is the most common Mayhem start (26.3% of games, 53.0% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water", "Dawncore"],
+   "why": "Astral Infusion heals an ally for 90 to 170 plus 50% of ability power on a 2 to 6 second cooldown, and Wish heals every ally for 150 to 350 plus 50% of ability power. Moonstone Renewer first: every heal chains 30% to another ally, and it gives 20 ability haste. Whispering Circlet third for heal power. Ardent Censer fourth: with a heal every few seconds, the healed ally almost always has its 25% attack speed and 20 magic damage per hit. Staff of Flowing Water fifth: 45 ability power to her and the healed ally. Dawncore last: it gains heal power and ability power from the mana regeneration on the items before it; Moonstone, Whispering Circlet, Dawncore won 53.4% in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer only helps allies who basic attack. Echoes of Helia stores 35% of the damage from Starcall and Equinox and adds it to the next heal. Blitz rates it tier 1 for her in Mayhem."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1300g)",
+   "items": ["Catalyst of Aeons"],
+   "why": "Catalyst of Aeons builds into Rod of Ages, the first item. It is the most common start for her ability power builds in standard ARAM (464 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": ["Rod of Ages", "Ionian Boots of Lucidity", "Luden's Echo", "Rabadon's Deathcap", "Shadowflame", "Void Staff"],
+   "why": "Starcall deals 85 to 225 plus 35% of ability power on a 4 to 8 second cooldown and heals her when it hits a champion, and Equinox deals up to 340 plus 80% of ability power. Rod of Ages first: 350 health, 45 ability power and up to 30 more over ten minutes; Rod of Ages, Ionian Boots, Moonstone won 57.0% of 94 standard games, a small sample. Luden's Echo third adds 75 plus 5% of ability power to the first hit. Rabadon's Deathcap fourth, Shadowflame fifth, Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Starcall and Equinox apply Grievous Wounds to every enemy hit. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's adds 400 health and 65 ability power, and Starcall and Equinox slow by a further 30%. Astral Infusion costs her health, so the 400 health also lets her heal longer. Banshee's Veil blocks one ability every 40 seconds, with 105 ability power and 40 magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Mind to Matter: buy this 3rd",
+   "items": ["Rod of Ages"],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana. Rod of Ages has 500 mana and gains 300 more over ten minutes, which becomes 250 to 400 health on top of its own 350 to 450, with ability power. Whispering Circlet's mana counts as well."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power, about 16 ability haste with Whispering Circlet, plus its own 15 ability haste and 12% heal and shield power. Blitz rates the item tier 1 for her."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Upgrade Sword of Blossoming Dawn does nothing until the item is owned. With it the item heals the lowest health ally 250% more on each of her attacks and gives 100% attack speed."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Moonstone Renewer, Whispering Circlet, Warmog's Armor (19.1% of games, 48.3% won). Moonstone Renewer, Whispering Circlet, Dawncore won 53.4% (3.7%). Warmog's Armor is in 62% of builds and won 47.0%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 50.7% of 3,217 games, heal and shield with tank items 51.2% of 1,818, ability power 49.6% of 1,385 and tank 47.4% of 1,656.",
+  "Warmog's Armor and Spirit Visage are left out: both are purely defensive, which the player does not buy on a champion who is neither a tank nor a fighter. Her heals do not scale with her health. Dawncore takes the Warmog's slot, as in the best-winning Mayhem core.",
+  "Redemption (29% of standard builds), Mikael's Blessing and Locket of the Iron Solari are left out because their effect is a button. Diadem of Songs (63% of Mayhem builds) is not on this patch's ARAM shop sheet."
+ ]
+}

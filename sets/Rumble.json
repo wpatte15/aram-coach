@@ -1,0 +1,81 @@
+{
+ "champion": "Rumble",
+ "title": "Rumble",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Haunting Guise"],
+   "why": "Haunting Guise builds into Liandry's Torment, the first item of both builds, and into Riftmaker and Bloodletter's Curse: 30 ability power, 200 health and up to 6% more damage in long fights. It is the most common standard ARAM start (3,445 games) and 14% of Mayhem starts (51.5% won). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BATTLE MAGE - default",
+   "items": ["Liandry's Torment", "Sorcerer's Shoes", "Riftmaker", "Bloodletter's Curse", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Flamespitter burns for 3 seconds and Electro Harpoon has two charges, so Liandry's burn of 6% of maximum health over 3 seconds never drops off. Liandry's first: 60 ability power and 300 health. Riftmaker second: 70 ability power, 350 health, 2% of bonus health as ability power, up to 8% more damage and then 10% omnivamp, which heals him through Flamespitter's ticks. Bloodletter's Curse third: 65 ability power and 400 health, and every hit lowers the target's magic resist by up to 30%, on top of Electro Harpoon's 36%. Shadowflame fourth and Rabadon's Deathcap last, once 1,050 health from items is in place. Scrap Shield also grows with 4% to 6% of maximum health. Blitz's standard ARAM bruiser build with this opening won 59.2% of 478 games, a small sample, and Liandry's, Riftmaker, Shadowflame won 57.0% in 3% of Mayhem games."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - your team has a tank",
+   "items": ["Liandry's Torment", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Rylai's Crystal Scepter", "Void Staff"],
+   "why": "The most common Mayhem core: Liandry's Torment, Shadowflame, Rabadon's Deathcap (10.4% of games, 54.5% won). Shadowflame adds 110 ability power and 20% more damage on targets below 40% health, where The Equalizer (up to 1,400 + 175% AP) finishes them. Rabadon's Deathcap fourth multiplies it by 30%. Rylai's adds 400 health and a 30% slow on every hit. Void Staff last, once enemies have built magic resist. With a tank in front, Rumble can stand behind and spend less on health."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Void Staff ignores 40% of magic resist; Bloodletter's Curse lowers it by up to 30% for the whole team. Both are in the Blight group, so only one can be held. Build A already has Bloodletter's; in build B, buy Void Staff in place of Rylai's."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Flamespitter ticks many times a second across a cone, so the healing cut stays on everyone in front of him. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 5th",
+   "items": ["Banshee's Veil", "Kaenic Rookern", "Mercury's Treads"],
+   "why": "Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds. Kaenic Rookern gives 400 health, 80 magic resist and a magic shield of 15% of maximum health. Mercury's Treads replace Sorcerer's Shoes for 20 magic resist and 30% tenacity. Take one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 5th",
+   "items": ["Plated Steelcaps", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Jak'Sho gives 350 health, 45 armor and 45 magic resist that grow by 30% after 5 seconds of fighting, and Scrap Shield grows with the health. Take it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEALING (Goredrink, Juicebox): 4th",
+   "items": ["Spirit Visage"],
+   "why": "Goredrink (S) gives 15% omnivamp and Warlock Juicebox (A+, Blitz tier 1) gives 10% plus 3% per 100 ability power. Flamespitter hits every enemy in a cone many times, so omnivamp heals him a lot. Spirit Visage raises that healing, Riftmaker's, and Scrap Shield by 25%, and adds 400 health. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com, Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage once most hits crit. Buy in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S) gives ability haste equal to 30% of ability power. ADAPt (S-) raises ability power by 15%. Witchful Thinking adds up to 80. With any of them, move Rabadon's Deathcap and its 30% multiplier up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge. The Wooglet's Witchcap quest (A+, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Upgrade Zhonya's (A-) needs Zhonya's Hourglass. Zhonya's Hourglass is here only for those augments, because its own effect is a button."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Liandry's Torment is in 89% of builds. The most common core is Liandry's Torment, Shadowflame, Rabadon's Deathcap (10.4%, 54.5% won); Liandry's Torment, Riftmaker, Shadowflame wins 57.0% in 3.0%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 53.3% of 13,850 games and the bruiser build (Liandry's, Riftmaker, Bloodletter's Curse) 59.2% of 478. The bruiser sample is small but the gap is about six points.",
+  "Build A is the bruiser build because Rumble is melee, the player's friends require health in a melee fighter's default build, and it wins more where it is measured. Build B is the most common Mayhem core, for games where a teammate tanks; that condition is reasoning.",
+  "Rumble uses Heat, not mana, so Malignance (59% of standard AP builds), Luden's Echo and Blackfire Torch are left out: each gives 600 mana. Zhonya's Hourglass (26% of standard builds) is left out because its effect is a button."
+ ]
+}

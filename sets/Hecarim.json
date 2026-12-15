@@ -1,0 +1,75 @@
+{
+ "champion": "Hecarim",
+ "title": "Hecarim",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Tear of the Goddess", "Guardian's Blade"],
+   "why": "Tear of the Goddess builds into Manamune and starts gaining mana charges from the first minute. Guardian's Blade gives 30 attack damage, 150 health and 15 ability haste. This is the most common Mayhem start (5.8% of games, 53.0% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Spear of Shojin", "Mercury's Treads", "Manamune", "Death's Dance", "Endless Hunger", "Spirit Visage"],
+   "why": "Spear of Shojin first: 45 attack damage, 450 health and 25 basic ability haste on top of Rampage's 4-second cooldown, and each ability hit stacks up to 12% more ability damage. Manamune third: 35 attack damage plus 2% of maximum mana as attack damage, and Rampage hitting several enemies fills its charges fast. Death's Dance fourth: 60 attack damage, 50 armor, 30% of damage delayed and wiped by a takedown. Endless Hunger fifth: 65 attack damage, ability haste equal to 5 + 10% of bonus attack damage, and 15% omnivamp after a takedown. Spirit Visage last: 50 magic resist, 400 health and 25% more healing from Spirit of Dread."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Tear of the Goddess"],
+   "why": "Serrated Dirk builds into Hubris, the first item of build B. Tear of the Goddess builds into Manamune."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Boots of Swiftness", "Spear of Shojin", "Manamune", "Death's Dance", "Serylda's Grudge"],
+   "why": "Hubris first: 55 attack damage, 18 lethality, and bonus attack damage on each kill that grows with his kill count. Lethality is worth most against enemies who buy no armor. Boots of Swiftness give 55 movement speed, and Warpath turns bonus movement speed into attack damage. Spear of Shojin third keeps 450 health in the build. Death's Dance fifth for 50 armor. Serylda's Grudge last: 35% armor penetration, and Rampage slows enemies below 50% health. Hubris, Spear of Shojin, Manamune is 5.2% of Mayhem games (53.9% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Spirit Visage", "Force of Nature"],
+   "why": "Build A: move Spirit Visage up to fourth, or buy Force of Nature there for 55 magic resist, 400 health and movement speed, which Warpath turns into attack damage. Build B: Maw of Malmortius in place of Serylda's Grudge, bought fourth: 60 attack damage, 40 magic resist and a magic shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Dead Man's Plate", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Dead Man's Plate gives 55 armor, 350 health and up to 20 movement speed, which Warpath turns into attack damage, and its charged hit adds to Devastating Charge. Randuin's Omen against crit marksmen: 75 armor and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Buy one in place of Endless Hunger in A or Serylda's Grudge in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 5th",
+   "items": ["Black Cleaver", "Lord Dominik's Regards"],
+   "why": "Build A: Black Cleaver in place of Endless Hunger: 400 health and 30% armor reduction after five hits, which Rampage applies in under 10 seconds. Build B: Lord Dominik's Regards in place of Serylda's Grudge: 35% armor penetration and up to 15% more damage against bonus health. A player can hold only one of Black Cleaver, Lord Dominik's Regards and Serylda's Grudge."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Chempunk Chainsword", "Mortal Reminder"],
+   "why": "Chempunk Chainsword cuts healing with every physical hit and carries 45 attack damage and 450 health; buy it in place of Endless Hunger in A. Mortal Reminder adds 30% armor penetration; buy it in place of Serylda's Grudge in B. Only one of Mortal Reminder and Serylda's Grudge can be held."
+  },
+  {
+   "kind": "options",
+   "label": "AUG MOVE SPEED (Leg Day...): buy these",
+   "items": ["Boots of Swiftness", "Dead Man's Plate"],
+   "why": "For Leg Day (50 movement speed), With Haste and Mad Scientist's small form. Warpath turns bonus movement speed into attack damage, and Devastating Charge deals more the farther he travels. Boots of Swiftness in place of Mercury's Treads; Dead Man's Plate in place of Spirit Visage in A or Death's Dance in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Ravenous Hydra", "Sundered Sky", "Trinity Force", "The Collector"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Ravenous Hydra makes Cleave trigger on Rampage hits every second and raises life steal to 20%; buy it in place of Endless Hunger. Upgrade Sheen works with Trinity Force. Upgrade Collector works with The Collector; buy it in place of Serylda's Grudge in B."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Hecarim wins 48.09% of games. The most common core is Spear of Shojin, Manamune, Death's Dance (21.4% of games, 54.4% won). Spear of Shojin is in 79% of builds and Endless Hunger in 24% (56.0% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 51.9% of 2,336 games, AD builds 51.0% of 682, tank builds 49.0% of 414 and lethality builds 47.3% of 55. Spear of Shojin, Mercury's Treads, Manamune won 56.2% of 194 games.",
+  "Build A is the common Mayhem core with Endless Hunger and Spirit Visage. Build B opens Hubris, from the second most common Mayhem core; its win rate there is close to build A's and arammayhem.com gives no game counts, so the gap is not measured.",
+  "The tank build is left out: it wins least in Blitz and Heartsteel builds won 36% of the bruiser games that used it. Eclipse is left out: Blitz's cores with Eclipse first win less than Spear of Shojin first.",
+  "Youmuu's Ghostblade is left out of build B: its speed is a press-to-use effect."
+ ]
+}

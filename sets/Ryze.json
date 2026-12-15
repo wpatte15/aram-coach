@@ -1,0 +1,70 @@
+{
+ "champion": "Ryze",
+ "title": "Ryze",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Blasting Wand", "Tear of the Goddess"],
+   "why": "Blasting Wand builds into Rod of Ages, the first item, and Tear of the Goddess into Archangel's Staff, the third. This is the most common Mayhem start on him (17.0% of games, 57.1% won). Tear gains mana from the first minute, and his abilities scale with bonus mana. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: MANA AP - default",
+   "items": ["Rod of Ages", "Sorcerer's Shoes", "Archangel's Staff", "Rabadon's Deathcap", "Riftmaker", "Void Staff"],
+   "why": "His abilities add 2% to 4% of bonus mana to their damage, and Arcane Mastery raises his maximum mana with ability power, so mana and ability power feed each other. Rod of Ages first: 45 ability power, 350 health and 500 mana, growing by 30 ability power and 100 health over 10 minutes, and it heals for a quarter of mana spent. Archangel's Staff third: 70 ability power, 600 mana and up to 360 more, and ability power equal to 1% of bonus mana. Spell Flux has a 2.5 to 3.5 second cooldown and resets Overload, so both items stack quickly. Rabadon's Deathcap fourth: the Rod of Ages, Archangel's, Rabadon's core is the most common in Mayhem. Riftmaker fifth: 70 ability power, 350 health, ability power equal to 2% of bonus health, and up to 8% more damage and 6% omnivamp in long fights. Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEAVY CROWD CONTROL: these boots",
+   "items": ["Mercury's Treads"],
+   "why": "Buy Mercury's Treads in place of Sorcerer's Shoes against teams with several stuns or roots. They give 30% tenacity and 20 magic resist. In standard ARAM, Rod of Ages, Mercury's Treads, Archangel's won 54.1% of 1,122 games against 53.4% of 2,352 with Sorcerer's Shoes; the two pairs win within one point."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: Void Staff 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last to fourth. It ignores 40% of magic resist and gives 95 ability power."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Cosmic Drive", "Banshee's Veil"],
+   "why": "Cosmic Drive gives 70 ability power, 350 health and 25 ability haste, and every hit of magic damage gives 20 movement speed for 4 seconds, which his constant spell casts keep up. Blitz rates it in its top Mayhem tier on him. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Buy one in place of Rabadon's Deathcap."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every Overload and Spell Flux applies Grievous Wounds, and Overload bounces between enemies with Flux."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEALTH (Lich Brain, Goliath): 4th",
+   "items": ["Riftmaker"],
+   "why": "Lich Brain gives 30 ability power plus 4% of bonus health. Goliath gives 35% bonus health. Riftmaker turns 2% of bonus health into ability power and adds 350 health, so move it up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. He casts a spell every second or two in a fight. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Riftmaker and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Ryze wins 54.2%. Every common core starts Rod of Ages, Archangel's Staff. The third item is Rabadon's Deathcap in 16.1% of games (53.0% won), Actualizer in 11.1% (51.1%), Winter's Approach in 9.0% (52.6%). Riftmaker is in 19% of builds and won 53.7%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 52.1% of 11,068 games; Rabadon's Deathcap won 56% where bought. Blitz rates Ryze in its top Mayhem tier.",
+  "Actualizer is left out: its effect is a button. Frozen Heart and Winter's Approach give mana with armor or health but no ability power, so the check counts them as purely defensive; Winter's Approach also cannot be held with Archangel's Staff. The tank and bruiser builds built on them won 48.6% of 208 and 53.0% of 1,384 standard ARAM games.",
+  "Manamune appears in a Mayhem core with Archangel's Staff (5%, 58.8% won), but the item sheet puts the two in one group, and it gives attack damage. It is left out.",
+  "No purely defensive items, as the player decided for damage champions."
+ ]
+}

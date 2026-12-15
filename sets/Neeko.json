@@ -1,0 +1,70 @@
+{
+ "champion": "Neeko",
+ "title": "Neeko",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Malignance, the first items of both builds. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Stormsurge", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Luden's Echo first: 100 ability power and a burst of 75 + 5% AP on the first ability that lands, split to nearby enemies. Blooming Burst, Tangle-Barbs and Pop Blossom each start a new trigger. Stormsurge second: 90 ability power and 15 magic penetration; Pop Blossom (550 + 120% AP) followed by Blooming Burst takes a quarter of a fragile target's health within 2.5 seconds, which strikes them again 2 seconds later. Shadowflame third: 110 ability power, 15 magic penetration, and 20% more damage on targets below 40% health. Rabadon's Deathcap fourth, when there is ability power to multiply by 30%. Void Staff last, once enemies have built magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: ULT ZONE - enemy has 2+ tanks",
+   "items": ["Malignance", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Against tanks, one burst does not kill. Malignance first: 90 ability power and 20 ultimate haste, and Pop Blossom leaves a zone under every enemy it hits that deals 15 + 1.25% AP every 0.25 seconds for 3 seconds and lowers magic resist by 10. Liandry's second: 60 ability power, 300 health, and a burn of 6% of maximum health over 3 seconds that her two-hit Blooming Burst renews. Void Staff third because tanks hold magic resist from their first items."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Rylai's Crystal Scepter", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Rylai's gives 65 ability power and 400 health, and every ability hit slows by 30%. Cosmic Drive gives 70 ability power, 350 health and movement speed after each hit. All three are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 91% of her damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power and 350 health. Every instance of magic damage cuts the target's healing for 3 seconds, and Pop Blossom and Tangle-Barbs hit several enemies at once. Blitz rates it in its top Mayhem tier on Neeko."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage, a larger gain than another ability power item once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 2nd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S) gives ability haste equal to 30% of ability power. ADAPt (S-) raises ability power by 15%. No Mana, No Problem turns Luden's or Malignance mana into ability power and adds 15%. With any of them, move Rabadon's Deathcap and its 30% multiplier up to second item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge, already second in build A. The Wooglet's Witchcap quest (Blitz tier 1) and Upgrade Zhonya's (Blitz tier 1) need Zhonya's Hourglass; Wooglet's also needs Rabadon's Deathcap and merges the two into one item. Zhonya's Hourglass is here only for those augments, because its own effect is a button."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Neeko wins 46.4%, tier C. The most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (8.0% of games, 46.6% won). Malignance is in 51% of builds and Malignance, Shadowflame, Rabadon's Deathcap wins 47.2% in 4.1%. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: Luden's Echo, Sorcerer's Shoes, Stormsurge won 49.7% of 3,005 games, against 46.0% of 1,838 with Shadowflame third. Build A uses the Stormsurge order for that reason.",
+  "Build B uses Malignance and Liandry's Torment, both in Blitz's top Mayhem tier on Neeko, for teams with two or more tanks. The public pages do not split builds by team, so that condition is reasoning.",
+  "Zhonya's Hourglass is in 36% of Mayhem builds and 49% of standard ARAM builds. It is left out of the builds because its effect is a button. Hextech Rocketbelt (25% of standard builds) is left out for the same reason.",
+  "No purely defensive items. The dive row holds ability power items."
+ ]
+}

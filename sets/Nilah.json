@@ -1,0 +1,69 @@
+{
+ "champion": "Nilah",
+ "title": "Nilah",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of both builds. Boots build into any pair. Blitz shows this start in 663 games."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Immortal Shieldbow", "Lord Dominik's Regards", "Spirit Visage"],
+   "why": "The Collector first and Infinity Edge third: Formless Blade deals up to 220% attack damage and its hits can crit, and both items are in over 80% of her Mayhem builds. Immortal Shieldbow fourth: 55 attack damage, 25% crit chance and a 400 to 700 shield when she drops below 30% health. Lord Dominik's Regards fifth: by then enemies have armor from levels and items. Spirit Visage last for 400 health and 50 magic resist: it raises the healing and shields she receives by 25%, which includes Shieldbow's shield and the ally heals and shields her passive already enhances."
+  },
+  {
+   "kind": "build",
+   "label": "B: ALL DAMAGE - enemy has no divers",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Lord Dominik's Regards", "Navori Flickerblade", "Bloodthirster"],
+   "why": "When nobody on the enemy team can reach her. Navori Flickerblade gives 40% attack speed and 25% crit chance, and each attack cuts Formless Blade's 4-second cooldown by 15%. Bloodthirster last for 80 attack damage, 15% life steal and a shield from excess healing. This is close to the most common Mayhem build."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Wit's End", "Maw of Malmortius"],
+   "why": "Mercury's Treads in place of Berserker's Greaves. Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on-hit. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield; it replaces Immortal Shieldbow, because a player can hold only one Lifeline item."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Death's Dance", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Blitz rates them in her second tier and Mayhem players with them win 56.3%. Death's Dance gives 60 attack damage and 50 armor in place of Spirit Visage. Randuin's Omen cuts crit damage by 30%; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: 6th in place of Visage",
+   "items": ["Blade of The Ruined King"],
+   "why": "9% of the target's current health on every attack. Blitz rates it in her top Mayhem tier, but it is in 9% of her standard-ARAM crit builds at 49% won, so it is kept for games with large enemy health."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: swap LDR for. VS SHIELDS: 5th",
+   "items": ["Mortal Reminder", "Serpent's Fang"],
+   "why": "Mortal Reminder inflicts Grievous Wounds on every physical hit; only one of it and Lord Dominik's Regards can be held. Mayhem players with The Collector, Infinity Edge, Mortal Reminder win 54.6%. Serpent's Fang halves the shields of enemies she damages, and Formless Blade hits a line of them."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT: IE 2nd, then Navori",
+   "items": ["Infinity Edge", "Navori Flickerblade"],
+   "why": "For Jeweled Gauntlet (rated S on her: abilities can crit, so Formless Blade and Apotheosis crit), Tank It Or Leave It, Soul Siphon, Jeweled Bracelet and Critical Rhythm (25% each). Infinity Edge second raises every crit. Navori Flickerblade then brings Formless Blade back sooner."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge", "Death's Dance", "Sword of Blossoming Dawn", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sword of Blossoming Dawn is in Blitz's top tier on her: it adds 100% attack speed and 250% more on-hit ally healing. Ravenous Hydra's press-to-use part is not needed for its 12% life steal and cleave to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Nilah wins 52.16%. The most common core is The Collector, Infinity Edge, Lord Dominik's Regards (17.5% of games, 57% won). The Collector is in 88.8% of builds and Infinity Edge in 81%. arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: the crit build won 52.1% of 2,841 games. The Collector, Mercury's Treads, Immortal Shieldbow won 54.5% of 178 games; Immortal Shieldbow is in 59% of builds and in Blitz's top Mayhem tier.",
+  "Build A follows the common core and adds Immortal Shieldbow and Spirit Visage, because the player's rule puts health in a melee fighter's default build. No health item appears in her public builds; Spirit Visage was chosen because it raises Shieldbow's shield and her passive's shared healing.",
+  "Build B is the common all-damage build for games without divers.",
+  "Experimental Hexplate, Black Cleaver and Sundered Sky are left out: Blitz rates them in her lowest tiers."
+ ]
+}

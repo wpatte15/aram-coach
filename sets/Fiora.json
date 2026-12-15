@@ -1,0 +1,118 @@
+{
+  "champion": "Fiora",
+  "title": "Fiora",
+  "patch": "16.24",
+  "written": "2026-12-14",
+  "rows": [
+    {
+      "kind": "start",
+      "label": "START (1400g)",
+      "items": [
+        "Tiamat"
+      ],
+      "why": "Tiamat builds into Ravenous Hydra, first in build A and third in build B, and gives 25 attack damage and a cleave on every attack. It is the most common standard ARAM bruiser start (539 games with a potion) and a common Mayhem start (5.4% of games, 59.1% won). In build B it is held until Hubris is finished; the cleave works from the first purchase."
+    },
+    {
+      "kind": "build",
+      "label": "A: BRUISER - default",
+      "items": [
+        "Ravenous Hydra",
+        "Mercury's Treads",
+        "Trinity Force",
+        "Death's Dance",
+        "Sterak's Gage",
+        "Spirit Visage"
+      ],
+      "why": "Ravenous Hydra first: 65 attack damage, 15 ability haste, 12% life steal, and every attack deals 40% of attack damage to enemies within 350 units of the target, with life steal on that damage. Lunge applies on-hit effects, so it cleaves too. Its press-to-use part is not needed for the item to be worth buying. Trinity Force second: 36 attack damage, 30% attack speed, 333 health, and after each ability an attack that deals 200% of base attack damage; Lunge (6 to 13 seconds) and Bladework (7 to 11 seconds) trigger it. Death's Dance third: 60 attack damage, 50 armor, and 30% of the damage she takes is delayed and removed by a takedown. Sterak's Gage fourth: 400 health, 20% tenacity, attack damage equal to 45% of base, and a shield of 60% of bonus health below 30% health. Spirit Visage last: 400 health and 50 magic resist, and it raises Grand Challenge's heal (up to 625 plus 300% of bonus attack damage), Duelist's Dance's heal and life steal by 25%."
+    },
+    {
+      "kind": "build",
+      "label": "B: LETHALITY - enemy has 0-1 tanks",
+      "items": [
+        "Hubris",
+        "Mercury's Treads",
+        "Ravenous Hydra",
+        "Death's Dance",
+        "Endless Hunger",
+        "Sterak's Gage"
+      ],
+      "why": "The Mayhem core Hubris, Ravenous Hydra, Death's Dance won 58.3% of its games, but it is 2.1% of games, a small share. Hubris first: 55 attack damage, 18 lethality, 10 ability haste, and more attack damage after each kill. Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none; her Vitals already deal true damage, which ignores armor. Lunge scales with up to 110% of bonus attack damage and Grand Challenge's heal with 300%. Endless Hunger fifth: 65 attack damage, 20% tenacity, 5% omnivamp that rises by 15% for 8 seconds after a takedown, and ability haste from bonus attack damage. Sterak's Gage last for 400 health and its shield."
+    },
+    {
+      "kind": "options",
+      "label": "VS MOSTLY MAGIC: buy one 4th",
+      "items": [
+        "Maw of Malmortius",
+        "Spirit Visage",
+        "Kaenic Rookern"
+      ],
+      "why": "Maw of Malmortius gives 60 attack damage, 15 ability haste, 40 magic resist and a shield against magic; it is in 23% of standard ARAM bruiser builds (56% won). It takes Sterak's Gage's place, because a player can hold only one of the two. Move Spirit Visage up to fourth in build A. Kaenic Rookern gives 400 health and 80 magic resist. Riposte also blocks one ability."
+    },
+    {
+      "kind": "options",
+      "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+      "items": [
+        "Plated Steelcaps",
+        "Randuin's Omen",
+        "Thornmail"
+      ],
+      "why": "Plated Steelcaps cut every basic attack by 10%; Ravenous Hydra, Plated Steelcaps, Trinity Force won 59.4% of 101 standard ARAM games. Death's Dance is already in both builds. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack her. Buy one in place of Spirit Visage in build A or Endless Hunger in build B."
+    },
+    {
+      "kind": "options",
+      "label": "VS 2+ TANKS: buy one 3rd",
+      "items": [
+        "Blade of The Ruined King",
+        "Black Cleaver"
+      ],
+      "why": "Play build A. Blade of The Ruined King deals 9% of the target's current health on every attack and Lunge, which is worth buying only against large health pools; it won 57% of the standard ARAM AD games it was in. Black Cleaver gives 400 health and 20 ability haste, and five physical hits cut the target's armor by 30% for the whole team. Buy one in place of Death's Dance."
+    },
+    {
+      "kind": "options",
+      "label": "VS HEALERS: 4th item. VS SHIELDS: 4th",
+      "items": [
+        "Chempunk Chainsword",
+        "Serpent's Fang"
+      ],
+      "why": "Chempunk Chainsword cuts the healing of every enemy she deals physical damage to and carries 450 health, 45 attack damage and 15 ability haste. Serpent's Fang halves the shields of enemies she damages, and Ravenous Hydra's cleave spreads it. Buy either in place of Sterak's Gage."
+    },
+    {
+      "kind": "options",
+      "label": "AUG BIG HEALTH (Goliath...): buy one 4th",
+      "items": [
+        "Sterak's Gage",
+        "Overlord's Bloodmail",
+        "Titanic Hydra"
+      ],
+      "why": "For Goliath, Tank Engine, Celestial Body, Mad Scientist's large form and Heavy Hitter, whose attacks deal 3.5% of her maximum health. Sterak's Gage moves up: its shield is 60% of bonus health. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage, which Grand Challenge's heal and Lunge scale with. Titanic Hydra gives 600 health and adds 1% of maximum health to every attack; it takes Ravenous Hydra's place, because a player can hold only one of the two, and its press-to-use part is not needed."
+    },
+    {
+      "kind": "options",
+      "label": "AUG GIVES CRIT CHANCE: buy this 4th",
+      "items": [
+        "Infinity Edge"
+      ],
+      "why": "For It's Critical (50% crit chance) and for Zealot, Soul Siphon, Tank It Or Leave It, Twin Fire and Critical Rhythm (25% each). Bladework's second attack always crits, for 160 to 200%, and Infinity Edge's 30% crit damage applies to it as well. Infinity Edge adds 75 attack damage and 25% chance. It takes Sterak's Gage's place."
+    },
+    {
+      "kind": "options",
+      "label": "AUG NAMES AN ITEM: buy that item",
+      "items": [
+        "Ravenous Hydra",
+        "Trinity Force",
+        "Death's Dance",
+        "Sundered Sky",
+        "Titanic Hydra",
+        "Profane Hydra"
+      ],
+      "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Ravenous Hydra makes its cleave trigger on ability hits and raises its life steal to 20%; it is already first. Upgrade Sheen adds 4% of the target's maximum health to Trinity Force's attack. Upgrade Death's Dance raises the delayed share to 40%. Upgrade Sundered Sky halves its cooldown to 5 seconds. Ultra Hydra is a quest to own Ravenous Hydra, Titanic Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed."
+    }
+  ],
+  "basis": [
+    "arammayhem.com, Mayhem games, patch 26.24: Fiora wins 55.8% of games, tier S. The most common core is Trinity Force, Ravenous Hydra, Death's Dance (20.7% of games, 55.9% won); bought with Ravenous Hydra first it won 56.4%, with Trinity Force first 55.5%. Heartsteel is in 19.8% of builds and those win 47.0%. The page gives no game counts.",
+    "Blitz, standard ARAM without augments: bruiser builds won 53.8% of 2,144 games; Ravenous Hydra, Mercury's Treads, Trinity Force won 58.6% of 280. AD builds won 51.3% of 300 and tank builds 51% of only 51.",
+    "Build A is the common core in both sources, with Ravenous Hydra first as Blitz's best core has it, and Sterak's Gage and Spirit Visage added for the player's rule that a melee fighter's default has health. Both are in Blitz's top Mayhem tier.",
+    "Build B is the Hubris core, the best-winning Mayhem core but a small share of games. It is an indication, not a measured result.",
+    "Heartsteel is left out: its builds win about 9 points below her average in Mayhem."
+  ]
+}

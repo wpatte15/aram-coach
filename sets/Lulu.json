@@ -1,0 +1,68 @@
+{
+ "champion": "Lulu",
+ "title": "Lulu",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer, the first item. Tear of the Goddess builds into Whispering Circlet. It is the most common start in Mayhem (23.3% of games, 53.1% won) and in standard ARAM (2,546 games)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water", "Dawncore"],
+   "why": "Help, Pix! shields an ally for 80 to 240 plus 55% of ability power on an 8 to 10 second cooldown. Moonstone Renewer first: every shield chains 35% to another ally, and it gives 20 ability haste. Whispering Circlet third for heal and shield power; Moonstone, Whispering Circlet, Ionian Boots won 53.2% of 788 standard games. Ardent Censer fourth: the shielded ally gains 25% attack speed and 20 magic damage per hit, on top of Whimsy's 20% to 30% attack speed, and Pix then follows that ally's attacks. Staff of Flowing Water fifth (16% of standard builds, 54% won) and Dawncore last (12%, 53% won): Dawncore gains heal power and ability power from the mana regeneration on the items before it."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer and Whimsy's attack speed only help allies who basic attack. Echoes of Helia stores 35% of the damage from Glitterlance and adds it to the next shield as a heal."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Lich Bane", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Glitterlance deals up to 300 plus 75% of ability power on a 7 second cooldown. Luden's Echo first adds 75 plus 5% of ability power to it. Lich Bane third: after each ability her next attack deals 40% of ability power more, and Glitterlance's short cooldown triggers it often; Luden's Echo, Sorcerer's Shoes, Lich Bane won 49.4% of 52 standard games, a small sample, against 41.4% for the Shadowflame core. Shadowflame fourth, Rabadon's Deathcap fifth, Void Staff last. Ability power builds won 42.5% of 1,233 standard games, against 50.4% for heal and shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Glitterlance and Help, Pix! on an enemy apply Grievous Wounds. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's adds 400 health and 65 ability power and a further 30% slow on every hit. Banshee's Veil blocks one ability every 40 seconds, with 105 ability power and 40 magic resist. Whimsy on the diver and Wild Growth on herself also stop a dive. Both items are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power, about 16 ability haste with Whispering Circlet, plus its own 15 ability haste and 12% heal and shield power. Blitz rates Purist - Caster tier 1 on her."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn", "Stormsurge"],
+   "why": "Upgrade Sword of Blossoming Dawn and Upgrade Stormsurge do nothing until the item is owned. Sword of Blossoming Dawn fits build A and Stormsurge fits build B in place of Shadowflame."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Moonstone Renewer, Whispering Circlet, Ardent Censer (20.1% of games, 53.3% won). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 50.4% of 9,022 games, ability power builds 42.5% of 1,233 and attack damage on-hit builds 39.8% of 821. Build A follows the heal and shield core.",
+  "Blitz rates Kraken Slayer, Guinsoo's Rageblade and Blade of The Ruined King tier 1 for her in Mayhem, but the on-hit build won the least in standard ARAM and no on-hit core appears among the common Mayhem cores, so it is left out.",
+  "Redemption (32% of Mayhem builds), Mikael's Blessing, Shurelya's Battlesong and Locket of the Iron Solari are left out because their effect is a button. Diadem of Songs (57% of Mayhem builds) is not on this patch's ARAM shop sheet. No purely defensive items."
+ ]
+}

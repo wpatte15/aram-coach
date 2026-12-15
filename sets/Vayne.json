@@ -1,0 +1,69 @@
+{
+ "champion": "Vayne",
+ "title": "Vayne",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Vampiric Scepter", "Dagger", "Dagger"],
+   "why": "Vampiric Scepter builds into Blade of The Ruined King, the first item of the build, and its 7% life steal keeps her healthy in a mode with no recall. The two Daggers build into Berserker's Greaves."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT - default, and best vs tanks",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Guinsoo's Rageblade", "Kraken Slayer", "Terminus", "Experimental Hexplate"],
+   "why": "Silver Bolts deals 6% to 10% of the target's maximum health as true damage on every third attack, so attack speed is her damage and tanks lose health as fast as anyone. Blade of The Ruined King first: it is in 74% of her Mayhem builds and in every one of her most common cores, and gives 6% of current health per attack, 25% attack speed and 10% life steal. Guinsoo's Rageblade third: 30 magic damage on-hit, up to 32% more attack speed, and at full stacks every third attack applies on-hit effects a second time. Kraken Slayer fourth: 45 attack damage, 40% attack speed, and every third attack deals 120 to 160 more, up to 75% higher against targets at low health. Terminus fifth, when enemies have resistances: 30 magic damage on-hit, up to 30% armor and magic penetration, and up to 24 armor and magic resist for her. Experimental Hexplate last: 450 health on an item with attack damage and attack speed, 30 ultimate haste for Final Hour (70 seconds at rank 3), and 50% attack speed for 8 seconds after each cast."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy this 4th",
+   "items": ["Wit's End"],
+   "why": "50% attack speed and 45 magic damage on-hit with 45 magic resist and 20% tenacity. It takes Kraken Slayer's place. It is in 26% of her Mayhem builds and 47% of her standard ARAM on-hit builds."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Terminus for",
+   "items": ["Mortal Reminder"],
+   "why": "Every attack cuts the target's healing, with 30% armor penetration, 35 attack damage and 25% crit chance. It cannot be held together with Terminus."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Experimental Hexplate", "Bloodthirster", "Immortal Shieldbow"],
+   "why": "All three carry attack damage. Experimental Hexplate moves up from last for its 450 health. Bloodthirster gives 80 attack damage and 15% life steal, and healing above full health becomes a shield of 165 to 315. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health. Tumble has a 2 second cooldown at rank 5 and Condemn knocks one diver back."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy 3rd and 4th",
+   "items": ["Infinity Edge", "Phantom Dancer"],
+   "why": "For It's Critical (50% crit chance) and for Zealot, Double Tap, Critical Rhythm, Soul Siphon and Tank It Or Leave It (25% each). Infinity Edge adds 25% chance, 30% crit damage and 75 attack damage, and Tumble's bonus of 75% to 115% of attack damage is part of the attack that crits. Phantom Dancer adds 25% chance and 65% attack speed. Double Tap applies on-hit effects a second time on every crit, so with it each 25% of crit chance is also more of the Blade's and Guinsoo's damage. They take the places of Kraken Slayer and Terminus."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword makes her melee and gives attack damage, attack speed, health and 20% life steal. On a melee champion Blade of The Ruined King deals 9% of current health per attack, not 6%, and Kraken Slayer 150 to 200, not 120 to 160. She now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Sheen: buy this 2nd",
+   "items": ["Trinity Force"],
+   "why": "Upgrade Sheen adds 4% of the target's maximum health to every Spellblade attack and heals her for 3.5% of it. Tumble is an ability on a 2 second cooldown at rank 5, so the Spellblade attack is ready every 1.5 to 2 seconds. Trinity Force gives 36 attack damage, 30% attack speed, 333 health and 15 ability haste, and its Spellblade attack deals 200% of base attack damage. It takes Kraken Slayer's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG FOR YOUR ULT (Final Form...): one 3rd",
+   "items": ["Experimental Hexplate", "Fiendhunter Bolts"],
+   "why": "For Final Form, Pentakill: DOOM and other augments that act when the ultimate is cast. Each of these items gives 30 ultimate haste: one cuts Final Hour's 70 second cooldown to 54 seconds, both to 44. Final Form's shield is 50% of maximum health on each cast, and Hexplate's 450 health makes it larger. Fiendhunter Bolts gives 45% attack speed and 25% crit chance, and the first 3 attacks after each cast critically strike."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Vayne wins 51.4% of games. The most common cores are Blade of The Ruined King and Guinsoo's Rageblade with Terminus (7.6% of games, 58.2% won), with Kraken Slayer (7.4%, 58.1% won) or with Wit's End (4.3%, 56.8% won). Blade of The Ruined King is in 74.2% of builds, so it opens the default build.",
+  "Blitz, standard ARAM without augments: on-hit builds won 52.0% of 14,558 games, crit builds 50.5% of 1,476 and attack damage builds 49.1% of 542. The set has one build row because the other types win less and are rarely built.",
+  "Build A holds both third items of the common cores, Kraken Slayer and Terminus. It leaves the common build at the sixth item. Wit's End is in 26.3% of Mayhem builds, and those win 54.7%, the lowest of her five most built items, so it is kept for the magic damage row. Experimental Hexplate won 56% of about 1,300 standard ARAM games and gives health without breaking the player's rule.",
+  "Jak'Sho, The Protean is in 21% of standard ARAM on-hit builds (53% won). It is left out under the player's rule against purely defensive items on champions that are neither tanks nor fighters.",
+  "Mercurial Scimitar is left out because its effect is a button."
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "champion": "Vex",
+ "title": "Vex",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Blackfire Torch, the first items of both builds. 29% of Mayhem games start with it. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "Q, W and E all deal area damage, and R dashes to a marked target for 225 to 525 + 70% AP. Luden's Echo adds 75 + 5% AP to the first hit and splits to nearby enemies. Shadowflame makes her damage strike for 120% below 40% health, where R finishes a target. Rabadon's Deathcap fourth. Stormsurge fifth: her combo takes a quarter of a fragile target's health within 2.5 seconds. Void Staff last."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Q, W and the E zone hit several enemies, so both burns spread across a fight. Liandry's burns 1% of maximum health every 0.5 seconds for 3 seconds, the damage that works on tanks, and adds 300 health. Blackfire Torch adds 4% AP for each burning enemy. Blackfire Torch, Liandry's, Shadowflame won 53.3% in 5.2% of Mayhem games, the best-winning core for her."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Rylai's Crystal Scepter", "Cosmic Drive"],
+   "why": "Her passive fears and marks enemies who dash near her, and her W shield is 150 + 75% AP. Banshee's Veil adds 105 AP and blocks one ability. Rylai's gives 65 AP and 400 health and slows every target her abilities hit by 30%. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit. All three are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 92% of her damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches. Her W and E reach everyone near her. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com, Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge; buy it third. The Wooglet's Witchcap quest (A+, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Luden's Echo, Shadowflame, Rabadon's Deathcap is in 17.9% of games (51.4% won) and Luden's Echo, Shadowflame, Stormsurge in 15.4% (50.5%). Blackfire Torch, Liandry's Torment, Shadowflame wins 53.3% in 5.2%. The page gives no game counts, so the gaps are not measured.",
+  "Blitz, standard ARAM without augments: Luden's Echo, Sorcerer's Shoes, Stormsurge won 51.8% of 2,498 games and Shadowflame third 50.7% of 2,320. Zhonya's Hourglass third won 45.9% of 580.",
+  "Build A follows the most common Mayhem core with Stormsurge fifth. Build B is the burn core, used against two or more tanks; it may also be the better build in general, but its sample is small.",
+  "Zhonya's Hourglass (39% of standard builds) is left out because its effect is a button. No purely defensive items."
+ ]
+}

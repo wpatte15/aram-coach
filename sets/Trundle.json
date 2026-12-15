@@ -1,0 +1,75 @@
+{
+ "champion": "Trundle",
+ "title": "Trundle",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Phage", "Boots"],
+   "why": "Phage builds into Trinity Force, the first item of build A. Boots build into Mercury's Treads."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Trinity Force", "Mercury's Treads", "Blade of The Ruined King", "Sundered Sky", "Spirit Visage", "Death's Dance"],
+   "why": "Trinity Force first: 36 attack damage, 30% attack speed, 333 health and 15 ability haste. Chomp has a 3.5-second cooldown and resets into an attack, so Spellblade's 200% base attack damage hit lands about every 2 seconds. Blade of The Ruined King third: 9% of current health on every hit and 10% life steal, with Frozen Domain's 30-110% attack speed. It is in Blitz's most common AD core and in 27% of Mayhem builds. Sundered Sky fourth: 400 health and a crit that heals for base attack damage plus 6% of missing health. Spirit Visage fifth: 50 magic resist, 400 health and 25% more healing, on top of Frozen Domain's healing increase. Death's Dance last for 50 armor and 30% of damage delayed."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. Ruby Crystal builds into Spirit Visage and Iceborn Gauntlet. This is the most common tank start in Blitz (824 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: TANK - when the team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Spirit Visage", "Iceborn Gauntlet", "Titanic Hydra", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health, and an attack for 70 + 6% of maximum health on each champion every 30 seconds. Spirit Visage third: 50 magic resist and 25% more healing; Heartsteel, Mercury's Treads, Spirit Visage won 54.7% of 636 standard ARAM games. Iceborn Gauntlet fourth: 50 armor, 300 health, and after each Chomp a 150% base attack damage hit with a 25% slow field. Titanic Hydra fifth: 600 health and 1% of maximum health on each attack, 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Jak'Sho last for both resists, raised by 30% after 5 seconds; Subjugate also steals the target's resists."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Wit's End", "Kaenic Rookern"],
+   "why": "Build A: Wit's End in place of Death's Dance, bought fourth: 50% attack speed, 45 magic resist, 20% tenacity and 45 magic damage on every hit. Build B: Kaenic Rookern in place of Jak'Sho, bought fourth: 80 magic resist, 400 health and a magic shield worth 15% of maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Death's Dance"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Build A: move Death's Dance up to fourth. Build B: Randuin's Omen in place of Jak'Sho against crit marksmen: 75 armor, 350 health and 30% less critical strike damage. Its press-to-use slow is not needed for the item to be worth buying. Chomp also takes 10-20 attack damage from the target."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: B buys this 3rd",
+   "items": ["Blade of The Ruined King"],
+   "why": "Build A already has it. In build B it replaces Titanic Hydra: 9% of current health on every hit. Heartsteel, Mercury's Treads, Blade of The Ruined King won 54.5% of 286 standard ARAM games. Subjugate already steals 20-30% of one target's maximum health and its resists."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Thornmail", "Chempunk Chainsword"],
+   "why": "Thornmail cuts the healing of every enemy who attacks him and adds 75 armor and 150 health; Blitz rates it in its top tier on him in Mayhem. Chempunk Chainsword cuts healing with every physical hit and carries 450 health; it reaches healers who do not attack him. Buy either in place of Death's Dance in A or Jak'Sho in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play B",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine and Mad Scientist's large form. Play build B. Warmog's Armor adds 1000 health plus 12% of bonus health from items; Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Buy one in place of Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Trinity Force", "Iceborn Gauntlet", "Sundered Sky", "Death's Dance", "Ravenous Hydra", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen works with Trinity Force (A) and Iceborn Gauntlet (B): Spellblade adds 4% of the target's maximum health and heals for 3.5%. Only one Spellblade item can be held. Upgrade Ravenous Hydra replaces Titanic Hydra; only one Hydra can be held. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; only one can be held, except with Icathia's Fall, a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Trundle wins 50.71% of games. The most common core is Imperial Mandate, Bandlepipes, Winter's Approach (10.1% of games, 49.4% won). Heartsteel is in 40% of builds (46.7% won) and Blade of The Ruined King in 27% (47.6% won).",
+  "Blitz, standard ARAM without augments: tank builds won 53.5% of 3,506 games, AD builds 53.7% of 1,171 and bruiser builds 55.4% of 392. In the AD build, Trinity Force, Mercury's Treads, Sundered Sky won 61.5% of 47 games, a small sample.",
+  "Build A is the AD build with Sundered Sky, Spirit Visage and Death's Dance for health and resists. Build B is Blitz's tank core. The two win at about the same rate in standard ARAM, so the choice between them follows the team: B when no ally can stand in front.",
+  "Imperial Mandate is left out although it is the most common Mayhem item: its passives need an immobilizing effect and Trundle's kit only slows, and its core wins below his average. The ability power builds (Malignance cores, 39-43% won) are left out.",
+  "Bandlepipes and Winter's Approach are left out: Blitz rates Winter's Approach in its lowest tiers on him, and both give less damage than the items in build B."
+ ]
+}

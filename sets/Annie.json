@@ -1,0 +1,69 @@
+{
+ "champion": "Annie",
+ "title": "Annie",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance, her first item in 75% of Mayhem games. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Malignance", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Malignance gives 20 ultimate haste and makes Tibbers' damage create a zone that deals 15 + 1.25% AP every 0.25 seconds and cuts magic resist by 10. Tibbers hits for the whole time he is out, so the zone keeps returning. Liandry's third: Q every 4 seconds, W and Tibbers keep its burn of 1% maximum health every 0.5 seconds on several enemies; it adds 300 health. Shadowflame makes her damage strike for 120% below 40% health. Rabadon's Deathcap fifth, Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMY HAS 0-1 TANKS: swap Liandry's for",
+   "items": ["Stormsurge"],
+   "why": "Against fragile teams, Q and W together take a quarter of a target's health within 2.5 seconds, which triggers Stormsurge. Malignance, Sorcerer's Shoes, Stormsurge won 52.7% of 1,640 standard ARAM games against 54.0% of 1,186 with Liandry's, so keep Liandry's when unsure."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's gives 65 AP and 400 health and slows every enemy her W cone and Tibbers hit by 30%; Malignance, Liandry's, Rylai's is the most common Mayhem core (7.4%, 52.2%) and Rylai's won 56% in standard ARAM. Banshee's Veil gives 105 AP and blocks one ability. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist and adds to Tibbers' 15 to 20% magic penetration."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches. W and Tibbers' burn reach several enemies. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG INFERNAL CONDUIT: add Blackfire 3rd",
+   "items": ["Blackfire Torch"],
+   "why": "Infernal Conduit (A+ on arammayhem.com, Blitz tier 1) makes her ability hits burn and makes her burns reduce cooldowns. Blackfire Torch adds a second burn of 60 + 6% AP over 3 seconds and 4% AP per burning enemy."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+) needs Stormsurge; take it in place of Liandry's. The Wooglet's Witchcap quest (A+) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Malignance is in 75.3% of games. The cores Malignance, Liandry's Torment, Rylai's Crystal Scepter (7.4%, 52.2%) and Malignance, Liandry's Torment, Shadowflame (6.4%, 52.8%) win more than Malignance, Stormsurge, Shadowflame (9.6%, 49.3%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: Malignance, Sorcerer's Shoes, Liandry's Torment won 54.0% of 1,186 games against 52.7% of 1,640 with Stormsurge third. Liandry's (55%) and Rylai's (56%) win the most among common items.",
+  "Both sources point to the burn build, so it is the one full build. A second burst build is not added because no burst core wins more; Stormsurge is a one-item swap instead.",
+  "Zhonya's Hourglass is in 21% of standard builds and is left out because its effect is a button. No purely defensive items."
+ ]
+}

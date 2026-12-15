@@ -1,0 +1,101 @@
+{
+ "champion": "Zilean",
+ "title": "Zilean",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Lost Chapter"
+   ],
+   "why": "Lost Chapter builds into Luden's Echo, the first item. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP AND HASTE - default",
+   "items": [
+    "Luden's Echo",
+    "Ionian Boots of Lucidity",
+    "Cosmic Drive",
+    "Rabadon's Deathcap",
+    "Shadowflame",
+    "Void Staff"
+   ],
+   "why": "Time Bomb deals 75 to 300 plus 90% of ability power in an area, and a second bomb on the same target stuns for 1.1 to 1.5 seconds. Luden's Echo first: 100 ability power, and its Echo adds 75 plus 5% of ability power to the bomb's target and to enemies near it. Ionian Boots (10 ability haste) and Cosmic Drive (25 ability haste, 70 ability power, 350 health) shorten Time Bomb's 8-second cooldown, which sets how often the double bomb and its stun come, and Chronoshift's 60 seconds. Rabadon's Deathcap fourth, when there is ability power for its 30% to multiply; Chronoshift's revive heals for 600 to 1100 plus 200% of ability power. Shadowflame and Void Staff last: penetration is worth more once enemies have bought magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "TEAM HAS DAMAGE, NEEDS STUNS: buy 3rd",
+   "items": [
+    "Imperial Mandate"
+   ],
+   "why": "The double bomb stuns every enemy in its area, and Imperial Mandate marks each stunned enemy as 7% Vulnerable for 4 seconds. 60 ability power and 15 ability haste for 2400 gold. It takes Shadowflame's place. Blitz rates it tier 2 for him in Mayhem; in standard ARAM it is in 2% of builds (49% won), a small sample."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": [
+    "Void Staff"
+   ],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": [
+    "Morellonomicon"
+   ],
+   "why": "Cuts the healing of every enemy a bomb touches for 3 seconds. 75 ability power, 350 health and 15 ability haste. It takes Shadowflame's place."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": [
+    "Rylai's Crystal Scepter",
+    "Banshee's Veil"
+   ],
+   "why": "Rylai's makes every bomb slow by 30% for 1 second and adds 400 health. Banshee's Veil blocks one ability, for enemies who start on him with a hook or a single engage spell, and adds 40 magic resist. Both are ability power items. Cosmic Drive in build A already carries 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 3rd",
+   "items": [
+    "Rabadon's Deathcap"
+   ],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap is 130 ability power and 30% more of the total, so it becomes the largest haste item as well as the largest damage item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": [
+    "Nashor's Tooth"
+   ],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Nashor's Tooth has 50% attack speed, which becomes 32 ability haste on top of its own 15, with 80 ability power. Cosmic Drive gives 25 ability haste."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Mind to Matter: buy this 3rd",
+   "items": [
+    "Archangel's Staff"
+   ],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana. Archangel's Staff has 600 mana and gains up to 360 more, which is about 480 health, with 70 ability power and 25 ability haste. Luden's Echo's 600 mana already gives 300 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Stormsurge"
+   ],
+   "why": "Upgrade Stormsurge does nothing until Stormsurge is owned. Buy it in place of Shadowflame."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Zilean wins 52.2% of games. The most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (9.3% of games, 49.2% won). Among finished items, Luden's Echo is in 59% of builds (49.8% won), Shadowflame 46% (47.8%), Rabadon's Deathcap 45% (50.0%) and Cosmic Drive 23% (49.5%). Ionian Boots of Lucidity are the most bought boots (31%, 51.9% won).",
+  "Blitz, standard ARAM without augments: ability power builds won 46.4% of 15,949 games. The only other build type is tank, which won 46.0% of 313 games, so the set has one build.",
+  "Build A keeps Luden's Echo and Rabadon's Deathcap from the common core and buys Cosmic Drive third in place of Shadowflame. Shadowflame wins least of his five most built items in Mayhem, and Time Bomb's cooldown sets how often he stuns. The page gives no game counts, so the size of that gap is uncertain.",
+  "No Moonstone Renewer, Ardent Censer, Staff of Flowing Water or Echoes of Helia: his only heal is Chronoshift, about once a fight, and the check refuses them. Malignance (20% of Mayhem builds) is left out because Chronoshift deals no damage, so its burning zone never appears. Zhonya's Hourglass is left out because its effect is a button.",
+  "No purely defensive items, as the player and friends decided for support and damage champions. The two items in the dive row are ability power items."
+ ]
+}

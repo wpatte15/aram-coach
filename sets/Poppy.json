@@ -1,0 +1,100 @@
+{
+ "champion": "Poppy",
+ "title": "Poppy",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 32.7% of Mayhem games (54.7% won) and in 933 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Unending Despair",
+    "Warmog's Armor",
+    "Jak'Sho, The Protean",
+    "Hollow Radiance"
+   ],
+   "why": "Heartsteel, Unending Despair, Warmog's Armor is the most common Mayhem core in that order (11.0%, 51.1% won). Heartsteel's empowered attack deals 70 + 6% of maximum health, and Hammer Shock adds 9% of the target's maximum health with a 4 second cooldown at rank 5. Unending Despair drains 3% of bonus health from every enemy nearby every 4 seconds. Jak'Sho adds 45 armor and 45 magic resist on top of Steadfast Presence's passive resists. Hollow Radiance burns nearby enemies; it won 58% of the 8% of Blitz games that bought it."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Force of Nature",
+    "Unending Despair"
+   ],
+   "why": "Kaenic Rookern third gives 80 magic resist and a magic shield worth 15% of maximum health; on Blitz, Heartsteel, Mercury's Treads, Kaenic Rookern won 56.0% of 582 games, the best of Poppy's cores. Force of Nature adds 55 magic resist and 400 health. Unending Despair last for its healing and for the physical damage that remains."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10% and won 54.7% in Mayhem against 52.2% for Mercury's Treads. Poppy uses mana, so Frozen Heart's 400 mana is used, and it slows the attack speed of every enemy within 700 units by 20%. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Chempunk Chainsword"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Poppy. Poppy deals 76% of her damage as physical damage, so Chempunk Chainsword applies the same cut through Hammer Shock and Heroic Charge and adds 450 health and 45 attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): 4th",
+   "items": [
+    "Overlord's Bloodmail",
+    "Titanic Hydra"
+   ],
+   "why": "For Heavy Hitter, Goliath, Tank Engine, Mad Scientist and Celestial Body. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, and Hammer Shock and Heroic Charge scale with 100% and 120% of bonus AD. Titanic Hydra adds 1% of maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed, the passive alone justifies it."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified and Steadfaster Presence raise bonus armor. Steadfast Presence's passive armor counts as bonus armor too. Buy these in place of Warmog's Armor and Hollow Radiance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so move the Immolate item up to 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Poppy is tier A with 53.8% won, but her common cores win less than that: Heartsteel, Unending Despair, Warmog's Armor 21.3% of games at 50.4%, and the Thornmail cores 46-47.5%. Build A follows the most common core.",
+  "Blitz, standard ARAM without augments: the Tank build won 54.3% of 6640 games. The Kaenic Rookern core won 56.0% of 582 games, more than the Winter's Approach (52.1%, 706) and Unending Despair (51.3%, 546) cores; Kaenic Rookern leads build B.",
+  "Winter's Approach (46% of Blitz games, often from a Giant's Belt and Tear of the Goddess start) is left out so one start serves all three builds; Blitz's figures come from a queue without augments. Thornmail won 46.2% in Mayhem and is kept to build C and the healing row.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

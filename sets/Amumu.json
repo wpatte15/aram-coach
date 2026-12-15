@@ -1,0 +1,69 @@
+{
+ "champion": "Amumu",
+ "title": "Amumu",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of every build below; Ruby Crystal also builds into Sunfire Aegis and Unending Despair. It is the most common Mayhem start for him, 22.6% of games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Sunfire Aegis", "Unending Despair", "Abyssal Mask", "Warmog's Armor"],
+   "why": "Heartsteel first: 900 health, and Bandage Toss puts him inside the 700 units it needs to charge, so each empowered attack adds permanent health. Sunfire Aegis third: 50 armor, and a burn of 20 plus 1% of bonus health every second within 325 units, which stacks with Despair's burn of 0.5% to 1% of the target's maximum health. In standard ARAM it is in 65% of his tank builds. Unending Despair fourth: 50 armor and a drain of 3% of bonus health every 4 seconds that heals him for 250% of the damage dealt. Abyssal Mask fifth: 350 health, 45 magic resist, and 12% more magic damage taken by enemies within 700 units; 77% of his damage is magic, and Cursed Touch turns a share of magic damage into true damage. Sunfire Aegis, Mercury's Treads, Abyssal Mask won 57.7% of 633 standard ARAM games. Warmog's Armor last: 1000 health and 12% more health from items."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Hollow Radiance", "Kaenic Rookern", "Abyssal Mask", "Unending Despair"],
+   "why": "Hollow Radiance takes Sunfire Aegis's place: 400 health and 40 magic resist with the same kind of burn. Kaenic Rookern fourth: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage. Abyssal Mask adds 45 magic resist. Tantrum cuts physical damage by a flat amount plus 3% of bonus armor and 3% of bonus magic resist, so the magic resist also adds to it. Unending Despair last for its healing and for the one or two enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Sunfire Aegis", "Unending Despair", "Frozen Heart", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%, and Tantrum's flat cut applies on top. Frozen Heart fifth: 75 armor, a 20% attack speed cut on every enemy champion within 700 units, and 20 ability haste; he uses its 400 mana. Each basic attack he takes also lowers Tantrum's cooldown. Jak'Sho last, so the build still has some magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail cuts the healing of enemies who basic attack him and gives 75 armor. Morellonomicon applies the same cut with magic damage, and Despair ticks every second on every enemy near him, so it holds the cut on the whole enemy front line. Its 75 ability power adds to every ability. Buy it in place of Abyssal Mask."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 3rd item. FED MAGE: 3rd",
+   "items": ["Randuin's Omen", "Kaenic Rookern"],
+   "why": "For build A when one enemy does most of the damage. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Kaenic Rookern gives 80 magic resist and a magic shield. Either takes the place of Warmog's Armor."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning. Builds A and C already hold Sunfire Aegis and build B Hollow Radiance; with the augment, buy it second. Icathia's Fall is a quest to own both: buy the other one fourth."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability, and Bandage Toss has a 3 second cooldown. Fortified raises bonus armor by 25% and adds 20, and Tantrum's cut grows by 3% of bonus armor. With either, buy two of these 75-armor items in place of Abyssal Mask and Warmog's Armor."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Goliath, Tank Engine and Celestial Body; arammayhem.com rates the first three S or S- on him. Titanic Hydra gives 600 health and adds 1% of his maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Sunfire Aegis's burn also grows with bonus health."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Amumu wins 48.2% of games. The most common core is Heartsteel, Warmog's Armor, Unending Despair (10.4% of games, 51.3% won). The ability-power core Malignance, Stormsurge, Shadowflame is 3.4% and wins 46.5%.",
+  "Blitz, standard ARAM without augments: tank builds won 55.0% of 9,352 games and ability-power builds 48.1% of 1,488. Sunfire Aegis is in 65% of the tank builds; Sunfire Aegis, Mercury's Treads, Abyssal Mask won 57.7% of 633 games and Sunfire Aegis, Mercury's Treads, Winter's Approach 55.7% of 977.",
+  "Build A joins the two: Heartsteel first as Mayhem players buy it, then Sunfire Aegis and Abyssal Mask from the standard core, with Unending Despair and Warmog's Armor from the Mayhem core. Standard ARAM has no augments, so the Sunfire core's lead may not carry over.",
+  "Winter's Approach is left out so that one start row serves all three builds. Thornmail is in 30% of Mayhem builds and those win 47.2%, below his 48.2%; it is kept for the healing and armor rows.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

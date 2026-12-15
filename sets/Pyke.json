@@ -1,0 +1,93 @@
+{
+ "champion": "Pyke",
+ "title": "Pyke",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Serrated Dirk",
+    "Long Sword"
+   ],
+   "why": "Serrated Dirk builds into Hubris, the first item of both builds. Long Sword builds into Caulfield's Warhammer, the other half of Hubris. 20% of Mayhem Pyke games start with these two."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": [
+    "Hubris",
+    "Ionian Boots of Lucidity",
+    "Axiom Arc",
+    "Death's Dance",
+    "Edge of Night",
+    "Maw of Malmortius"
+   ],
+   "why": "Hubris first: 55 AD, 18 lethality and more AD per kill; it is in 92% of Mayhem Pyke builds. Ionian Boots of Lucidity: 10 ability haste, and Pyke is a support and assassin, so his boots are the offensive pair. Axiom Arc third: each takedown within 3 seconds refunds 15% + 0.15% per lethality of Death From Below's cooldown, on top of the ultimate's own recast on kills. Death's Dance fourth: 60 AD and 50 armor, and a takedown wipes the delayed damage and heals him. Edge of Night fifth: 50 AD, 15 lethality and a spell shield; his passive turns its 250 health into attack damage. Maw of Malmortius last: 60 AD, 40 magic resist and a magic shield below 30% health. Death's Dance and Maw are in 68% and 58% of Blitz bruiser builds."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": [
+    "Hubris",
+    "Boots of Swiftness",
+    "Axiom Arc",
+    "Voltaic Cyclosword",
+    "Youmuu's Ghostblade",
+    "Serylda's Grudge"
+   ],
+   "why": "Boots of Swiftness give 55 movement speed and 25% slow resist; they won 49.6% in Mayhem, the best of his boots there. Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Bone Skewer deals 75% and Phantom Undertow 100% of bonus AD. Voltaic Cyclosword fourth: Phantom Undertow's dash and Ghostwater Dive's camouflage build its energized attack faster, which deals 100 damage and slows by 99%; Hubris, Axiom Arc, Voltaic Cyclosword won 53.1% in Mayhem. Youmuu's Ghostblade fifth: 18 lethality and 20 movement speed out of combat; its press-to-use part is not needed for the item to be worth buying. Serylda's Grudge last: 35% armor penetration, and his abilities slow targets below 50% health, the targets Death From Below executes."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: B buys this 4th",
+   "items": [
+    "Death's Dance"
+   ],
+   "why": "In build B, Death's Dance takes Youmuu's Ghostblade's place: 60 AD and 50 armor, and 30% of damage taken is delayed and wiped by a takedown. Build A already holds it."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: B buys this 4th",
+   "items": [
+    "Maw of Malmortius"
+   ],
+   "why": "Build B: Maw of Malmortius takes Youmuu's Ghostblade's place, for 60 AD, 40 magic resist and a magic shield below 30% health. Build A already holds it."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 4th",
+   "items": [
+    "Serylda's Grudge",
+    "Black Cleaver"
+   ],
+   "why": "Serylda's Grudge gives 35% armor penetration. Black Cleaver cuts armor by up to 30% for the whole team, and his passive turns its 400 health into attack damage. In build A either one takes Edge of Night's place. Both are in the Fatality group; only one can be held."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 4th. VS SHIELDS: 4th",
+   "items": [
+    "Chempunk Chainsword",
+    "Serpent's Fang"
+   ],
+   "why": "Chempunk Chainsword cuts enemy healing with his physical damage, and his passive turns its 450 health into attack damage. Serpent's Fang halves the shields of enemies he damages and gives 15 lethality."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Death's Dance",
+    "The Collector"
+   ],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is A+ on arammayhem.com: in build B it takes Youmuu's Ghostblade's place. Upgrade Collector needs The Collector; Pyke already executes with Death From Below, so it is a weaker pick for him."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Pyke wins 47.5%. The most common core is Hubris, Axiom Arc, The Collector (21.5% of games, 47.0% won). Hubris, Axiom Arc, Voltaic Cyclosword wins 53.1% (9.2%) and Hubris, Axiom Arc, Youmuu's Ghostblade 51.1% (6.2%). The page gives no game counts, so the gaps are not measured.",
+  "Blitz, standard ARAM without augments: lethality builds won 46.4% of 16,142 games, bruiser builds 50.0% of 542 and crit builds 38.5% of 1,010. Maw of Malmortius won 53% in the bruiser sample.",
+  "Build A is the bruiser build because of that gap. The bruiser sample is small and comes from a queue without augments, so it is an indication. It keeps Hubris and Axiom Arc, which are in 92% and 87% of Mayhem builds.",
+  "Build B follows the best Mayhem lethality cores. The Collector is left out of both builds: it is in the most common Mayhem core but that core wins less than the alternatives, and Death From Below already executes.",
+  "Pyke is a support and assassin, so no purely defensive item is in this set; every health item here also carries attack damage, and his passive converts their health into attack damage. Mercury's Treads and Plated Steelcaps are left out for the same reason: the player's rule gives champions of these classes the offensive boots."
+ ]
+}

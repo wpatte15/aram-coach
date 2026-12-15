@@ -1,0 +1,81 @@
+{
+ "champion": "Jax",
+ "title": "Jax",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Sheen", "Ruby Crystal"],
+   "why": "Sheen builds into Trinity Force, the first item of build A, and into Dusk and Dawn, the first item of build B. Ruby Crystal builds into Spear of Shojin and Sterak's Gage in build A and into Dusk and Dawn in build B. This is the most common Mayhem start (4.9% of games, 52.2% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Trinity Force", "Mercury's Treads", "Sundered Sky", "Death's Dance", "Spear of Shojin", "Sterak's Gage"],
+   "why": "Trinity Force first: 36 attack damage, 30% attack speed, 333 health, 15 ability haste, and after each ability an attack that deals 200% of base attack damage. Empower (3 to 7 second cooldown) and Leap Strike (6 to 8 seconds) trigger it every few seconds. Sundered Sky second: 400 health, and the first attack on each enemy every 10 seconds is a guaranteed critical strike that heals for 100% of base attack damage plus 6% of missing health. Death's Dance third: 60 attack damage, 50 armor, and 30% of the damage he takes is delayed and removed by a takedown. Its attack damage also raises the armor and magic resist of Grandmaster-at-Arms by 40% and 24% of bonus attack damage. Spear of Shojin fourth: 450 health, 25 basic ability haste and up to 12% more ability damage. Sterak's Gage last: 400 health, 20% tenacity, attack damage equal to 45% of base, and a shield of 60% of bonus health below 30% health."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP ON-HIT - team lacks magic damage",
+   "items": ["Dusk and Dawn", "Mercury's Treads", "Nashor's Tooth", "Riftmaker", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Jax's abilities scale with ability power: Empower 60%, Counter Strike up to 140% plus 7% of the target's maximum health, the third-attack passive of Grandmaster-at-Arms 60%, and its active 100%. Dusk and Dawn first: 300 health, 60 ability power, 20 ability haste, 20% attack speed, and after each ability an attack that deals 75% of base attack damage plus 10% of ability power and applies on-hit effects a second time. It cannot be held with Trinity Force, so this is a separate build. Nashor's Tooth second: 80 ability power, 50% attack speed and 15 plus 15% of ability power on every attack, applied twice by Dusk and Dawn. Riftmaker third: 350 health, 70 ability power, up to 8% more damage and then 10% omnivamp. Rabadon's Deathcap fourth raises the total by 30%. Shadowflame last: 110 ability power and 15 magic penetration. Use it when the rest of the team deals mostly physical damage."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Spirit Visage", "Wit's End", "Maw of Malmortius", "Kaenic Rookern"],
+   "why": "Spirit Visage gives 400 health and 50 magic resist and raises Sundered Sky's heal and Sterak's Gage's shield by 25%. Wit's End gives 50% attack speed, 45 magic resist, 20% tenacity and 45 magic damage on every attack. Maw of Malmortius gives 60 attack damage, 40 magic resist and a shield against magic; it takes Sterak's Gage's place, because a player can hold only one of the two. Kaenic Rookern gives 400 health and 80 magic resist; in standard ARAM it won 62% of a small number of bruiser games. In build A buy one in place of Spear of Shojin."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; with them, Trinity Force, Plated Steelcaps, Sundered Sky won 55.6% of 568 standard ARAM games. Counter Strike already dodges basic attacks for its duration. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Buy one in place of Spear of Shojin."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Blade of The Ruined King", "Black Cleaver"],
+   "why": "Blade of The Ruined King deals 9% of the target's current health on every attack, which is worth buying only against large health pools. It is in 41% of his Mayhem builds and in the core Trinity Force, Blade of The Ruined King, Death's Dance (2% of games, 52.9% won). Black Cleaver gives 400 health and 20 ability haste, and five physical hits cut the target's armor by 30% for the whole team. Buy one in place of Spear of Shojin, third."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 4th item. VS SHIELDS: 4th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy he deals physical damage to and carries 450 health, 45 attack damage and 15 ability haste. Serpent's Fang halves the shields of enemies he damages, and Counter Strike and Grandmaster-at-Arms hit everyone around him. Buy either in place of Spear of Shojin."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Dual Wield...): buy one 3rd",
+   "items": ["Blade of The Ruined King", "Wit's End", "Nashor's Tooth"],
+   "why": "Dual Wield fires a bolt with each attack that applies on-hit effects at 40%. Ethereal Weapon makes his abilities apply on-hit effects, once per second per target. Typhoon fires a missile with each attack that applies on-hit effects. Each makes on-hit items worth more. Blade of The Ruined King or Wit's End in build A, in place of Spear of Shojin. Nashor's Tooth is already in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy this 4th",
+   "items": ["Infinity Edge"],
+   "why": "For It's Critical (50% crit chance) and for Zealot, Soul Siphon, Tank It Or Leave It, Twin Fire and Critical Rhythm (25% each). Relentless Assault raises his attack speed with each attack, so he attacks often enough to use crit. Infinity Edge adds 75 attack damage, 25% chance and 30% crit damage. It takes Spear of Shojin's place in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Heartsteel", "Overlord's Bloodmail", "Sterak's Gage"],
+   "why": "For Goliath, Tank Engine, Celestial Body and Mad Scientist's large form. Heartsteel gives 900 health and a stacking attack that deals 70 plus 6% of maximum health. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage. Sterak's Gage moves up from last: its shield is 60% of bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Trinity Force", "Titanic Hydra", "Ravenous Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40%. Upgrade Sundered Sky halves its cooldown to 5 seconds. Upgrade Sheen adds 4% of the target's maximum health to the Trinity Force or Dusk and Dawn attack. Ultra Hydra is a quest to own Titanic Hydra, Ravenous Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Jax wins 49.7% of games. The most common core is Trinity Force, Sundered Sky, Death's Dance (4.7% of games, 52.7% won), then Trinity Force, Sundered Sky, Spear of Shojin (2.2%, 51.5%). Dusk and Dawn is in 48.6% of builds (51.7% won) and Trinity Force in 37.2% (50.0% won). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: bruiser builds won 54.6% of 6,791 games, with Trinity Force in 92% of them. On-hit builds won 54.6% of 669 games and tank builds 52.7% of 727.",
+  "Build A is the most common Mayhem core with Spear of Shojin and Sterak's Gage after it; Sterak's Gage won 57% of the standard ARAM bruiser games it was in. Build B is the Dusk and Dawn ability power build. Its common Mayhem core is Dusk and Dawn, Hextech Gunblade, Zhonya's Hourglass (1.9%, 50.1% won); both of those items need their button pressed, so Nashor's Tooth, Riftmaker, Rabadon's Deathcap and Shadowflame from Blitz's top Mayhem tier take their places.",
+  "Blade of The Ruined King is in 41% of Mayhem builds but in no core above 2%, so it is in the tank and on-hit augment rows only.",
+  "Heartsteel cores win 49.1% on arammayhem.com, below the bruiser cores, so Heartsteel is kept to the health augment row."
+ ]
+}

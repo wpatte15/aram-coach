@@ -1,0 +1,75 @@
+{
+ "champion": "Maokai",
+ "title": "Maokai",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of every build below. It is the most common Mayhem start for him, 18% of games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Unending Despair", "Spirit Visage", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health, and each empowered attack adds permanent health. Sapling Toss deals 5% of bonus health (10% when enhanced), so health adds damage. Warmog's Armor second: 1000 health, 12% more health from every item, and full regeneration between fights. Unending Despair third: 50 armor, and every 4 seconds a drain of 3% of bonus health from each enemy within 650 units that heals him for 250% of the damage dealt. Spirit Visage fifth: 50 magic resist, and 25% more healing on Sap Magic, Warmog's and Unending Despair. Jak'Sho last adds both resists."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Spirit Visage", "Kaenic Rookern", "Warmog's Armor", "Unending Despair"],
+   "why": "Spirit Visage second: Heartsteel, Mercury's Treads, Spirit Visage is his most common standard ARAM core and won 53.7% of 1,182 games. Kaenic Rookern third: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage; Spirit Visage raises that shield by 25%. Unending Despair stays as the last item for its healing and for the one or two enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Unending Despair", "Warmog's Armor", "Frozen Heart", "Spirit Visage"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Unending Despair moves up to second for its 50 armor. Frozen Heart fifth: 75 armor, a 20% attack speed cut on every enemy champion within 700 units, and 20 ability haste; he uses its 400 mana. Spirit Visage last for some magic resist and its 25% healing increase."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail cuts the healing of enemies who basic attack him and gives 75 armor. Morellonomicon applies the same cut with magic damage, and 81% of his damage is magic: Bramble Smash, Sapling Toss and Nature's Grasp all hit several enemies, so it reaches healers who never attack him. Its 75 ability power adds to every ability."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 3rd item. FED MAGE: 3rd",
+   "items": ["Randuin's Omen", "Kaenic Rookern"],
+   "why": "For build A when one enemy does most of the damage. Randuin's Omen gives 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Kaenic Rookern gives 80 magic resist and a magic shield. Either takes the place of Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, Lich Brain): buy one 3rd",
+   "items": ["Liandry's Torment", "Riftmaker"],
+   "why": "Eureka gives ability haste equal to 30% of ability power and Lich Brain gives 30 ability power plus 4% of bonus health; arammayhem.com rates them S and A+ on him. Liandry's Torment burns 1% of the target's maximum health every 0.5 seconds for 3 seconds after each ability, and Bramble Smash and Sapling Toss hit groups. Riftmaker gives 350 health and ability power equal to 2% of bonus health, and up to 8% more damage in long fights. Both carry health. Blitz rates Liandry's Torment in its first tier for him."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Twisted Advance puts him on top of enemies, inside the 325-unit burn. Buy it second. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability; Bramble Smash has a 5 to 7 second cooldown. Fortified raises bonus armor by 25% and adds 20. With either, buy two of these 75-armor items in place of Warmog's Armor and Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Goliath, Tank Engine and Mad Scientist's large form; arammayhem.com rates all four S or S- on him. Titanic Hydra gives 600 health and adds 1% of his maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Maokai wins 49.4% of games. The most common core is Heartsteel, Warmog's Armor, Unending Despair (13% of games, 52.5% won), then Heartsteel, Unending Despair, Spirit Visage (10.2%, 50.9%). Build A holds all four items in the most common order.",
+  "Blitz, standard ARAM without augments: tank builds won 52.5% of 11,270 games and ability-power builds 47.7% of 2,420. Heartsteel, Mercury's Treads, Spirit Visage won 53.7% of 1,182 games, the best of the large cores.",
+  "The ability-power build is left out of the build rows for its lower win rate; Liandry's Torment and Riftmaker are kept for augments that reward ability power.",
+  "Winter's Approach is left out: its Mayhem core is 3.7% of games, and leaving it out lets one start row serve all three builds. Thornmail is in 31% of Mayhem builds and those win 46.9%, below his 49.4%; it is kept for the healing and armor rows.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

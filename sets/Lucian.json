@@ -1,0 +1,74 @@
+{
+ "champion": "Lucian",
+ "title": "Lucian",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of both builds. Boots build into the boots of either build. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Lord Dominik's Regards", "Immortal Shieldbow", "Bloodthirster"],
+   "why": "His most common Mayhem core in its order (The Collector, Infinity Edge, Lord Dominik's Regards: 14.3% of games, 53.4% won). Lightslinger turns the attack after each ability into a double shot, and The Culling deals more damage for every 20% of crit chance, so attack damage and crit chance are his damage. The Collector first: 50 attack damage, 10 lethality, 25% crit chance and the execute at 5% health. Infinity Edge third, at 50% crit chance, for 75 attack damage and 30% crit damage. Lord Dominik's Regards fourth: 35% armor penetration. Immortal Shieldbow fifth: 55 attack damage, the fourth 25% of crit chance, and a shield of 320 to 560 when he drops below 30% health. Bloodthirster last: 80 attack damage, 15% life steal and a shield."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["The Collector", "Ionian Boots of Lucidity", "Axiom Arc", "Infinity Edge", "Hubris", "Bloodthirster"],
+   "why": "The Collector, Axiom Arc, Infinity Edge is 3.6% of his Mayhem games and won 57.3%, the most of his common cores; arammayhem.com gives no game count, so that rate rests on a small share. Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Each ability cast gives a double shot, so ability haste is more attacks. Ionian Boots of Lucidity second: 10 ability haste; they won 52.7% of his Mayhem games against 50.0% for Berserker's Greaves. Axiom Arc third: 55 attack damage, 18 lethality and 20 ability haste, and each takedown refunds 15% plus 0.15% per lethality of The Culling's cooldown (90 seconds at rank 3). Hubris fifth: 55 attack damage, 18 lethality, 10 ability haste, and attack damage on each champion kill."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build A, buy this 2nd",
+   "items": ["Lord Dominik's Regards"],
+   "why": "Move it up before Infinity Edge: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health. Build B is not for these games."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every shot of the double shot and The Culling cuts the target's healing. A player can hold only one of the two. In build B it takes Hubris's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG SHIELDS: buy this 4th",
+   "items": ["Serpent's Fang"],
+   "why": "55 attack damage and 15 lethality, and any damage he deals cuts the target's shields by 35% for 3 seconds. Blitz rates it in its top Mayhem tier on him. It takes Immortal Shieldbow's place in build A and Hubris's place in build B."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Maw of Malmortius", "Bloodthirster"],
+   "why": "All three carry attack damage. Immortal Shieldbow moves up from fifth. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Bloodthirster moves up from last. Relentless Pursuit dashes him out, and each double shot cuts its cooldown."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Axiom Arc"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Jeweled Bracelet, Tank It Or Leave It, Soul Siphon and Twin Fire (25% each), all rated A or better on him. Jeweled Gauntlet lets Piercing Light crit and Jeweled Bracelet lets The Culling crit, for 145% plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments. In build A drop Immortal Shieldbow first, and fill the place with Bloodthirster or Axiom Arc, which give attack damage and no crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on him. It makes him melee and gives attack damage, attack speed, health and 20% life steal, and he now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ and Upgrade Collector A on him. Both items are in both builds. With Upgrade Infinity Edge, buy Infinity Edge right after boots."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Lucian wins 52.5% of games. The most common cores are The Collector, Infinity Edge, Lord Dominik's Regards (14.3% of games, 53.4% won) and The Collector, Navori Flickerblade, Infinity Edge (11%, 50.4% won).",
+  "Blitz, standard ARAM without augments: crit builds won 49.2% of 25,641 games; their most common core, Essence Reaver, Berserker's Greaves, Navori Flickerblade, won 45.6% of 3,221. On-hit, attack damage and ability power builds win less, 41% to 49%. That queue has no augments.",
+  "Build A is the most common Mayhem core. Navori Flickerblade and Essence Reaver are left out: they are in 34% and 30% of his Mayhem builds and win 48.9% and 49.8%, the lowest of his five most built items. Build B follows the Axiom Arc core for teams with 0 or 1 tanks.",
+  "Ionian Boots of Lucidity give ability haste and no defensive stats, so they fit the player's rule for build B. No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters."
+ ]
+}

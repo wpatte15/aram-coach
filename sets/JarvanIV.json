@@ -1,0 +1,81 @@
+{
+ "champion": "JarvanIV",
+ "title": "Jarvan IV",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build A. Ruby Crystal builds into Unending Despair. This start is 10.3% of Mayhem games."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEALTH - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Unending Despair", "Overlord's Bloodmail", "Sterak's Gage"],
+   "why": "Heartsteel first: 900 health, and an attack for 70 + 6% of maximum health on each champion every 30 seconds; Dragon Strike and Cataclysm put him next to the target. Warmog's Armor third: 1000 health plus 12% of bonus health from items. Unending Despair fourth: 50 armor, and every 4 seconds a drain of 3% of bonus health from every enemy within 650 units. Overlord's Bloodmail fifth: attack damage equal to 2.5% of bonus health, about 70 at this point, and Dragon Strike (145%), Cataclysm (180%) and Golden Aegis's shield (70%) scale with bonus attack damage. Sterak's Gage last: 45% of base attack damage and a shield worth 60% of bonus health. Heartsteel, Warmog's Armor, Unending Despair is 6.8% of Mayhem games (51.8% won)."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into Hubris, the first item of build B. Long Sword builds into Caulfield's Warhammer, the other half of Hubris. This is Blitz's most common lethality start (621 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "Axiom Arc", "Eclipse", "Sundered Sky", "Death's Dance"],
+   "why": "Hubris first: 55 attack damage, 18 lethality, and bonus attack damage on each kill that grows with his kill count. Lethality is worth most against enemies who buy no armor. Axiom Arc third: a takedown refunds 15% + 0.15% per lethality of Cataclysm's cooldown, about 20% with 36 lethality. Eclipse fourth: two hits within 2 seconds deal 6% of maximum health and give a shield; Dragon Strike and the first attack do it at once. Sundered Sky and Death's Dance last for 400 health, 50 armor and healing. In Blitz, Hubris, Mercury's Treads, Eclipse won 51.8% of 112 games."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Force of Nature", "Maw of Malmortius"],
+   "why": "Build A: Kaenic Rookern in place of Unending Despair: 80 magic resist, 400 health and a magic shield worth 15% of maximum health, which the build's health makes large. Force of Nature for 55 magic resist, 400 health and movement speed. Build B: Maw of Malmortius in place of Sundered Sky: 60 attack damage, 40 magic resist and a magic shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen against crit marksmen: 75 armor, 350 health and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Thornmail against melee attackers and healers. Buy one in place of Sterak's Gage in A or Eclipse in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: B swaps Axiom Arc for one",
+   "items": ["Black Cleaver", "Lord Dominik's Regards"],
+   "why": "Black Cleaver: 400 health and 30% armor reduction for the whole team, on top of Dragon Strike's 10-26% armor reduction. Lord Dominik's Regards: 35% armor penetration and up to 15% more damage against bonus health. Only one of the two can be held. Build A deals damage from its own health and needs neither."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Thornmail", "Chempunk Chainsword"],
+   "why": "Thornmail in build A in place of Sterak's Gage: 75 armor and a healing cut on every enemy who attacks him. Chempunk Chainsword in build B in place of Sundered Sky: a healing cut on every physical hit, 45 attack damage and 450 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: B buys one 4th",
+   "items": ["Infinity Edge", "The Collector"],
+   "why": "For Jeweled Gauntlet (abilities crit, 25% chance), It's Critical (50%) and Jeweled Bracelet, Twin Fire, Zealot and Tank It Or Leave It (25% each). Infinity Edge adds 30% crit damage, which also raises Jeweled Gauntlet's ability crits. The Collector adds 25% chance and executes below 5% health. Buy one in place of Eclipse."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play A",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine, Steel Your Heart (a quest that needs Heartsteel and then triples its health gain) and Mad Scientist's large form. Build A already holds all three; the augment raises each one's value."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "The Collector", "Sundered Sky", "Ravenous Hydra", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector and Upgrade Death's Dance fit build B. Upgrade Ravenous Hydra makes Cleave trigger on ability hits; buy it in place of Eclipse. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; buy one in place of Overlord's Bloodmail in A. Only one can be held, except with Icathia's Fall, a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Jarvan IV wins 45.88% of games. The most common core is Hubris, The Collector, Axiom Arc (18.6% of games, 48.5% won). The health cores win more: Heartsteel, Warmog's Armor, Unending Despair (6.8%, 51.8% won) and Heartsteel, Warmog's Armor, Overlord's Bloodmail (3.4%, 50.5% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 50.0% of 6,451 games, tank builds 48.0% of 1,282 and lethality builds 47.7% of 2,602.",
+  "Build A is the Mayhem health core because it wins the most there, and Mayhem's augments (Goliath, Heavy Hitter, Tank Engine, all rated S on him) reward health. arammayhem.com gives no game counts, so the 3-point gap is an indication.",
+  "Build B keeps the common lethality opening but swaps The Collector for Eclipse, Sundered Sky and Death's Dance, so it carries health. In Blitz, Hubris, Axiom Arc, The Collector won 40.2% of 89 games. The Collector is in the crit augment row.",
+  "Thornmail is kept to the physical and healing rows: in Blitz's tank build, Heartsteel, Mercury's Treads, Thornmail won 38.3% of 89 games."
+ ]
+}

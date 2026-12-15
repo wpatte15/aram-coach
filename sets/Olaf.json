@@ -1,0 +1,68 @@
+{
+ "champion": "Olaf",
+ "title": "Olaf",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1200g)",
+   "items": ["Tiamat"],
+   "why": "Tiamat builds into Stridebreaker (build A) and Ravenous Hydra (build B), and its cleave hits every enemy around the target from the first minute. This start is 4.4% of Mayhem games (52.2% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Stridebreaker", "Mercury's Treads", "Experimental Hexplate", "Death's Dance", "Spirit Visage", "Sterak's Gage"],
+   "why": "Stridebreaker first: 40 attack damage, 25% attack speed, 450 health and a cleave on every attack. Its press-to-use slow is not needed for the item to be worth buying. Experimental Hexplate third: 450 health, 20% attack speed, 30 ultimate haste for Ragnarok, and 50% attack speed for 8 seconds after each Ragnarok cast. Death's Dance fourth: 60 attack damage, 50 armor and 30% of damage delayed. Spirit Visage fifth: 50 magic resist, 400 health and 25% more from Berserker Rage's life steal and Tough It Out's shield. Sterak's Gage last: attack damage equal to 45% of base attack damage and a shield worth 60% of bonus health. In Blitz, Stridebreaker, Mercury's Treads, Experimental Hexplate won 56.3% of 918 games."
+  },
+  {
+   "kind": "build",
+   "label": "B: ON-HIT - enemy has 2+ tanks",
+   "items": ["Ravenous Hydra", "Mercury's Treads", "Blade of The Ruined King", "Experimental Hexplate", "Death's Dance", "Spirit Visage"],
+   "why": "Ravenous Hydra first: 65 attack damage, 12% life steal and a cleave that also heals. Blade of The Ruined King third: 9% of the target's current health on every attack, 25% attack speed and 10% life steal. Tough It Out's 40-80% attack speed and Berserker Rage's attack speed at low health raise how often it hits, which is worth most against large health pools. Hexplate fourth brings the build's health to 850 with Spirit Visage last. In Blitz's AD build, Ravenous Hydra, Mercury's Treads, Death's Dance won 56.8% of 53 games, a small sample."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Spirit Visage", "Kaenic Rookern"],
+   "why": "Maw of Malmortius: 60 attack damage, 40 magic resist and a magic shield that also gives 10% omnivamp; it replaces Sterak's Gage in A (only one Lifeline item can be held) and won 61% of the Blitz bruiser games that had it (8% of games). Move Spirit Visage up to fourth. Kaenic Rookern: 80 magic resist and a magic shield worth 15% of maximum health; buy it in place of Death's Dance."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen against crit marksmen: 75 armor, 350 health and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Thornmail against melee attackers who heal. Buy one in place of Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Thornmail", "Chempunk Chainsword"],
+   "why": "Thornmail cuts the healing of every enemy who attacks him and adds 75 armor. Chempunk Chainsword cuts healing with every physical hit and carries 45 attack damage and 450 health; it reaches healers who do not attack him. Buy one in place of Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ATTACK SPEED (Dual Wield...): 3rd",
+   "items": ["Blade of The Ruined King"],
+   "why": "For Dual Wield and Typhoon, which fire extra bolts that apply on-hit effects, and Deft (60% attack speed), Flow of Spirit and Still Here. Each attack adds 9% of the target's current health. Buy it in place of Death's Dance in A; build B has it already."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 4th",
+   "items": ["Overlord's Bloodmail", "Titanic Hydra"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine and Mad Scientist's large form. Overlord's Bloodmail turns 2.5% of bonus health into attack damage; buy it in place of Spirit Visage. Titanic Hydra adds 1% of maximum health to each attack and 3% behind the target; its press-to-use part is not needed for that. It replaces Stridebreaker or Ravenous Hydra: only one Hydra can be held."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises Ignore Pain to 40%. Upgrade Ravenous Hydra makes Cleave trigger on Undertow and Reckless Swing hits and raises life steal to 20%: play build B. Only one Hydra can be held, except with Ultra Hydra, a quest to own Profane, Ravenous and Titanic Hydra."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Olaf wins 47.59% of games. The most common core is Stridebreaker, Experimental Hexplate, Death's Dance (15% of games, 49.4% won). Heartsteel is in 30% of builds (43.5% won) and Blade of The Ruined King in 28% (46.8% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 55.9% of 6,050 games, AD builds 55.0% of 633 and tank builds 46.3% of 335. Spirit Visage is in 40% of bruiser games (55% won) and Sterak's Gage in 15% (55% won).",
+  "Build A is the common core in both sources, with Spirit Visage and Sterak's Gage for health. Build B is Blitz's AD build for games against tanks, where Blade of The Ruined King's current-health damage is worth the most; its cores have 53-60 games each.",
+  "Heartsteel is left out: it wins 43.5% in Mayhem and Blitz's tank build wins least. Blade of The Ruined King is kept out of build A because it is not in the most common core."
+ ]
+}

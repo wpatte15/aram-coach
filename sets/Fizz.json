@@ -1,0 +1,75 @@
+{
+ "champion": "Fizz",
+ "title": "Fizz",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Sheen", "Amplifying Tome"],
+   "why": "Sheen and Amplifying Tome build into Lich Bane, the first item of build A. This start was used in 1,808 Blitz ability power games."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BURST - default",
+   "items": ["Lich Bane", "Sorcerer's Shoes", "Shadowflame", "Riftmaker", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Lich Bane first: after each ability his next attack deals 75% base AD + 40% AP as magic damage, and Urchin Strike applies on-hit effects, so Q triggers it on the dash. Seastone Trident adds 50 to 130 + 45% AP to an attack in the same combo. Shadowflame third: 110 AP, 15 magic penetration, and 120% damage on targets below 40% health, where the shark and Playful finish them. Riftmaker fourth: 350 health, 70 AP plus 2% of bonus health, up to 8% more damage and 10% omnivamp after 4 seconds of combat. It is the build's health item. Rabadon's Deathcap fifth, when there is ability power for its 30% to multiply. Void Staff last, once enemies have magic resist from items."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. Ruby Crystal builds into Unending Despair. This start was used in 605 Blitz tank games."
+  },
+  {
+   "kind": "build",
+   "label": "B: TANK - our team has no frontline",
+   "items": ["Heartsteel", "Mercury's Treads", "Hollow Radiance", "Unending Despair", "Warmog's Armor", "Spirit Visage"],
+   "why": "Heartsteel first: 900 health and an empowered attack every 30 seconds per target for 70 + 6% maximum health that adds permanent health. Urchin Strike applies on-hit, so the dash delivers it. Mercury's Treads for 30% tenacity. Hollow Radiance third: it deals magic damage around him every second scaled by bonus health, and Playful keeps him inside the enemy team. Unending Despair fourth: every 4 seconds it drains 3% of bonus health from nearby enemies and heals for 250% of it. Warmog's Armor fifth: 1000 health plus 12% of bonus health from items. Spirit Visage last: 25% more healing and shielding received, which raises Unending Despair's heal and Warmog's regeneration."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A buys these 3rd and 4th",
+   "items": ["Void Staff", "Liandry's Torment"],
+   "why": "Against tanks, burst runs out before their health does. Void Staff ignores 40% of magic resist; move it up from last. Liandry's Torment burns 1% of maximum health every 0.5 seconds for 3 seconds on every ability hit, and Seastone Trident's bleed keeps it on. It takes Shadowflame's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: A buys 4th, B buys 4th",
+   "items": ["Morellonomicon", "Thornmail"],
+   "why": "Morellonomicon (build A) cuts the healing of every enemy his magic damage touches and adds 75 AP and 350 health; it takes Riftmaker's place. Thornmail (build B) cuts the healing of anyone who attacks him and returns damage; it takes Warmog's Armor's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Banshee's Veil", "Kaenic Rookern"],
+   "why": "Build A: buy Mercury's Treads in place of Sorcerer's Shoes against heavy crowd control, and Banshee's Veil fourth, which gives 105 AP and blocks one ability every 40 seconds. Build B: Kaenic Rookern in place of Spirit Visage, for 80 magic resist and a magic shield of 15% maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: B boots, then 3rd",
+   "items": ["Plated Steelcaps", "Thornmail"],
+   "why": "Build B only. Plated Steelcaps in place of Mercury's Treads cut basic attack damage by 10%. Thornmail third gives 75 armor and cuts the healing of attackers."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Marksmage: buy 3rd in A",
+   "items": ["Nashor's Tooth"],
+   "why": "Marksmage adds 75% of ability power to every basic attack as physical damage. Nashor's Tooth gives 80 AP, 50% attack speed and 15 + 15% AP on-hit, so his attacks between combos carry the ability power. It takes Shadowflame's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Lich Bane", "Rabadon's Deathcap"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Stormsurge (A+ on arammayhem.com, Blitz tier 1): buy Stormsurge third in build A, in place of Shadowflame. Upgrade Sheen upgrades every Spellblade item, so Lich Bane already counts. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Fizz wins 49.7%. The most common core is Luden's Echo, Lich Bane, Shadowflame (10.2% of games, 52.6% won). Lich Bane, Shadowflame, Rabadon's Deathcap wins 56.4% in 5.9%, and the tank core Heartsteel, Unending Despair, Warmog's Armor wins 54.0% in 4.1%. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: tank builds won 52.8% of 2,337 games and ability power builds 50.0% of 13,469. Hollow Radiance after Heartsteel won 56.5% of 347 games.",
+  "Build A follows the Lich Bane cores. Luden's Echo was left out for Riftmaker because the player's rule puts health in the default build of a melee fighter; Riftmaker is Blitz tier 1 on Fizz in Mayhem and gives 350 health with ability power.",
+  "Build B is the tank build, for games where the team has no one to stand in front. Its win rate in standard ARAM is higher but comes from a queue without augments and a smaller sample.",
+  "Zhonya's Hourglass (57% of Blitz ability power builds) and Hextech Rocketbelt are left out because their effects are buttons."
+ ]
+}

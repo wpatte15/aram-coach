@@ -1,0 +1,76 @@
+{
+ "champion": "Ziggs",
+ "title": "Ziggs",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch and into Luden's Echo, so it serves both builds. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default, best vs tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Rabadon's Deathcap", "Shadowflame", "Void Staff"],
+   "why": "Bouncing Bomb comes back every 4 to 6 seconds and Hexplosive Minefield lays many mines, each a separate hit, so both burns are renewed often and on several enemies. Blackfire Torch first: 80 ability power, 20 ability haste, 600 mana, and 4% more ability power for each burning champion. Liandry's Torment third: a burn of 1% of maximum health every 0.5 seconds, the damage that works on tanks, and 300 health. Rabadon's Deathcap fourth: the Blackfire, Liandry's, Rabadon's core won 53.4% in Mayhem against 50.5% with Shadowflame third. Shadowflame fifth for 20% more damage on enemies below 40% health. Void Staff last."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURST - enemy has 0-1 tanks",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Stormsurge", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Against fragile enemies, damage up front is worth more than burn over time. Luden's Echo adds 75 plus 5% of ability power to the first ability that lands and splits it to nearby enemies. Stormsurge strikes any enemy who loses a quarter of their health within 2.5 seconds; a Bouncing Bomb and the mines do that to a fragile target. In standard ARAM Stormsurge won 52% of the 17% of builds that bought it."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: Void Staff 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last to third. It ignores 40% of magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health, and every bomb and mine slows by 30%. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Satchel Charge is his own escape; these keep him alive until it is ready."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every bomb and mine applies Grievous Wounds to each enemy it hits."
+  },
+  {
+   "kind": "options",
+   "label": "AUG FROM DOWNTOWN: buy this 3rd",
+   "items": ["Horizon Focus"],
+   "why": "From Downtown is a quest of 15 ability hits from 600 units or more. Bouncing Bomb reaches past 600 units and Mega Inferno Bomb hits from far beyond it. Horizon Focus gives 75 ability power and 25 ability haste, and marks targets hit from 600 units or more to take 10% more damage. In standard ARAM it is in 11% of builds and won 51%."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, so buy Rabadon's Deathcap third in either build."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Every mine is a separate hit that can crit. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Shadowflame and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge, which build B already has. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Ziggs wins 49.7%. The most common core is Blackfire Torch, Liandry's Torment, Shadowflame (13.3% of games, 50.5% won). Blackfire, Liandry's, Rabadon's Deathcap is rarer (4.3%) and won 53.4%. Cores that start with Luden's Echo won 48.0% to 48.4%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments, 25,177 games: Luden's Echo is in 72% of builds and the common Luden's, Sorcerer's Shoes, Shadowflame core won 48.9% of 4,417 games. Blackfire Torch is in 23% and won 51%.",
+  "Build A is the Mayhem burn core, with Rabadon's Deathcap moved ahead of Shadowflame as in the better-winning variant. Build B is the Luden's Echo build with Stormsurge third, which won more than Shadowflame third in standard ARAM; its condition is reasoning, not a measured split.",
+  "Zhonya's Hourglass is in 7% of standard ARAM builds and won 44%. It is left out because its effect is a button.",
+  "No purely defensive items, as the player decided for damage champions."
+ ]
+}

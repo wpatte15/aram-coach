@@ -1,0 +1,82 @@
+{
+ "champion": "Volibear",
+ "title": "Volibear",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Aether Wisp", "Dagger", "Dagger"],
+   "why": "Aether Wisp and one Dagger build into Statikk Shiv, the first item of build A. The second Dagger builds into Dusk and Dawn. 20% attack speed from the first minute brings the lightning of his passive sooner."
+  },
+  {
+   "kind": "build",
+   "label": "A: HYBRID - default",
+   "items": ["Statikk Shiv", "Mercury's Treads", "Dusk and Dawn", "Riftmaker", "Spirit Visage", "Unending Despair"],
+   "why": "Statikk Shiv first: 45 attack damage, 45 ability power and 30% attack speed, which are the three stats his kit scales with. Three attacks in a row each send 60 magic damage through up to 5 enemies, and a takedown resets it. Dusk and Dawn third: 300 health, 60 ability power, 20 ability haste and 20% attack speed, and after each ability the next attack applies on-hit effects a second time. Frenzied Maul has a 5-second cooldown and applies on-hit effects itself. Riftmaker fourth: 350 health, 70 ability power, 2% of bonus health as ability power, and in a long fight 8% more damage and 10% omnivamp. Spirit Visage fifth: 50 magic resist, 400 health, and 25% more from Frenzied Maul's heal (8-20% of missing health), Sky Splitter's shield and Riftmaker's omnivamp. Unending Despair last: 50 armor, and a drain that grows with the 1,450 bonus health the build has by then."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of build B."
+  },
+  {
+   "kind": "build",
+   "label": "B: TANK - when the team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Unending Despair", "Warmog's Armor", "Spirit Visage", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health, and Frenzied Maul deals 6% of bonus health, so health is damage as well as defense. Unending Despair second: 50 armor, and every 4 seconds it deals 3% of bonus health to every enemy nearby and heals for 250% of that. Warmog's Armor third: 1000 health and 12% more health from every item. Spirit Visage fourth: 50 magic resist and 25% more from Frenzied Maul's heal, Sky Splitter's shield and Unending Despair's drain. Jak'Sho last for both resists, raised by 30% after 5 seconds of combat."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 3rd",
+   "items": ["Spirit Visage", "Kaenic Rookern"],
+   "why": "Build A: Spirit Visage moves up to third. Build B: Kaenic Rookern third and Spirit Visage fourth, with Unending Despair last. Kaenic Rookern gives 80 magic resist and a shield against magic worth 15% of maximum health, which Heartsteel and Stormbringer's 175-525 health both raise."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 3rd",
+   "items": ["Plated Steelcaps", "Unending Despair", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Build A: Unending Despair moves up to third. Build B has it second already; buy Randuin's Omen third against crit marksmen for 75 armor and 30% less damage from critical strikes. Its press-to-use slow is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 4th in build A",
+   "items": ["Blade of The Ruined King", "Void Staff"],
+   "why": "Blade of The Ruined King adds 9% of the target's current health to every attack. Frenzied Maul applies it, and Dusk and Dawn applies it twice after each ability. Void Staff ignores 40% of magic resist for the magic part of his damage: Statikk Shiv, the lightning of his passive, Sky Splitter and the ability power part of Stormbringer. Take Void Staff when the tanks buy magic resist. Build B needs neither: Sky Splitter already deals 11-15% of the target's maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Build B: Thornmail cuts the healing of every enemy who basic attacks him and adds 75 armor. Build A: Morellonomicon applies the same cut with his magic damage, which reaches healers who never attack him, and adds 75 ability power and 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): B, then one",
+   "items": ["Riftmaker", "Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Tank Engine (5% maximum health per takedown), Mad Scientist's large form, Heavy Hitter (3.5% of maximum health on every attack) and Lich Brain (4% of bonus health as ability power). Play build B: Heartsteel and Warmog's Armor are the largest health items, and Frenzied Maul deals 6% of bonus health. Then buy one of these in place of Jak'Sho. Riftmaker turns 2% of bonus health into ability power. Titanic Hydra adds 1% of maximum health to each attack and 3% to the enemies behind the target; its press-to-use part is not needed for that. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP OR ON-HIT (ADAPt...): buy one 3rd",
+   "items": ["Rabadon's Deathcap", "Nashor's Tooth"],
+   "why": "In build A. ADAPt turns bonus attack damage into ability power and adds 15%. Marksmage adds 75% of ability power to every attack. Lich Brain and Master of Duality add ability power. Rabadon's Deathcap raises all of that by 30%. Ethereal Weapon makes abilities apply on-hit effects, and Dual Wield and Typhoon fire extra bolts that apply them. For those, Nashor's Tooth gives 80 ability power, 50% attack speed and 15 + 15% of ability power on every hit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Heartsteel", "Stormsurge", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "Steel Your Heart is a quest that needs Heartsteel and then triples the health it gains: play build B. Upgrade Stormsurge does nothing until Stormsurge is owned; buy it third in build A. Upgrade Immolate pays 12 gold a tick for each enemy champion burning and needs Sunfire Aegis (against physical damage) or Hollow Radiance (against magic). A player can hold only one of the two unless they have Icathia's Fall, which is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Volibear wins 51.6% of games. Heartsteel is in 80% of builds (48.0% won). The two most common cores are Heartsteel, Unending Despair, Spirit Visage (10.8% of games, 47.9% won) and Heartsteel, Unending Despair, Warmog's Armor (10.7%, 50.0%). The Dagger and Aether Wisp start, which opens Statikk Shiv, is 7.7% of games (54.5% won).",
+  "Blitz, standard ARAM without augments: hybrid builds, all of which open Statikk Shiv, won 56.8% of 1,761 games. Tank builds won 52.9% of 7,411. Inside the hybrid builds, Dusk and Dawn is in 51% (59% won) and Spirit Visage in 16% (62% won).",
+  "Build A is the hybrid build and not the far more common tank build, because both sources show it winning more. arammayhem.com gives no game counts and the Blitz figures come from a queue without augments, so the size of the gap in Mayhem is not measured.",
+  "Build A leaves the common hybrid build in two places. Hextech Gunblade (55% of hybrid builds) is left out because its effect is a button; Riftmaker, which Blitz rates in its top tier for him in Mayhem, takes its place and adds health. Mercury's Treads replace the more common Sorcerer's Shoes: they won 60% against 55%, and he fights in melee range.",
+  "Build B puts Unending Despair before Spirit Visage: in standard ARAM, Heartsteel, Mercury's Treads, Unending Despair won 55.5% of 744 games and the same with Spirit Visage third won 52.9% of 1,174.",
+  "Thornmail is in 27% of Mayhem builds but those win 44.6%. It is bought in reaction to a losing matchup, so the figure does not show the item is bad. It is kept to the healing row."
+ ]
+}

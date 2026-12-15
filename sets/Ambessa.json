@@ -1,0 +1,75 @@
+{
+ "champion": "Ambessa",
+ "title": "Ambessa",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Caulfield's Warhammer", "Long Sword"],
+   "why": "Caulfield's Warhammer is half of Hubris, the first item of both builds. Long Sword builds into Serrated Dirk, the other half. Together: 30 attack damage and 10 ability haste."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Hubris", "Mercury's Treads", "Death's Dance", "Endless Hunger", "Spear of Shojin", "Sterak's Gage"],
+   "why": "Hubris first: 55 attack damage, 18 lethality and 10 ability haste, and more attack damage after each kill. Every ability scales with bonus attack damage, and the share of maximum health on Cunning Sweep and Sundering Slam grows by 1.5% and 3% per 100 of it. Death's Dance second: 60 attack damage, 50 armor, and 30% of the damage she takes is delayed and removed by a takedown, which fits a champion whose ultimate blinks her onto the farthest enemy. Endless Hunger third: 65 attack damage, 20% tenacity, 5% omnivamp that rises by 15% for 8 seconds after a takedown, and ability haste equal to 5 plus 10% of bonus attack damage, about 23 by then. Her abilities are on 9 to 14 second cooldowns at full rank, so haste adds casts and Drakehound's Step dashes. Spear of Shojin fourth: 450 health, 25 basic ability haste and up to 12% more ability damage. Sterak's Gage last: 400 health, 20% tenacity, attack damage equal to 45% of base, and a shield of 60% of bonus health below 30% health."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "Voltaic Cyclosword", "Axiom Arc", "Death's Dance", "Endless Hunger"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none, and Public Execution adds 10 to 30% armor penetration on top. Voltaic Cyclosword second: dashes charge it 75% faster and Drakehound's Step is a dash after every ability, so the charged attack is ready often. It deals 100 bonus damage and slows the target by 99% for 0.75 seconds. Axiom Arc third: each takedown refunds 15% of Public Execution's cooldown plus 0.15% per point of lethality, about 22% with 46 lethality. Death's Dance and Endless Hunger follow as in build A. This build has no health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 3rd",
+   "items": ["Maw of Malmortius", "Spirit Visage"],
+   "why": "Maw of Malmortius gives 60 attack damage, 15 ability haste, 40 magic resist and a shield of 200 plus 150% of bonus attack damage against magic below 30% health. In build A it takes Sterak's Gage's place, because a player can hold only one of the two. Spirit Visage gives 400 health and 50 magic resist and raises the healing of Public Execution's passive and of Endless Hunger by 25%."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then this 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Death's Dance is already in both builds. Randuin's Omen adds 350 health and 75 armor and cuts the damage of critical strikes by 30%, for enemy crit marksmen; its press-to-use slow is not needed for the item to be worth buying. It takes Sterak's Gage's place in build A and Axiom Arc's in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Black Cleaver", "Eclipse"],
+   "why": "Black Cleaver gives 400 health and 20 ability haste, and five physical hits cut the target's armor by 30% for the whole team. Her abilities hit areas, so several enemies are cut at once. Eclipse deals 6% of the target's maximum health when two hits land within 2 seconds, on top of the share of maximum health on Cunning Sweep, and gives a shield. Buy one in place of Endless Hunger in build A, or play build A in place of build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 1st item. VS SHIELDS: 2nd",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy she deals physical damage to and carries 450 health, so in build A it can take Spear of Shojin's place. Serpent's Fang halves the shields of enemies she damages, and Lacerate and Repudiation hit everyone around her. It has 15 lethality and fits build B in place of Axiom Arc."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Sterak's Gage", "Overlord's Bloodmail"],
+   "why": "For Goliath, Tank Engine and Mad Scientist's large form. Sterak's Gage moves up from last: its shield is 60% of bonus health. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage, which all of her abilities scale with."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy this 3rd",
+   "items": ["Infinity Edge"],
+   "why": "For It's Critical (50% crit chance) and the augments that give 25%. Most of her damage is abilities, which do not critically strike, so this row matters most with Jeweled Gauntlet, which lets abilities crit for 145% plus bonus crit damage. Infinity Edge adds 75 attack damage, 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "The Collector", "Ravenous Hydra", "Profane Hydra", "Titanic Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40% and the heal to 125% of bonus attack damage; Death's Dance is in both builds. Upgrade Ravenous Hydra makes its cleave trigger on ability hits and raises its life steal to 20%. Ultra Hydra is a quest to own Ravenous Hydra, Profane Hydra and Titanic Hydra, and it lifts the rule that a player can hold only one of them. The press-to-use parts of the Hydras are not needed for either augment."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Ambessa wins 53.6% of games. Hubris is in 86% of builds. The two most common cores are Hubris, Eclipse, Death's Dance (11.4% of games, 51.2% won) and Hubris, Death's Dance, Endless Hunger (10.3%, 55.0% won). Eclipse is in 42% of builds and those win 48.7%, the lowest of her five most built items. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: bruiser builds that open with Eclipse won 49.4% of 2,662 games; within them builds with Endless Hunger won 55% and builds with Eclipse 50%. Lethality builds won 60.5% of 276 games, which is a small sample.",
+  "Build A opens with the second most common Mayhem core, not the first, because Eclipse trails in both sources. Spear of Shojin and Sterak's Gage are added for the player's rule that a melee fighter's default build has health: no common Mayhem core has a health item. Spear of Shojin is in 39% of Mayhem builds and in Blitz's top Mayhem tier.",
+  "Build B follows Blitz's lethality build, where Voltaic Cyclosword was in 57% of games (66% won), and the Mayhem core Hubris, Axiom Arc, Death's Dance (3.7% of games, 55.1% won). Both samples are small.",
+  "Eclipse is kept to the row against tanks. Sundered Sky is left out: builds with it won 46% to 48% in standard ARAM. Blade of The Ruined King is left out: Blitz rates it in its lowest Mayhem tiers here."
+ ]
+}

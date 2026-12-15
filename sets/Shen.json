@@ -1,0 +1,110 @@
+{
+ "champion": "Shen",
+ "title": "Shen",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 38.5% of Mayhem games (52.4% won) and in 3096 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Unending Despair",
+    "Warmog's Armor",
+    "Hollow Radiance",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Heartsteel, Unending Despair, Warmog's Armor is the most common Mayhem core in that order (14.5%, 53.8% won). Shadow Dash deals 11% of bonus health and Stand United shields an ally for up to 24% of bonus health, so health is both damage and ally protection. Hollow Radiance burns nearby enemies for 1% of bonus health per second; on Blitz, Heartsteel, Mercury's Treads, Hollow Radiance won 57.5% of 1234 standard-ARAM games. Jak'Sho last gives 45 armor and 45 magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Hollow Radiance",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Spirit Visage"
+   ],
+   "why": "Hollow Radiance moves up for its 40 magic resist. Kaenic Rookern adds 80 magic resist and a magic shield worth 15% of maximum health. Spirit Visage adds 50 magic resist and raises shielding received by 25%, which applies to Ki Barrier after every ability; it won 55% of the 19% of Blitz games that bought it."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Spirit's Refuge already blocks basic attacks near the blade. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it. Shen uses energy, so Frozen Heart's mana would be wasted."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Chempunk Chainsword"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Shen. Chempunk Chainsword applies the same cut whenever he deals physical damage, through his attacks and Shadow Dash, and adds 450 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): 4th",
+   "items": [
+    "Titanic Hydra",
+    "Overlord's Bloodmail"
+   ],
+   "why": "For Heavy Hitter, Goliath, Tank Engine, Mad Scientist and Celestial Body. Titanic Hydra is in 28% of Mayhem builds; it adds 1% of maximum health to every attack and 3% to enemies behind the target. Its press-to-use part is not needed, the passive alone justifies it. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Protein Shake: resists over health",
+   "items": [
+    "Jak'Sho, The Protean",
+    "Kaenic Rookern",
+    "Thornmail",
+    "Force of Nature"
+   ],
+   "why": "Protein Shake gives 35% heal and shield power per 100 bonus armor and per 100 bonus magic resist, which raises Ki Barrier and the Stand United shield. Buy these in place of Warmog's Armor and Hollow Radiance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. With either, the 75-armor items give damage as well as defense. Buy them in place of Warmog's Armor."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so move the Immolate item up to 2nd: Hollow Radiance against magic, Sunfire Aegis against physical damage. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Heartsteel is in 96% of Shen builds, and the core Heartsteel, Unending Despair, Warmog's Armor in 24.8% (53.3% won, against the champion's 51.7%). Build A follows it.",
+  "Blitz, standard ARAM without augments: the Tank build won 53.4% of 10009 games, and its Hollow Radiance core 57.5% of 1234, so Hollow Radiance is in builds A and B.",
+  "Thornmail is in 39% of Mayhem builds but those won 47.6%; it is kept for build C and the healing row. Blitz's Bruiser build (Titanic Hydra, Dusk and Dawn) won 51.8% of 369 games and is the health augment row.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

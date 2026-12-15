@@ -1,0 +1,81 @@
+{
+ "champion": "Taric",
+ "title": "Taric",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1300g)",
+   "items": ["Giant's Belt", "Tear of the Goddess"],
+   "why": "Giant's Belt builds into Heartsteel and Winter's Approach, the first and third items of every build below, and Tear of the Goddess builds into Winter's Approach and starts its mana stacking at once. It is the most common start in standard ARAM, 1,025 games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Winter's Approach", "Unending Despair", "Spirit Visage", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health, and each empowered attack adds permanent health. Winter's Approach third: 550 health and 500 mana, health equal to 15% of bonus mana, and mana that grows with every ability; Starlight's Touch has a 3 second cooldown, so it stacks fast. Heartsteel, Winter's Approach, Unending Despair is his most common Mayhem core. Unending Despair fourth: 50 armor, and every 4 seconds a drain of 3% of bonus health from each enemy within 650 units that heals him for 250% of the damage dealt. Dazzle deals 50% of bonus armor as damage, and Bastion gives his linked ally 6% to 10% of his armor. Spirit Visage fifth: 50 magic resist and 25% more on the heals he receives. Jak'Sho last for armor and magic resist, both raised by 30% after five seconds of combat."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Winter's Approach", "Kaenic Rookern", "Spirit Visage", "Unending Despair"],
+   "why": "Kaenic Rookern fourth: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage. Spirit Visage raises that shield by 25%. Unending Despair stays as the last item for its armor, which Dazzle and Bastion use, and its healing."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Winter's Approach", "Frozen Heart", "Unending Despair", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Frozen Heart fourth: 75 armor, 400 mana that Winter's Approach turns partly into health, a 20% attack speed cut on every enemy champion within 700 units, and 20 ability haste. In standard ARAM it is in 14% of his builds and those won 57%. Randuin's Omen last: 350 health, 75 armor and 30% less damage from critical strikes; its press-to-use slow is not needed for the item to be worth buying. Build C holds 225 bonus armor from items, which adds about 110 damage to Dazzle and raises the armor Bastion gives his ally."
+  },
+  {
+   "kind": "options",
+   "label": "TEAM HAS A TANK: buy one 3rd",
+   "items": ["Sword of Blossoming Dawn", "Moonstone Renewer", "Ardent Censer"],
+   "why": "Starlight's Touch heals every nearby ally and Bastion shields one, so these items fire in every fight. Sword of Blossoming Dawn gives 200 health and 12% heal and shield power, and its attacks heal the lowest-health ally near him; Bravado gives him two quick attacks after each ability. Blitz rates it in its first tier for him in Mayhem. Moonstone Renewer passes 30% of each heal and 35% of each shield to a second ally. Ardent Censer gives each ally he heals or shields 25% attack speed and 20 magic damage on-hit. Buy one in place of Unending Despair when another ally stands in front."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 4th",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail gives 75 armor, which Dazzle and Bastion both use, and cuts the healing of enemies who basic attack him. Morellonomicon applies the same cut with magic damage: Dazzle and the Bravado attacks deal magic damage. Its 75 ability power adds 50% to Dazzle."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEAL POWER (Windspeaker's...): 3rd",
+   "items": ["Sword of Blossoming Dawn", "Moonstone Renewer"],
+   "why": "Windspeaker's Blessing gives each ally he heals or shields 30 to 60 armor and magic resist for 3 seconds, and arammayhem.com rates it S on him. Spirit Bomb and Enchanting Butterflies (A+) and First-Aid Kit (A) also reward heals and shields on allies. These two items raise or spread each heal and shield. Buy one in place of Unending Despair."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, with 50 armor for Dazzle, or Hollow Radiance against magic. Buy it second. Icathia's Fall is a quest to own both; arammayhem.com rates both augments S- on him."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Protein...)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability. Protein Shake gives 35% heal and shield power per 100 bonus armor. Fortified raises bonus armor by 25% and adds 20. Bonus armor also adds 50% to Dazzle. With any of these, buy two of these 75-armor items in place of Spirit Visage and Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Tank Engine and Goliath; arammayhem.com rates all three S or S- on him, and Bravado gives two quick attacks after each ability. Titanic Hydra gives 600 health and adds 1% of his maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Mind to Matter: buy this 4th",
+   "items": ["Frozen Heart"],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana; arammayhem.com rates it A+ on him. Frozen Heart's 400 mana becomes 200 health through the augment and more through Winter's Approach, on top of its 75 armor."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Taric wins 52.0% of games. The most common core is Heartsteel, Winter's Approach, Unending Despair (8.6% of games, 50.3% won). Build A follows it.",
+  "Blitz, standard ARAM without augments: tank builds won 52.6% of 4,577 games. Winter's Approach, Mercury's Treads, Spirit Visage won 61.3% of 225 games, Heartsteel, Mercury's Treads, Spirit Visage 53.1% of 375, and Heartsteel, Mercury's Treads, Winter's Approach 45.9% of 436. These cores disagree on Winter's Approach, so the set follows the Mayhem core.",
+  "The ally items are an options row, not a build: none appears in the Mayhem cores, Sword of Blossoming Dawn has no standard ARAM figures, and Moonstone Renewer is in 1% of standard builds (56% won), a small sample. Blitz rates Sword of Blossoming Dawn in its first tier for him in Mayhem.",
+  "Locket of the Iron Solari (10% of standard builds), Knight's Vow, Redemption and Mikael's Blessing are left out because their effect is a button.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

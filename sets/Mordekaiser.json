@@ -1,0 +1,81 @@
+{
+ "champion": "Mordekaiser",
+ "title": "Mordekaiser",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Haunting Guise"],
+   "why": "Haunting Guise builds into Riftmaker, the first item of build A, and into Liandry's Torment. It is the most common start in standard ARAM, 2,186 games in the ability-power build."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BRUISER - default",
+   "items": ["Riftmaker", "Mercury's Treads", "Rylai's Crystal Scepter", "Liandry's Torment", "Spirit Visage", "Jak'Sho, The Protean"],
+   "why": "Riftmaker first: 70 ability power and 350 health, ability power equal to 2% of bonus health, up to 8% more damage after four seconds of combat, and 10% omnivamp at full stacks; his fights are long, so it is at full stacks in most of them. Rylai's Crystal Scepter third: 65 ability power and 400 health, and every ability hit slows by 30%, which keeps enemies inside Obliterate and the Darkness Rise aura. Liandry's Torment fourth: each ability burns 1% of the target's maximum health every 0.5 seconds for 3 seconds. Spirit Visage fifth: 50 magic resist, and 25% more on the Indestructible shield and its healing. Jak'Sho last for both resists. Every item but the boots carries health or adds to health, so Riftmaker turns more of it into ability power."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1300g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of build B. It is the most common Mayhem start for him, 21% of games."
+  },
+  {
+   "kind": "build",
+   "label": "B: HEALTH - team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Riftmaker", "Unending Despair", "Spirit Visage", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health, and each empowered attack adds permanent health. Riftmaker then turns 2% of all that bonus health into ability power. Unending Despair fourth: 50 armor, and every 4 seconds a drain of 3% of bonus health from each enemy within 650 units that heals him for 250% of the damage dealt. Heartsteel, Riftmaker, Unending Despair is 2.5% of Mayhem games and won 52.1%. Spirit Visage raises the drain's healing and his shield by 25%."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 5th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Void Staff gives 95 ability power and 40% magic penetration. Bloodletter's Curse gives 400 health and cuts magic resist by up to 30% for his whole team; four ability hits stack it, and Obliterate and the aura hit often. A player can hold only one of the two. Death's Grasp already gives 5% to 15% magic penetration. Buy it in place of Spirit Visage when the enemy deals little magic damage, otherwise in place of Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy this 4th",
+   "items": ["Morellonomicon"],
+   "why": "86% of his damage is magic, so Morellonomicon applies its healing cut to every enemy his aura and Obliterate reach. It gives 75 ability power and 350 health. Buy it in place of Liandry's Torment in build A, or Spirit Visage in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 5th",
+   "items": ["Plated Steelcaps", "Thornmail", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Riftmaker, Plated Steelcaps, Rylai's Crystal Scepter won 54.5% of 519 standard ARAM games. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Randuin's Omen cuts critical strike damage by 30%; its press-to-use slow is not needed for the item to be worth buying. Either takes Spirit Visage's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning; arammayhem.com rates it S on him. He fights in melee range, inside the 325-unit burn, for whole fights. Sunfire Aegis against physical damage, Hollow Radiance against magic; buy it second. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon...): buy 3rd",
+   "items": ["Nashor's Tooth"],
+   "why": "Ethereal Weapon makes his abilities apply on-hit effects, once per second per target, and Take'em Down Down Down adds damage to attacks and ability hits; arammayhem.com rates both S- on him. Nashor's Tooth adds 15 plus 15% of ability power as magic damage on-hit, 80 ability power and 50% attack speed. Blitz rates it in its first tier for him in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Warlock Juicebox...): buy 5th",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Warlock Juicebox gives 10% omnivamp plus 3% per 100 ability power, and Lich Brain gives 30 ability power plus 4% of bonus health. Rabadon's Deathcap gives 130 ability power and raises all ability power by 30%, including the ability power from Riftmaker. Buy it in place of Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play build B",
+   "items": ["Heartsteel", "Warmog's Armor"],
+   "why": "For Goliath (35% bonus health), Tank Engine, Mad Scientist's large form and Heavy Hitter (attacks deal 3.5% of maximum health); arammayhem.com rates all four S or S- on him. Riftmaker turns 2% of bonus health into ability power, so health from these augments adds damage. Warmog's Armor gives 1000 health and 12% more health from items; buy it in place of Jak'Sho."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Mordekaiser wins 46.2% of games. Riftmaker is in 69% of builds (49.1% won) and Heartsteel in 57% (47.3% won). The most common cores are Heartsteel, Unending Despair, Spirit Visage (5.2%, 48.0%), Heartsteel, Riftmaker, Spirit Visage (3.2%, 50.1%) and Riftmaker, Rylai's Crystal Scepter, Liandry's Torment (2.7%, 50.8%). No core holds more than 5.2% of games.",
+  "Blitz, standard ARAM without augments: the ability-power build won 56.5% of 7,905 games, the bruiser build 54.9% of 5,445 and the tank build 52.2% of 3,060. Riftmaker, Mercury's Treads, Rylai's Crystal Scepter won 57.7% of 1,465 games. Build A follows it.",
+  "Build B follows the Mayhem cores that open with Heartsteel. It is the second build because those cores win less than the Riftmaker core in Mayhem and the tank build wins least in standard ARAM.",
+  "He has no mana, so Malignance, Blackfire Torch, Luden's Echo and Rod of Ages are in no row. Zhonya's Hourglass and Hextech Gunblade are left out because their effect is a button.",
+  "Thornmail is in 62% of standard ARAM tank builds and those won 50%, below the build's 52.2%. It is kept for the physical damage row."
+ ]
+}

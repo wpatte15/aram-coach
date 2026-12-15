@@ -1,0 +1,68 @@
+{
+ "champion": "Talon",
+ "title": "Talon",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Caulfield's Warhammer", "Long Sword"],
+   "why": "Caulfield's Warhammer builds into Hubris, Axiom Arc, Eclipse, Sundered Sky and Death's Dance, the first items of both builds. Long Sword builds into Eclipse. 12.1% of Mayhem Talon games start with these two (50.4% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: LETHALITY - default",
+   "items": ["Hubris", "Ionian Boots of Lucidity", "Axiom Arc", "The Collector", "Serylda's Grudge", "Edge of Night"],
+   "why": "93% of his damage in ARAM is physical, all from bonus AD ratios: Noxian Diplomacy 100% (150% when it crits in melee range), Rake 130% over both passes, Shadow Assault 200%. Hubris first: it is in 93% of Mayhem Talon builds. Ionian Boots for 10 ability haste. Axiom Arc third: each takedown within 3 seconds refunds 15% + 0.15% per lethality of Shadow Assault's cooldown. The Collector fourth: an execute below 5% health; Hubris, Axiom Arc, The Collector is the most common Mayhem core (40.5% of games, 50.3% won). Serylda's Grudge fifth: 35% armor penetration, and Rake's slow already holds targets. Edge of Night last: 250 health and a spell shield."
+  },
+  {
+   "kind": "build",
+   "label": "B: BRUISER - 2+ tanks or divers",
+   "items": ["Eclipse", "Ionian Boots of Lucidity", "Sundered Sky", "Black Cleaver", "Death's Dance", "Maw of Malmortius"],
+   "why": "Eclipse first: two hits on a champion within 2 seconds deal 6% of maximum health and give a shield, and Rake passes twice. Sundered Sky third: the first attack on each champion, once per 10 seconds, crits for 60% bonus damage and heals him; it adds 400 health. Black Cleaver fourth: 400 health and up to 30% armor cut for the team. Death's Dance fifth: 50 armor, damage delayed, and the delay wiped with a heal on a takedown; it is in 66% of Blitz bruiser builds (55% won). Maw of Malmortius last: 40 magic resist and a magic shield. Every item carries attack damage. Eclipse, Mercury's Treads, Sundered Sky won 55.8% of 17 Blitz games, a very small sample."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: A buys this 4th",
+   "items": ["Death's Dance"],
+   "why": "60 AD and 50 armor, and 30% of damage taken is delayed and wiped by a takedown. In build A it takes The Collector's place. Build B already holds it."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: A buys this 4th",
+   "items": ["Maw of Malmortius"],
+   "why": "60 AD, 40 magic resist and a magic shield below 30% health. In build A it takes The Collector's place; in build B move it up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS IN A: buy this 5th",
+   "items": ["Lord Dominik's Regards"],
+   "why": "35% armor penetration and up to 15% more damage to targets with bonus health; it won 57% in 3% of Blitz lethality builds, a small share. It takes Serylda's Grudge's place, because both are in the Fatality group. Build B already has Black Cleaver."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 4th. VS SHIELDS: 4th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts enemy healing with his physical damage and carries 45 AD and 450 health. Serpent's Fang halves the shields of enemies he damages and gives 15 lethality; Blitz rates it tier 1 on Talon in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet or crit: 4th, 5th",
+   "items": ["Infinity Edge", "Lord Dominik's Regards"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets his abilities crit and Jeweled Bracelet (A+) lets the ultimate crit; each gives 25% crit chance. With The Collector's 25%, Infinity Edge (25% chance, 30% crit damage) and Lord Dominik's Regards (25% chance, 35% armor penetration) bring most hits to a crit. In build A they take the places of Serylda's Grudge and Edge of Night."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "The Collector", "Sundered Sky"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is A+ on arammayhem.com and Upgrade Collector is A. Upgrade Sundered Sky raises its heal and cuts its cooldown to 5 seconds per target; it goes with build B."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Talon wins 48.9%. The most common core is Hubris, The Collector, Axiom Arc (40.5% of games, 50.3% won). Hubris, Axiom Arc, Serylda's Grudge wins 53.9% (4.8%) and Hubris, Axiom Arc, Voltaic Cyclosword 56.2% (2.7%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: lethality builds won 48.4% of 8,663 games, bruiser builds 54.0% of 198 and crit builds 44.6% of 1,036.",
+  "Build A follows the most common Mayhem core because its sample is by far the largest. Build B is the bruiser build for teams with tanks or divers; its Blitz win rate is higher but comes from 198 games in a queue without augments.",
+  "Talon is an assassin only, so no purely defensive item is in this set and the boots are the offensive pair; Mercury's Treads from the Blitz bruiser builds are left out. Every health item here also gives attack damage."
+ ]
+}

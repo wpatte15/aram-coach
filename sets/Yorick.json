@@ -1,0 +1,82 @@
+{
+ "champion": "Yorick",
+ "title": "Yorick",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of build A. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: TANK - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Iceborn Gauntlet", "Spirit Visage", "Sundered Sky", "Overlord's Bloodmail"],
+   "why": "Heartsteel first: 900 health, and he stands within 700 units of enemies while he attacks, so its stacks and permanent health build all match. Iceborn Gauntlet second: Last Rites is an empowered attack on a 6 to 4 second cooldown, and every cast triggers Spellblade for 150% of base attack damage and a slowing field that keeps the target near his Mist Walkers. It also gives 50 armor and 20 ability haste. Spirit Visage third for the magic resist the build lacks, and it raises the heal of Last Rites by 25%. Sundered Sky fourth: a guaranteed critical strike on the first attack against each enemy every 10 seconds and a heal of 100% of base attack damage plus 6% of missing health, which Spirit Visage also raises. Overlord's Bloodmail last: 550 health, and 2.5% of the bonus health of the five items before it becomes attack damage."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Sheen", "Ruby Crystal"],
+   "why": "Sheen builds into Trinity Force and adds 100% of base attack damage to the attack after each Last Rites from the first minute. Ruby Crystal builds into Phage, another part of Trinity Force."
+  },
+  {
+   "kind": "build",
+   "label": "B: TRINITY - team already has a tank",
+   "items": ["Trinity Force", "Mercury's Treads", "Sundered Sky", "Spear of Shojin", "Spirit Visage", "Death's Dance"],
+   "why": "Trinity Force first: Spellblade deals 200% of base attack damage after each Last Rites, against 150% on Iceborn Gauntlet, with 30% attack speed and 333 health. A player can hold only one of the two. Sundered Sky second for the guaranteed critical strike and the heal. Spear of Shojin third: 450 health, 25 basic ability haste for Last Rites and Mourning Mist, and up to 12% more ability and pet damage, which covers the Mist Walkers and the Maiden. Spirit Visage fourth for magic resist and 25% more healing from Last Rites and Sundered Sky. Death's Dance last: 50 armor, and 30% of the damage he takes is delayed and removed by a takedown. Every item except Death's Dance carries health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 3rd",
+   "items": ["Kaenic Rookern", "Force of Nature"],
+   "why": "Spirit Visage is already in both builds. Add one of these and leave out the last item of the build. Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health, which is large after Heartsteel. Force of Nature gives 55 magic resist and move speed."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 3rd",
+   "items": ["Plated Steelcaps", "Frozen Heart", "Randuin's Omen", "Death's Dance"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. In build A, buy Frozen Heart or Randuin's Omen in place of Overlord's Bloodmail. Frozen Heart gives 75 armor, 20 ability haste and mana he uses, and slows nearby enemies' attack speed by 20%. Randuin's Omen cuts the damage of critical strikes by 30%, for enemy crit marksmen. In build B, move Death's Dance up to third."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 4th",
+   "items": ["Liandry's Torment", "Black Cleaver"],
+   "why": "Mourning Mist deals 6 to 8% of the target's maximum health and cuts its armor by 13 to 25%. Liandry's Torment adds a burn of 6% of maximum health over 3 seconds to each ability hit, and its 60 ability power adds 1.8% to the Mist. Black Cleaver cuts armor by a further 30% after five physical hits, for the whole team, and adds 400 health and 20 ability haste. Buy one in place of the last item of the build."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: one 3rd. VS SHIELDS: buy last",
+   "items": ["Thornmail", "Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Thornmail cuts the healing of enemies who basic attack him, so it fits build A against attackers who heal by hitting. Chempunk Chainsword applies the cut whenever he deals physical damage and carries 450 health and attack damage, so it reaches enemies who never attack him and fits build B. Serpent's Fang halves the shields of enemies he damages."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH, Heavy Hitter: buy one 3rd",
+   "items": ["Overlord's Bloodmail", "Warmog's Armor", "Titanic Hydra"],
+   "why": "For Goliath, Tank Engine, Mad Scientist's large form and Heavy Hitter, which adds 3.5% of maximum health to every basic attack. Overlord's Bloodmail moves up from last and turns 2.5% of bonus health into attack damage. Warmog's Armor gives 1000 health and 12% more health from items. Titanic Hydra gives 600 health and adds 1% of maximum health to each attack and 3% to enemies behind the target. Its press-to-use part is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Icathia's Fall is a quest to own both. Buy them in build A after Heartsteel; their burn grows by 1% of bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sundered Sky", "Iceborn Gauntlet", "Trinity Force", "Heartsteel"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sundered Sky halves its cooldown to 5 seconds and raises the heal to 9% of missing health. Upgrade Sheen adds 4% of the target's maximum health to Spellblade and heals him for 3.5% of it; Last Rites triggers it every cast, with either Iceborn Gauntlet or Trinity Force. Steel Your Heart is a quest that needs Heartsteel, so play build A."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Yorick wins 45.5% of games. Heartsteel is in 66% of builds (46.8% won). The most common core is Heartsteel, Sundered Sky, Iceborn Gauntlet (6.2% of games, 45.5% won). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: tank builds won 56.8% of 1,207 games, AD builds 53.5% of 750 and bruiser/tank builds 52.0% of 592. The core Heartsteel, Mercury's Treads, Iceborn Gauntlet won 61.9% of 236 games.",
+  "Build A is that core, with the three items the Mayhem page shows most often after it and Overlord's Bloodmail, which Blitz rates in its top Mayhem tier here. Iceborn Gauntlet is bought before Sundered Sky, the reverse of the common Mayhem order, because of the Blitz figure.",
+  "Build B is Blitz's AD build. Trinity Force, Mercury's Treads, Sundered Sky won 59.1% of 68 games, which is a small sample from a queue without augments.",
+  "Thornmail is in 24% of Mayhem builds and those win 42.0%. It is bought in reaction to a losing matchup, so the figure does not show the item is bad. It is kept to the healing row.",
+  "Lethality builds have no row: 114 games at 52.7% in standard ARAM, and no health in them."
+ ]
+}

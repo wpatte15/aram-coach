@@ -1,0 +1,98 @@
+{
+ "champion": "Rammus",
+ "title": "Rammus",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Bramble Vest",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Thornmail, the first item of every build below. Ruby Crystal and Bramble Vest was the most common Blitz start, 1144 games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Thornmail",
+    "Mercury's Treads",
+    "Jak'Sho, The Protean",
+    "Unending Despair",
+    "Kaenic Rookern",
+    "Hollow Radiance"
+   ],
+   "why": "Spiked Shell turns armor and magic resist into attack damage, and Defensive Ball Curl raises armor and magic resist by up to 60% of the total, so resistances are Rammus's damage. Thornmail first returns damage to every attacker and cuts their healing; it is in 91% of Blitz builds and 82% of Mayhem builds. Jak'Sho gives 45 armor and 45 magic resist that grow 30% in long fights; Thornmail, Mercury's Treads, Jak'Sho won 49.1% of 444 Blitz games. Unending Despair, Kaenic Rookern and Hollow Radiance add armor, magic resist and health."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Thornmail",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Jak'Sho, The Protean",
+    "Force of Nature",
+    "Abyssal Mask"
+   ],
+   "why": "Kaenic Rookern third gives 80 magic resist and a magic shield worth 15% of maximum health. Force of Nature adds 55 magic resist and 400 health. Abyssal Mask adds 45 magic resist and makes enemies within 700 units take 12% more magic damage, and Rammus deals 62% of his damage as magic; it won 56% of the 2% of Blitz games that bought it, a small sample."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Thornmail",
+    "Plated Steelcaps",
+    "Randuin's Omen",
+    "Frozen Heart",
+    "Jak'Sho, The Protean",
+    "Unending Despair"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it. Rammus uses mana, so Frozen Heart's 400 mana is used, and it slows the attack speed of every enemy within 700 units by 20%. Each of these armor items also adds attack damage through Spiked Shell."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: buy 3rd",
+   "items": [
+    "Randuin's Omen"
+   ],
+   "why": "For build A or B when one critical strike marksman does most of the damage. Randuin's Omen cuts critical strike damage by 30% and gives 75 armor, which Spiked Shell turns into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy 3rd",
+   "items": [
+    "Heartsteel",
+    "Warmog's Armor"
+   ],
+   "why": "For Goliath, Heavy Hitter, Tank Engine, Mad Scientist and Celestial Body, which multiply or reward health. Heartsteel adds health permanently and Warmog's Armor adds 12% of bonus health from items. Heartsteel, Thornmail, Unending Despair is the best Mayhem core with Heartsteel (8.1%, 48.1% won). Buy them in place of Kaenic Rookern and Hollow Radiance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Randuin's Omen",
+    "Frozen Heart",
+    "Dead Man's Plate"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. Powerball and Frenzying Taunt are followed by attacks, so the impact triggers often. Dead Man's Plate adds 55 armor and an attack after moving that deals up to 100% of base AD. Buy them in place of Kaenic Rookern and Hollow Radiance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Sunfire Aegis was in 25% of Blitz builds, 51% won. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Rammus is tier C with 45.7% won. Heartsteel (86%) and Thornmail (82%) are in most builds; Heartsteel builds won 45.5%, the least of his common items.",
+  "Blitz, standard ARAM without augments: the Tank build won 49.7% of 5184 games. Cores that start with Thornmail won 49.1% (444 and 271 games) and Heartsteel, Mercury's Treads, Thornmail won 45.0% of 307.",
+  "The set starts with Thornmail and leaves Heartsteel to the health augment row, because Spiked Shell and Defensive Ball Curl scale with armor and magic resist, not health. A Cloth Armor and Chain Vest start won 55.9% in Mayhem but in 2.4% of games; the site gives no counts.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

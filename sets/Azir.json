@@ -1,0 +1,100 @@
+{
+  "champion": "Azir",
+  "title": "Azir",
+  "patch": "16.24",
+  "written": "2026-12-14",
+  "rows": [
+    {
+      "kind": "start",
+      "label": "START (1400g)",
+      "items": [
+        "Blasting Wand",
+        "Amplifying Tome"
+      ],
+      "why": "Blasting Wand builds into Nashor's Tooth, the first item of both builds, and Amplifying Tome into Liandry's Torment and other ability power items. This is the most common Mayhem start on him (10.8% of games). The 150 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "A: SOLDIERS AP - default",
+      "items": [
+        "Nashor's Tooth",
+        "Sorcerer's Shoes",
+        "Shadowflame",
+        "Rabadon's Deathcap",
+        "Liandry's Torment",
+        "Void Staff"
+      ],
+      "why": "His damage is Sand Soldier attacks, which replace his basic attack: 50 to 110 plus 45% to 65% of ability power each. Nashor's Tooth first: 80 ability power, 50% attack speed that makes soldiers attack faster, 15 ability haste, and 15 plus 15% of ability power on every attack. Shadowflame third: 110 ability power, 15 magic penetration, and 20% more magic damage on enemies below 40% health. Rabadon's Deathcap fourth: the Nashor's, Shadowflame, Rabadon's core won 52.2% in Mayhem, the best of his common cores. Liandry's Torment fifth for its burn and 300 health. Void Staff last."
+    },
+    {
+      "kind": "options",
+      "label": "VS 2+ TANKS: buy Liandry's 3rd",
+      "items": [
+        "Liandry's Torment"
+      ],
+      "why": "Against tanks, Liandry's Torment moves up to third. Each soldier attack renews its burn of 1% of maximum health every 0.5 seconds, and it adds up to 6% more damage after 3 seconds of fighting and 300 health. In standard ARAM, Nashor's, Sorcerer's Shoes, Liandry's won 54.7% of 688 games against 49.0% of 736 with Shadowflame third."
+    },
+    {
+      "kind": "options",
+      "label": "ENEMIES BUY MAGIC RESIST: Void Staff 4th",
+      "items": [
+        "Void Staff"
+      ],
+      "why": "Move Void Staff up from last to fourth. It ignores 40% of magic resist and gives 95 ability power."
+    },
+    {
+      "kind": "options",
+      "label": "THEY KEEP DIVING YOU: buy one 4th",
+      "items": [
+        "Rylai's Crystal Scepter",
+        "Banshee's Veil"
+      ],
+      "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health and slows by 30% on every ability hit, which Conquering Sands and Emperor's Divide add to their own slow and knockback. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Shifting Sands is his escape and shields him for 70 to 230 plus 60% of ability power. Buy one in place of Rabadon's Deathcap."
+    },
+    {
+      "kind": "options",
+      "label": "VS BIG HEALING: buy 4th",
+      "items": [
+        "Morellonomicon"
+      ],
+      "why": "75 ability power, 350 health and 15 ability haste. Every soldier attack applies Grievous Wounds to each enemy in its line."
+    },
+    {
+      "kind": "options",
+      "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+      "items": [
+        "Rabadon's Deathcap"
+      ],
+      "why": "Eureka gives ability haste equal to 30% of ability power and is rated S on him. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, so move Rabadon's Deathcap up to third."
+    },
+    {
+      "kind": "options",
+      "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+      "items": [
+        "Rite of Ruin",
+        "Infinity Edge"
+      ],
+      "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power, and arammayhem.com rates it S on him. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Liandry's and Void Staff."
+    },
+    {
+      "kind": "options",
+      "label": "AUG NAMES AN ITEM: buy that item",
+      "items": [
+        "Stormsurge",
+        "Rabadon's Deathcap",
+        "Zhonya's Hourglass"
+      ],
+      "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+      "allow": [
+        "Zhonya's Hourglass"
+      ]
+    }
+  ],
+  "basis": [
+    "arammayhem.com, Mayhem games, patch 26.24: Azir wins 47.9%. Nashor's Tooth is in 94% of builds. The most common core is Nashor's Tooth, Liandry's Torment, Shadowflame (11.8% of games, 48.3% won); Nashor's, Shadowflame, Rabadon's Deathcap is in 6.7% and won 52.2%. The page gives no game counts.",
+    "Blitz, standard ARAM without augments, 5,911 games: Nashor's Tooth, Sorcerer's Shoes, Liandry's Torment won 54.7% of 688 games; with Shadowflame third, 49.0% of 736. The two sources disagree on Liandry's against Shadowflame, so the set keeps the Mayhem order as the build and moves Liandry's Torment to third against two or more tanks.",
+    "Sorcerer's Shoes are in 24% of Mayhem builds (48.8% won) and Berserker's Greaves in 17% (47.7%). The set uses Sorcerer's Shoes.",
+    "Zhonya's Hourglass is in 32% of standard ARAM AP builds. It is left out because its effect is a button. The on-hit build with Dusk and Dawn (1,117 standard ARAM games, 51.7% won) is left out because it wins no more than the AP builds.",
+    "No purely defensive items, as the player decided for damage champions."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "champion": "Vladimir",
+ "title": "Vladimir",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Needlessly Large Rod"],
+   "why": "Needlessly Large Rod builds into Rabadon's Deathcap and Shadowflame, which are in both builds. In Mayhem it is the start with the best win rate among the common ones (4.3% of games, 52.8% won). Its 65 ability power also gives him 104 bonus health through Crimson Pact. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEALTH AP - default",
+   "items": ["Riftmaker", "Sorcerer's Shoes", "Cosmic Drive", "Rabadon's Deathcap", "Shadowflame", "Void Staff"],
+   "why": "Crimson Pact turns ability power into health and health into ability power, and Tides of Blood scales with maximum health. Riftmaker first: 70 ability power, 350 health, ability power equal to 2% of bonus health, up to 8% more damage after 4 seconds of fighting and then 6% omnivamp on top of Transfusion's healing. Cosmic Drive third: 70 ability power, 350 health, and 25 ability haste, which shortens the cooldowns of Transfusion and Sanguine Pool; each magic hit also gives 20 movement speed for 4 seconds. Rabadon's Deathcap fourth: the Riftmaker, Cosmic Drive, Rabadon's core won 52.5% in Mayhem, the best of his common cores. Shadowflame fifth, Void Staff last."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURST - enemy has 0-1 tanks",
+   "items": ["Stormsurge", "Sorcerer's Shoes", "Rabadon's Deathcap", "Shadowflame", "Riftmaker", "Void Staff"],
+   "why": "Against fragile teams, damage up front. Stormsurge first: 90 ability power and 15 magic penetration, and it strikes any enemy who loses a quarter of their health within 2.5 seconds, which an empowered Transfusion and Tides of Blood do. Rabadon's Deathcap third. In standard ARAM, Stormsurge, Sorcerer's Shoes, Rabadon's won 55.1% of 296 games, a small sample, against 46.1% of 696 for Riftmaker, Sorcerer's Shoes, Cosmic Drive. Riftmaker fifth keeps health in the build."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy one 4th",
+   "items": ["Void Staff", "Cryptbloom"],
+   "why": "Only one can be held. Void Staff ignores 40% of magic resist and gives 95 ability power. Cryptbloom ignores 30%, gives 75 ability power and 20 ability haste, and a takedown heals him and nearby allies. Move one up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy this 4th",
+   "items": ["Spirit Visage"],
+   "why": "Transfusion, Sanguine Pool and Hemoplague all heal him, and Spirit Visage raises that healing by 25%. It adds 400 health, which Crimson Pact turns into ability power, and 50 magic resist. Blitz rates it in its top Mayhem tier on him. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10% and give 25 armor. Randuin's Omen gives 350 health and 75 armor and cuts critical strike damage by 30%, for enemy crit marksmen. Its press-to-use slow is not needed for the item to be worth buying. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Tides of Blood and Hemoplague apply Grievous Wounds to every enemy they hit. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath, Tank Engine)",
+   "items": ["Heartsteel", "Warmog's Armor"],
+   "why": "For Goliath (35% bonus health), Tank Engine (5% health per takedown), Lich Brain (4% of bonus health as ability power) and Steel Your Heart, a quest that needs Heartsteel. Heartsteel gives 900 health and Warmog's Armor 1,000; through Crimson Pact that is 30 to 33 ability power, and Sanguine Pool and Tides of Blood scale with health. Buy one third, in place of Cosmic Drive."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power and is rated S on him. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, and each point is also 1.6 health, so move Rabadon's Deathcap up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge, first in build B. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Vladimir wins 48.1%. Riftmaker is in 69% of builds. Cores that start with Heartsteel are the most common and won 44.6% to 49.9%; Riftmaker, Cosmic Drive, Rabadon's Deathcap is in 3.5% of games and won 52.5%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments, 6,890 games: Riftmaker, Sorcerer's Shoes, Cosmic Drive won 46.1% of 696 games; Stormsurge, Sorcerer's Shoes, Rabadon's won 55.1% of 296. Rabadon's Deathcap won 54% wherever bought. The tank build won 37.2% of 253.",
+  "Build A is the better-winning Mayhem core. Build B leans on the standard ARAM Stormsurge core, which has a small sample and comes from a queue without augments.",
+  "Heartsteel is left out of the builds because its cores win less; it is in the health augment row. Hextech Rocketbelt and Zhonya's Hourglass are left out because their effects are buttons.",
+  "Vladimir has the Fighter class and uses no mana, so defensive items are allowed and no mana items are listed."
+ ]
+}

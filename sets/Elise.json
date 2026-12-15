@@ -1,0 +1,68 @@
+{
+ "champion": "Elise",
+ "title": "Elise",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and Blackfire Torch, the first items of both builds. This start was used in 2,953 Blitz ability power games. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Void Staff", "Lich Bane"],
+   "why": "90% of her damage in ARAM is magic. Neurotoxin deals 4% plus 3% per 100 AP of the target's current health, Volatile Spiderling 75% AP, and Venomous Bite more against low-health targets. Luden's Echo first: its echo adds 75 + 5% AP to the first ability that lands and splits to nearby enemies, and she casts six abilities across two forms. Shadowflame third: 110 AP, 15 magic penetration, and 120% damage on targets below 40% health, where Venomous Bite finishes. Rabadon's Deathcap fourth: its 30% also raises Neurotoxin's current-health percentage. Void Staff fifth, once enemies hold magic resist. Lich Bane last: in spider form each ability is followed by attacks, and the empowered attack adds 75% base AD + 40% AP."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Against tanks, burst runs out before their health does. Neurotoxin already deals more to targets with high health. Liandry's Torment burns 1% of maximum health every 0.5 seconds for 3 seconds on every ability hit and adds 300 health. Blackfire Torch adds 60 + 6% AP of burn per hit and 4% ability power per burning enemy. Void Staff fourth because tanks hold magic resist from their first items. Blitz rates all three tier 1 on Elise in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Rylai's Crystal Scepter", "Riftmaker"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability every 40 seconds. Rylai's Crystal Scepter gives 65 AP and 400 health and slows every target her abilities hit by 30%. Riftmaker gives 70 AP, 350 health and up to 10% omnivamp, which adds to spider form's healing on attacks. All three are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches, and adds 75 AP and 350 health. In build A it takes Rabadon's Deathcap's place; in build B, Shadowflame's."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: A buys 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from fifth in build A. It ignores 40% of magic resist, which is worth more than Shadowflame once two or more enemies hold a magic resist item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: buy 4th and 5th",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more while she casts. Infinity Edge adds 25% chance and 30% crit damage. They take the places of Void Staff and Lich Bane in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Marksmage: buy 3rd, use spider form",
+   "items": ["Nashor's Tooth"],
+   "why": "Marksmage (Blitz tier 1) adds 75% of ability power to every basic attack as physical damage. Nashor's Tooth gives 80 AP, 50% attack speed and 15 + 15% AP on-hit, and Skittering Frenzy adds more attack speed in spider form. It takes Shadowflame's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Lich Bane", "Rabadon's Deathcap"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Stormsurge (A+ on arammayhem.com, Blitz tier 1): buy Stormsurge third in build A. Upgrade Sheen upgrades every Spellblade item: buy Lich Bane third. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Elise wins 47.8%. The most common cores are Luden's Echo, Stormsurge, Shadowflame (17.7% of games, 46.5% won) and Luden's Echo, Shadowflame, Rabadon's Deathcap (14.7%, 48.4%). Blackfire Torch, Liandry's Torment, Shadowflame wins 47.5% in 3.6%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: ability power builds won 48.0% of 5,782 games; Luden's Echo is first in 81%. Tank builds won 52.5% of 97 games and bruiser builds 49.7% of 92, both small samples.",
+  "Build A follows the Luden's Echo, Shadowflame, Rabadon's Deathcap core, the better of the two common Mayhem cores. Build B uses the burn items Blitz rates tier 1 for teams with tanks.",
+  "The data shows no attack damage build for Elise, so this set has no attack damage build. The tank builds' Heartsteel, Warmog's Armor and Thornmail are left out under the player's rule: Elise is an assassin and mage. Zhonya's Hourglass is left out because its effect is a button."
+ ]
+}

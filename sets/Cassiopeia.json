@@ -1,0 +1,76 @@
+{
+ "champion": "Cassiopeia",
+ "title": "Cassiopeia",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Blasting Wand", "Tear of the Goddess"],
+   "why": "Blasting Wand builds into Rod of Ages, the first item, and Tear of the Goddess into Archangel's Staff. Tear gains mana from the first minute, and Twin Fang is cast every 0.75 seconds. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: MANA BURN - default",
+   "items": ["Rod of Ages", "Sorcerer's Shoes", "Liandry's Torment", "Archangel's Staff", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Twin Fang has a 0.75 second cooldown and Noxious Blast and Miasma poison for seconds, so she deals ability damage almost without pause. Rod of Ages first: 45 ability power, 350 health and 500 mana, growing by 30 ability power and 100 health over 10 minutes, and it heals her for a quarter of mana spent. Liandry's Torment third: every Twin Fang renews its burn of 1% of maximum health every 0.5 seconds, and it adds up to 6% more damage after 3 seconds of fighting and 300 health. Archangel's Staff fourth: 70 ability power, 600 mana and up to 360 more, and ability power equal to 1% of bonus mana; the constant casts fill it quickly. Rabadon's Deathcap fifth, Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "BOOTS: Swiftness for Sorcerer's",
+   "items": ["Boots of Swiftness"],
+   "why": "Serpentine Grace makes every movement speed bonus stronger on her. Boots of Swiftness give 55 movement speed and 25% slow resist, against 45 movement speed and 12 magic penetration from Sorcerer's Shoes. In Mayhem they won 47.9% in 3.5% of games against 45.7% in 30.9% with Sorcerer's Shoes; the page gives no game counts. Buy them against teams with many slows."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy one 4th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Only one can be held. Void Staff ignores 40% of magic resist. Bloodletter's Curse gives 65 ability power and 400 health and removes 7.5% magic resist per ability hit, up to 30%, which Twin Fang stacks within two seconds. Buy one in place of Archangel's Staff."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health, and every Twin Fang and poison tick slows by 30%. Miasma also grounds enemies so they cannot dash. Rylai's is in 57% of Mayhem builds. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Buy one in place of Archangel's Staff."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every Twin Fang applies Grievous Wounds, and Noxious Blast and Miasma hit areas."
+  },
+  {
+   "kind": "options",
+   "label": "AUG MANA (Mind to Matter, Blue Barrier)",
+   "items": ["Malignance"],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana. Blue Barrier shields her for mana spent. Both are rated A+ or S on her. Malignance adds 600 more mana, 90 ability power and 20 ultimate haste. Buy it in place of Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power and is rated S on her. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, so move Rabadon's Deathcap up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Twin Fang every 0.75 seconds gives many chances to crit. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Archangel's Staff and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Cassiopeia wins 45.8%. The most common core is Rod of Ages, Archangel's Staff, Liandry's Torment (16.7% of games, 49.6% won); bought in the order Rod of Ages, Liandry's, Archangel's it won 50.2%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 45.8% of 7,420 games; Rod of Ages, Sorcerer's Shoes, Archangel's won 47.9% of 907.",
+  "Both sources list boots in her builds, so the build row holds one pair. Sorcerer's Shoes are the most common; Boots of Swiftness are in an options row.",
+  "The set has one build, the common Mayhem core in its better-winning order. No source shows a clearly better alternative.",
+  "No purely defensive items, as the player decided for damage champions."
+ ]
+}

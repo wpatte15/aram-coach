@@ -1,0 +1,65 @@
+{
+ "champion": "Sylas",
+ "title": "Sylas",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Catalyst of Aeons"],
+   "why": "Catalyst of Aeons builds into Rod of Ages, the first item in 94% of standard ARAM bruiser builds. It gives 300 health and 375 mana at once. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP HEALTH - default",
+   "items": ["Rod of Ages", "Sorcerer's Shoes", "Riftmaker", "Shadowflame", "Rabadon's Deathcap", "Cosmic Drive"],
+   "why": "He is melee and dives with E, so the build carries health. Rod of Ages grows for 10 minutes to 75 AP and 450 health. Riftmaker adds 350 health, AP equal to 2% bonus health, up to 8% more damage in a fight and 10% omnivamp at full stacks for melee. Each cast stores a passive charge that his next attack spends. Shadowflame fourth makes his damage strike for 120% below 40% health, where his W heal is largest. Rabadon's Deathcap fifth. Cosmic Drive last adds 350 health and 25 ability haste."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMY HAS 0-1 TANKS: Lich Bane 4th",
+   "items": ["Lich Bane"],
+   "why": "After each cast, Lich Bane's next attack deals 75% base AD + 40% AP and gains 50% attack speed. He attacks after every cast to spend his passive charge, so it triggers often. It won 53% in 6% of standard ARAM bruiser builds, a small sample. Against fragile teams it replaces Shadowflame fourth."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Spirit Visage", "Banshee's Veil"],
+   "why": "Spirit Visage raises healing received by 25%, which multiplies his W heal and Riftmaker's omnivamp; it is the one defensive item allowed here for that reason. Rod of Ages, Mercury's Treads, Spirit Visage won 59.7% of 83 standard ARAM games, a small sample. Banshee's Veil gives 105 AP and blocks one ability, such as the engage he walks into.",
+   "allow": ["Spirit Visage"]
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "It ignores 40% of magic resist; take it in place of Cosmic Drive. 90% of his damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy his magic damage touches. Q and his passive hit several enemies. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES HEALTH (Goliath, Lich Brain)",
+   "items": ["Rylai's Crystal Scepter", "Liandry's Torment"],
+   "why": "Goliath gives 35% bonus health and Lich Brain 30 AP plus 4% of bonus health. Riftmaker turns bonus health into AP, so more health items pay twice. Rylai's gives 400 health and slows every ability hit by 30%. Liandry's gives 300 health and burns 1% maximum health every 0.5 seconds. Take one in place of Cosmic Drive."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Lich Bane", "Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Sheen empowers Lich Bane's Spellblade with 4% of the target's maximum health and a heal. Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest (Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Riftmaker is in 57.0% of games and Rod of Ages in 40.0%. The cores are spread thin: Heartsteel, Rod of Ages, Riftmaker is most common at 4.8% (47.6%); Rod of Ages, Riftmaker, Shadowflame (2.9%, 50.1%) and Rod of Ages, Riftmaker, Spirit Visage (2.2%, 50.6%) win more. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the bruiser build (Rod of Ages, Riftmaker) won 50.7% of 6,472 games and the AP build 48.5% of 8,180. The AP build opens with Hextech Rocketbelt, a button item. Build A follows the bruiser build.",
+  "Sylas is classed Mage and Assassin, so Heartsteel, Mercury's Treads and the tank build (51.4% of 1,170 games) are left out as defensive. Health comes from items that also give ability power. Spirit Visage is allowed only in the dive row because it multiplies his own healing.",
+  "No second full build: no all-damage build wins more in the data. Lich Bane is a one-item swap for fragile teams.",
+  "Zhonya's Hourglass (43% of bruiser builds) is left out because its effect is a button."
+ ]
+}

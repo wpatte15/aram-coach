@@ -1,0 +1,132 @@
+{
+  "champion": "Swain",
+  "title": "Swain",
+  "patch": "16.24",
+  "written": "2026-12-14",
+  "rows": [
+    {
+      "kind": "start",
+      "label": "START for A (1400g)",
+      "items": [
+        "Catalyst of Aeons"
+      ],
+      "why": "Catalyst of Aeons builds into Rod of Ages, the first item of build A: 300 health and 375 mana, and it heals for 25% of mana spent. Rod of Ages gains stats every minute for 10 minutes, so it is bought first. It is the most common standard ARAM start (2,248 games). The 100 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "A: DRAIN MAGE - default",
+      "items": [
+        "Rod of Ages",
+        "Mercury's Treads",
+        "Rylai's Crystal Scepter",
+        "Riftmaker",
+        "Liandry's Torment",
+        "Spirit Visage"
+      ],
+      "allow": [
+        "Spirit Visage"
+      ],
+      "why": "Swain fights at close range inside Demonic Ascension, which heals him 22.5 + 2.5% AP + 0.75% of bonus health per tick. Every item here carries ability power and health, so each one raises both his damage and that heal. Rod of Ages first: 45 ability power, 350 health and 500 mana, growing to 75, 450 and 800 over 10 minutes. Rylai's second: 65 ability power and 400 health, and every ability hit slows by 30%, which keeps enemies inside the drain. Riftmaker third: 70 ability power, 350 health, 2% of bonus health as ability power, up to 8% more damage and then 6% omnivamp. Liandry's fourth: 60 ability power, 300 health, and a burn of 6% of maximum health over 3 seconds that the drain renews every tick. Spirit Visage last: 400 health, 50 magic resist, and 25% more healing on the drain, his passive and Riftmaker's omnivamp. It is purely defensive and is allowed here only because his ultimate's healing is what it multiplies. Sorcerer's Shoes are the offensive pair; 87% of his damage is magic. Mercury's Treads are the boots most Swain players buy in both sources (27% of Mayhem builds against 2% for Sorcerer's Shoes; 55% of standard ARAM bruiser builds), and tenacity keeps him moving inside the drain."
+    },
+    {
+      "kind": "start",
+      "label": "START for B (1400g)",
+      "items": [
+        "Lost Chapter"
+      ],
+      "why": "Lost Chapter builds into Malignance, the first item of build B. The 200 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "B: DAMAGE - your team has a tank",
+      "items": [
+        "Malignance",
+        "Sorcerer's Shoes",
+        "Liandry's Torment",
+        "Rylai's Crystal Scepter",
+        "Rabadon's Deathcap",
+        "Void Staff"
+      ],
+      "why": "When another player holds the front, Swain can trade health items for damage. Malignance first: 90 ability power, 20 ultimate haste, and every drain tick and Demonflare creates a zone that deals 15 + 1.25% AP every 0.25 seconds and lowers magic resist by 10. Liandry's and Rylai's keep 700 health between them. Rabadon's Deathcap fifth, when there is ability power to multiply by 30%. Void Staff last, once enemies have built magic resist. Malignance won 53% of 14% of standard ARAM bruiser builds, a modest sample."
+    },
+    {
+      "kind": "start",
+      "label": "START for C (1400g)",
+      "items": [
+        "Giant's Belt",
+        "Ruby Crystal"
+      ],
+      "why": "Both build into Heartsteel, the first item of build C. This is the most common Mayhem start on Swain (35% of games, 48.3% won). The 100 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "C: TANK - team has no tank, or health aug",
+      "items": [
+        "Heartsteel",
+        "Mercury's Treads",
+        "Unending Despair",
+        "Spirit Visage",
+        "Riftmaker",
+        "Rylai's Crystal Scepter"
+      ],
+      "allow": [
+        "Heartsteel",
+        "Unending Despair",
+        "Spirit Visage"
+      ],
+      "why": "This is how most Mayhem players build him: Heartsteel is in 75% of builds, and Heartsteel, Unending Despair, Spirit Visage is the most common core (12.2% of games, 48.0% won). Take it when no ally can stand in front, or with Heavy Hitter, Goliath, Tank Engine, Lich Brain or Steel Your Heart, which turn health into damage or need Heartsteel. Heartsteel first: 900 health and an empowered attack of 70 + 6% of maximum health. Unending Despair third: 400 health, 50 armor, and a drain of 3% of bonus health from every enemy within 650 units every 4 seconds, in the same range as Demonic Ascension. Spirit Visage fourth: 50 magic resist, 400 health and 25% more healing on both drains. Riftmaker and Rylai's last keep ability power in the build; Rylai's slow holds enemies inside the drain. The rule against purely defensive items is for fragile champions; Swain fights in melee range and is built as a tank in most games, so it is not applied to this build. It wins no more than build A in either source (48.8% of 2,838 standard ARAM tank games against 50.1% of 6,520 bruiser games), which is why A stays the default."
+    },
+    {
+      "kind": "options",
+      "label": "THEY KEEP DIVING YOU: buy one 4th",
+      "items": [
+        "Banshee's Veil",
+        "Cosmic Drive"
+      ],
+      "why": "Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds. Cosmic Drive gives 70 ability power, 350 health, 25 ability haste and movement speed after each hit, which helps him walk out or stay on a target. Rylai's is already in both builds. Buy one in place of Liandry's in build A or Rabadon's in build B."
+    },
+    {
+      "kind": "options",
+      "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+      "items": [
+        "Void Staff"
+      ],
+      "why": "It ignores 40% of magic resist and gives 95 ability power. In build A it takes Spirit Visage's place; in build B, move it up from last."
+    },
+    {
+      "kind": "options",
+      "label": "VS BIG HEALING: buy 3rd",
+      "items": [
+        "Morellonomicon"
+      ],
+      "why": "75 ability power, 350 health and 15 ability haste. The drain ticks on every nearby enemy champion, so the healing cut stays on everyone near him for the whole ultimate."
+    },
+    {
+      "kind": "options",
+      "label": "AUG AP (Eureka, ADAPt): buy this 3rd",
+      "items": [
+        "Rabadon's Deathcap"
+      ],
+      "why": "Eureka gives ability haste equal to 30% of ability power; ADAPt raises ability power by 15%. With either, ability power is worth more per point. In build A, buy Rabadon's Deathcap in place of Liandry's; in build B, move it up to third."
+    },
+    {
+      "kind": "options",
+      "label": "AUG NAMES AN ITEM: buy that item",
+      "items": [
+        "Rabadon's Deathcap",
+        "Zhonya's Hourglass"
+      ],
+      "allow": [
+        "Zhonya's Hourglass"
+      ],
+      "why": "The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button."
+    }
+  ],
+  "basis": [
+    "arammayhem.com, Mayhem patch 16.24: Swain is built as a tank. Heartsteel is in 75% of builds and the common cores are Heartsteel, Unending Despair, Spirit Visage (12.2%, 48.0% won) and Heartsteel, Warmog's Armor, Unending Despair (6.1%, 48.9%). Among finished items Riftmaker wins the most, 49.5% in 40%. The page gives no game counts.",
+    "Blitz, standard ARAM without augments: the AP build (10,275 games, 50.0%) and the bruiser build (6,520 games, 50.1%) both open Rod of Ages, Rylai's Crystal Scepter, then Riftmaker or Liandry's Torment. The tank build won 48.8% of 2,838 games.",
+    "The game classes Swain as Mage and Support. The player's rule against purely defensive items is about fragile champions, and Swain is built as a tank in most Mayhem games, so the Heartsteel build is offered as build C through `allow`. Build A follows the standard ARAM bruiser build, every item of which carries ability power and health, plus Spirit Visage, which multiplies his ultimate's healing. Warmog's Armor and Thornmail are left out: neither is in his most common core, and Thornmail won 44 to 47% in standard ARAM.",
+    "Mercury's Treads are in 27% of Mayhem builds and 47 to 58% of standard ARAM builds. Builds A and C use them; build B, the damage build, uses Sorcerer's Shoes (53% won in 10% of standard bruiser builds).",
+    "Zhonya's Hourglass (23% of standard AP builds, 48% won) is left out of the builds because its effect is a button."
+  ]
+}

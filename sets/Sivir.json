@@ -1,0 +1,75 @@
+{
+ "champion": "Sivir",
+ "title": "Sivir",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["B. F. Sword"],
+   "why": "Builds into Yun Tal Wildarrows, the first item of build A. It is the most common start in Mayhem (16.1% of games) and in Blitz's crit builds (4,211 games). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["Yun Tal Wildarrows", "Berserker's Greaves", "Navori Flickerblade", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "Her most common core in both sources: Yun Tal Wildarrows, Navori Flickerblade, Infinity Edge is 9.6% of Mayhem games (50.3% won), and Yun Tal Wildarrows, Berserker's Greaves, Navori Flickerblade won 51.7% of 3,030 standard ARAM games. Boomerang Blade deals up to 320 plus 200% of bonus attack damage, and Ricochet's bounces deal 50% of attack damage, 87.5% on a crit. Yun Tal Wildarrows first: 50 attack damage, 45% attack speed, and crit chance that grows to 25%. Navori Flickerblade third: 40% attack speed, 25% crit chance, and each attack cuts the remaining cooldowns of Boomerang Blade, Ricochet and Spell Shield by 15%. Infinity Edge fourth, at 50% crit chance, for 75 attack damage and 30% crit damage. Lord Dominik's Regards fifth: 35% armor penetration and the fourth 25% of crit chance. Bloodthirster last: 80 attack damage, 15% life steal and a shield; it won 54% of the 19% of Blitz crit games that built it."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build B. Boots build into Berserker's Greaves, second."
+  },
+  {
+   "kind": "build",
+   "label": "B: COLLECTOR - enemy has 0-1 tanks",
+   "items": ["The Collector", "Berserker's Greaves", "Navori Flickerblade", "Infinity Edge", "Runaan's Hurricane", "Bloodthirster"],
+   "why": "Her second Mayhem core (The Collector, Navori Flickerblade, Infinity Edge: 5% of games, 52.1% won). The Collector's 10 lethality removes a fixed amount of armor, so it is worth most against enemies who buy none, and it gives 25% crit chance at once. Its execute at 5% health finishes targets that Boomerang Blade's return pass leaves low. Runaan's Hurricane fifth: the fourth 25% of crit chance, 40% attack speed, and two bolts per attack into a team without a front line; Blitz rates it in its top Mayhem tier on her."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 4th",
+   "items": ["Lord Dominik's Regards", "Blade of The Ruined King"],
+   "why": "Move Lord Dominik's Regards before Infinity Edge: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health; in build B it takes Runaan's Hurricane's place. Blade of The Ruined King deals 6% of current health per attack and has 10% life steal; it takes Bloodthirster's place. It is in 36% of her Mayhem builds, but those win 48.0%, the lowest of her five most built items, so it stays in this row."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every attack, bounce and Boomerang Blade cuts the target's healing. A player can hold only one of the two. In build B it takes Runaan's Hurricane's place. It is in 18% of her standard ARAM crit builds (51% won)."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Bloodthirster", "Maw of Malmortius", "Immortal Shieldbow"],
+   "why": "All three carry attack damage. Bloodthirster moves up from last. Maw of Malmortius against magic burst. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health and keeps the crit chance; it cannot be held together with Maw of Malmortius. Spell Shield blocks the ability that starts the dive and heals her for 80% of attack damage at rank 5; Navori Flickerblade brings it back sooner."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Blade of The Ruined King"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Zealot, Tank It Or Leave It, Soul Siphon and Critical Rhythm (25% each), all rated A- or better on her. Jeweled Gauntlet lets Boomerang Blade crit, for 145% plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments, and fill the slot that frees up with Bloodthirster, or with Blade of The Ruined King against tanks. Keep Navori Flickerblade: its cooldown effect does not depend on crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on her. It makes her melee and gives attack damage, attack speed, health and 20% life steal, and she now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "The Collector"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ on her and is in Blitz's top tier: buy Infinity Edge right after boots. With Upgrade Collector in build A, The Collector takes Bloodthirster's place."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Sivir wins 48.0% of games. The most common cores are Yun Tal Wildarrows, Navori Flickerblade, Infinity Edge (9.6% of games, 50.3% won) and The Collector, Navori Flickerblade, Infinity Edge (5%, 52.1% won).",
+  "Blitz, standard ARAM without augments: crit builds won 51.6% of 16,707 games. On-hit builds won 50.0% of 514 and attack damage builds 43.3% of 510. That queue has no augments.",
+  "Build A is the common core in both sources. Build B is the second Mayhem core, for teams with 0 or 1 tanks. On-hit has no build row: it is rare and wins less.",
+  "Statikk Shiv is in Blitz's top Mayhem tier but its Mayhem core wins 47.4% and its standard ARAM builds 43% to 48%; it is left out. Essence Reaver is in Blitz's top Mayhem tier but in 10% of standard ARAM crit builds; it is left out.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters."
+ ]
+}

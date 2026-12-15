@@ -1,0 +1,97 @@
+{
+ "champion": "Singed",
+ "title": "Singed",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Catalyst of Aeons"
+   ],
+   "why": "Catalyst of Aeons builds into Rod of Ages, the first item of every build below. It was the start in 17.1% of Mayhem games (51.5% won) and in 1198 Blitz AP games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Rod of Ages",
+    "Boots of Swiftness",
+    "Rylai's Crystal Scepter",
+    "Liandry's Torment",
+    "Warmog's Armor",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "This is the most common Mayhem core: Rod of Ages, Rylai's Crystal Scepter, Liandry's Torment in 18.8% of games, 53.7% won. Poison Trail ticks constantly, so Rod of Ages heals from the mana it spends, Rylai's slows every enemy the trail touches by 30%, and Liandry's burns each for 1% of maximum health per tick. Boots of Swiftness won 51.3% in Mayhem against 48.7% for Mercury's Treads; Singed's damage depends on being chased. Warmog's Armor and Jak'Sho add health and both resists; Warmog's won 58% of the 6% of Blitz AP games that bought it."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Rod of Ages",
+    "Mercury's Treads",
+    "Rylai's Crystal Scepter",
+    "Liandry's Torment",
+    "Force of Nature",
+    "Kaenic Rookern"
+   ],
+   "why": "Mercury's Treads give 20 magic resist and 30% tenacity; Rod of Ages, Mercury's Treads, Rylai's won 52.9% of 412 Blitz games. Force of Nature adds 55 magic resist and 400 health and won 57% of the 25% of Blitz AP games that bought it. Kaenic Rookern adds 80 magic resist and a magic shield worth 15% of maximum health."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Rod of Ages",
+    "Plated Steelcaps",
+    "Rylai's Crystal Scepter",
+    "Liandry's Torment",
+    "Thornmail",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Thornmail gives 75 armor and returns damage to attackers. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: one of these 5th",
+   "items": [
+    "Bloodletter's Curse",
+    "Void Staff"
+   ],
+   "why": "Only one can be held: both are in the Blight group. Bloodletter's Curse cuts magic resist by up to 30% and adds 400 health; it won 64% of the 3% of Blitz AP games that bought it, a small sample. Void Staff gives 40% magic penetration and 95 AP. Healing needs no item: Insanity Potion makes Poison Trail apply Grievous Wounds."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Lich Brain, Warlock...): 4th",
+   "items": [
+    "Riftmaker",
+    "Rabadon's Deathcap"
+   ],
+   "why": "For Lich Brain, Warlock Juicebox, Infernal Conduit and Phenomenal Evil, which reward AP. Riftmaker gives 350 health, 70 AP and AP equal to 2% of bonus health; it won 54% of the 10% of Blitz AP games that bought it. Rabadon's Deathcap raises AP by 30%; Poison Trail scales with 85% AP. Buy in place of Warmog's Armor."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Tank Engine...): 4th",
+   "items": [
+    "Warmog's Armor",
+    "Riftmaker"
+   ],
+   "why": "For Tank Engine, Mad Scientist, Celestial Body and Mosh Monster, which add or multiply health. Warmog's Armor adds 12% of bonus health from items and regenerates between fights. Riftmaker turns 2% of bonus health into AP."
+  },
+  {
+   "kind": "options",
+   "label": "AUG MANA (Blue Barrier, No Mana...)",
+   "items": [
+    "Winter's Approach",
+    "Blackfire Torch"
+   ],
+   "why": "Blue Barrier shields for the mana spent, and Poison Trail spends mana every second; No Mana, No Problem turns item mana into AP. Winter's Approach gives 500 mana and health equal to 15% of bonus mana; it won 58% of the 8% of Blitz AP games that bought it. Blackfire Torch gives 600 mana and 80 AP and burns every enemy the trail hits."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Rylai's Crystal Scepter is in 79% of Singed builds, Liandry's Torment in 67% and Rod of Ages in 49%; the core of all three won 53.7% against the champion's 49.8%. Heartsteel builds won 46.2%, so it is left out.",
+  "Blitz, standard ARAM without augments: the AP build won 53.1% of 4294 games, more than the Bruiser (50.7%, 2022 games) and Tank (50.0%, 1404 games) builds. All three builds here keep the AP core and change only the boots and the last two items for the enemy team.",
+  "Dead Man's Plate is in 29-48% of Blitz builds but won 47-48%; it is left out.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

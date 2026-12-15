@@ -1,0 +1,81 @@
+{
+ "champion": "Diana",
+ "title": "Diana",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of build A. It is the most common Mayhem start on her (18.31%, 51.36% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BRUISER - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Dusk and Dawn", "Riftmaker", "Unending Despair", "Void Staff"],
+   "why": "Heartsteel first: 900 health, and its stacking hit adds permanent health. Pale Cascade's shield grows by 18% of bonus health. Dusk and Dawn third: 60 ability power, 300 health, and after each ability the next attack deals bonus magic damage and applies on-hit effects twice; Moonsilver Blade gives attack speed after each spell. Riftmaker fourth: ability power equal to 2% of bonus health and up to 8% more damage in long fights. Unending Despair fifth: every 4 seconds in combat it deals 3% of bonus health to nearby enemies and heals her for 250% of that. Void Staff last for 40% magic penetration. Blitz: Heartsteel, Mercury's Treads, Dusk and Dawn won 66.7% of 105 games, a small sample."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Hextech Alternator", "Boots"],
+   "why": "Hextech Alternator builds into Stormsurge and Shadowflame, the first and third items of build B. Boots build into Sorcerer's Shoes. Blitz shows this start in 1,823 games of her AP build."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP BURST - our team has a frontline",
+   "items": ["Stormsurge", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Void Staff", "Banshee's Veil"],
+   "why": "For games where someone else stands in front. Stormsurge first: 90 ability power and a lightning strike after she deals 25% of a target's health within 2.5 seconds, which Crescent Strike, Lunar Rush and Moonfall do. Shadowflame third: magic damage crits for 120% against enemies below 40% health. Rabadon's Deathcap fourth raises all ability power by 30%. Void Staff fifth. Banshee's Veil last: 105 ability power and a spell shield. Blitz's standard-ARAM AP build won 47.3% of 6,490 games, below the tank and bruiser builds."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Spirit Visage", "Banshee's Veil"],
+   "why": "Kaenic Rookern gives 400 health, 80 magic resist and a magic shield; Blitz shows it at 61% won in 9% of tank builds. Spirit Visage raises Pale Cascade's shield and Unending Despair's healing by 25%. Take one in build A in place of Unending Despair. Build B moves Banshee's Veil up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Blitz shows them at 58% won in 19% of tank builds. Randuin's Omen cuts crit damage by 30%; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying. Thornmail also cuts the healing of attackers. Take one in build A in place of Unending Despair."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: buy one 4th",
+   "items": ["Morellonomicon", "Thornmail"],
+   "why": "Morellonomicon inflicts Grievous Wounds on all her magic damage and gives 75 ability power and 350 health. Thornmail cuts the healing of enemies who attack her, for build A against attack-based healers."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy this 5th",
+   "items": ["Liandry's Torment"],
+   "why": "Ability damage burns for 1% of the target's maximum health every 0.5 seconds over 3 seconds, and damage rises up to 6% in long fights. Blitz shows it at 63% won in 5% of bruiser builds, a small sample. It replaces Unending Despair in build A or Banshee's Veil in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 5th",
+   "items": ["Warmog's Armor", "Heartsteel"],
+   "why": "Goliath (35% bonus health), Tank Engine and Heavy Hitter (3.5% of maximum health per attack) are rated S to S- on her. Riftmaker, Unending Despair and Pale Cascade's shield all grow with bonus health. Warmog's Armor gives 1,000 health and 12% more health from items. Build B buys Heartsteel first."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Hollow Radiance", "Sunfire Aegis"],
+   "why": "Upgrade Immolate is rated S- on her and pays gold for each enemy burning; she fights among them after Moonfall. Only one of the two can be held, except with Icathia's Fall, a quest that needs both. Buy them in build A after Heartsteel."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Dusk and Dawn", "Stormsurge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen adds 4% of target maximum health and a heal to Dusk and Dawn's hit. Upgrade Stormsurge makes Stormsurge strike an area."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Diana wins 47.12%, tier C. The most common core is Heartsteel, Unending Despair, Riftmaker (7.7% of games, 49.9% won). The AP core Stormsurge, Shadowflame, Rabadon's Deathcap is in 3.8% at 50.5%. arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Tank won 53.9% of 1,097 games, Bruiser 52.7% of 809, AP 47.3% of 6,490 and On-Hit 46.0% of 198.",
+  "Build A joins the tank start to the bruiser core: Heartsteel first as most Mayhem players buy, then Dusk and Dawn and Riftmaker for ability power. It carries health, which the player's rule asks for in a melee fighter's default.",
+  "Build B is the AP burst build, which most standard-ARAM players buy but which wins least; it is for games where the team already has a frontline.",
+  "Hextech Rocketbelt and Zhonya's Hourglass are left out although Blitz rates them in her top tier: both are press-to-use items."
+ ]
+}

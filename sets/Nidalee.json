@@ -1,0 +1,64 @@
+{
+ "champion": "Nidalee",
+ "title": "Nidalee",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Blackfire Torch, the first items of both builds. 31% of Mayhem games start with it. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: JAVELIN BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Rabadon's Deathcap", "Shadowflame", "Horizon Focus", "Void Staff"],
+   "why": "Her damage is the human-form javelin: up to 487.5 + 162.5% AP at full range. A ratio that high gains most from raw AP, so Rabadon's Deathcap comes third; Luden's, Rabadon's, Shadowflame in that order won 48.3% in Mayhem against 45.8% with Shadowflame second. Luden's Echo adds 75 + 5% AP to the javelin hit. Shadowflame makes it strike for 120% below 40% health. Horizon Focus fifth adds 10% damage to targets hit from 600 units or more, which a full-range javelin always is."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Tanks survive the javelin. Liandry's burns 1% of maximum health every 0.5 seconds for 3 seconds; her cougar Swipe and Pounce hit every 1 to 3 seconds once she is close, which renews it. Blackfire Torch adds 4% AP per burning enemy. Void Staff fourth because tanks hold magic resist. Blackfire Torch, Liandry's, Shadowflame won 46.5% in 3.4% of Mayhem games, near her 47.4% average."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit, which keeps her at javelin range. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 92% of her damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. A critical full-range javelin is her largest hit. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A, Blitz tier 1) needs Stormsurge; buy it third. The Wooglet's Witchcap quest (S-, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Nidalee is tier C at 47.4% won. Luden's Echo, Shadowflame, Rabadon's Deathcap is in 22.7% of games (45.8%) and Luden's Echo, Stormsurge, Shadowflame in 15.4% (42.7%). Luden's Echo, Rabadon's Deathcap, Shadowflame in that order wins 48.3% in 4.2%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: 21,730 games at 49.6%. Rabadon's Deathcap wins 52%, the most among common items. Horizon Focus is in 22% of builds at 49%.",
+  "Build A uses the best-winning Mayhem order and leaves out Stormsurge, which wins less on her in both sources.",
+  "Build B is for teams with two or more tanks. Its Mayhem sample is 3.4% of games.",
+  "Zhonya's Hourglass is left out because its effect is a button. No purely defensive items, and no ally-healing items: her E heal is not the reason she is picked."
+ ]
+}

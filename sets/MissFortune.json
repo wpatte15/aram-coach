@@ -1,0 +1,81 @@
+{
+ "champion": "MissFortune",
+ "title": "Miss Fortune",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item of build A. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BURN - default, best vs tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Make It Rain deals 120% of ability power over its waves in an area and slows, and every wave renews both burns. Blackfire Torch first: 80 ability power, 600 mana and 20 ability haste, a burn of 60 + 6% of ability power over 3 seconds, and 4% more ability power for every enemy burning; Make It Rain and Bullet Time can burn all five. Liandry's Torment third: its burn is 1% of the target's maximum health every 0.5 seconds for 3 seconds, which is the damage that works on tanks, and it adds 300 health. Shadowflame fourth: 110 ability power, 15 magic penetration, and 20% more magic damage to enemies below 40% health. Rabadon's Deathcap fifth, when there is the most ability power to multiply; Bullet Time gains 350% to 450% of ability power. Void Staff last: 40% magic penetration once enemies have bought magic resist."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build B. Boots build into Berserker's Greaves. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - team lacks physical damage",
+   "items": ["The Collector", "Berserker's Greaves", "Axiom Arc", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "Bullet Time deals 1050% to 1350% of attack damage over its waves and each wave can critically strike, so every 10 attack damage adds 105 to 135 to a full channel. Double Up deals 100% of attack damage to two targets. The Collector first: 50 attack damage, 10 lethality, 25% crit chance, and an execute at 5% health. Axiom Arc third: 55 attack damage, 18 lethality and 20 ability haste, and each takedown refunds about 19% of Bullet Time's cooldown (120, 110 and 100 seconds by rank). Infinity Edge fourth: 75 attack damage, and 30% crit damage on the waves that crit. Lord Dominik's Regards fifth: 35% armor penetration and a third 25% of crit chance. Bloodthirster last: 80 attack damage, life steal and a shield."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: A, buy this 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last when two or more enemies buy magic resist. It ignores 40% of it, and the burns that do most of her damage in build A are magic damage."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: 1st in A, 2nd in B",
+   "items": ["Morellonomicon", "Mortal Reminder"],
+   "why": "Build A: Morellonomicon fourth, in place of Shadowflame. It cuts the healing of every enemy her magic damage touches, and Make It Rain covers an area. Build B: Mortal Reminder in place of Lord Dominik's Regards, with 30% armor penetration and the same crit chance. A player can hold only one of those two."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil", "Edge of Night", "Immortal Shieldbow"],
+   "why": "Build A: Rylai's Crystal Scepter adds a 30% slow to every wave of Make It Rain and 400 health with 65 ability power. Banshee's Veil blocks one ability every 40 seconds and gives 105 ability power and 40 magic resist. Build B: Edge of Night gives the same spell shield with 50 attack damage, 15 lethality and 250 health. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health and adds 25% crit chance. Banshee's Veil and Edge of Night cannot be held together."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT: B buys 1st, A (Gauntlet) 2nd",
+   "items": ["Infinity Edge", "Rite of Ruin"],
+   "why": "For It's Critical (50% crit chance) and for Soul Siphon, Twin Fire, Vulnerability, Zealot and Tank It Or Leave It (25% each), play build B and buy Infinity Edge second: every wave of Bullet Time can crit, and crit damage is worth the most when the chance came free. Jeweled Gauntlet is different: it lets every ability crit for 145% damage and gives 25% crit chance plus 4.5% per 100 ability power, so it fits build A. With it, buy Rite of Ruin fourth in place of Shadowflame: 55 ability power, 25% crit chance, and up to 20% more while casting."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): A, buy 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap gives 130 ability power and 30% more of all of it, so it shortens Make It Rain's cooldown (18 to 14 seconds) as well as raising its damage. Buy it before Liandry's Torment."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): B, one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Death's Dance"],
+   "why": "Draw Your Sword makes her attacks melee and gives attack damage, attack speed, health and 20% life steal, none of which build A uses. Play build B. She now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Immortal Shieldbow's shield is larger on melee champions (400 to 700). Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge", "Rabadon's Deathcap"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector and Upgrade Infinity Edge mean build B. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass. Zhonya's Hourglass is not in this set because its effect is a button, so the quest cannot be finished from these rows alone."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Miss Fortune wins 50.7% of games. The most common core is Blackfire Torch, Liandry's Torment, Shadowflame (19.7% of games, 50.4% won). Blackfire Torch is in 60.4% of builds (52.0% won) and Liandry's Torment in 59.4% (51.6% won). The Collector is in 37.4% (47.0% won) and Infinity Edge in 27.2% (47.3% won).",
+  "Blitz, standard ARAM without augments: crit with lethality won 53.5% of 8,688 games, lethality 52.8% of 8,208, crit 51.0% of 11,545 and ability power 50.4% of 3,961.",
+  "The two sources disagree. Build A follows Mayhem because the set is for Mayhem, and the augments rated highest on her there add ability haste or ability damage (Infinite Recursion, Back to Basics, Jeweled Gauntlet, Eureka). The Mayhem page gives no game counts, so the five point gap between Blackfire Torch and The Collector is an indication and not a measured result.",
+  "Build B is the standard ARAM build: The Collector, Berserker's Greaves, Axiom Arc won 54.9% of 2,967 games. Serylda's Grudge is in 77% of lethality builds (53% won) and is left out for Lord Dominik's Regards (55% won in crit with lethality builds), because only one of the two can be held and Bullet Time uses the crit chance.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters. Zhonya's Hourglass is in no row because its effect is a button."
+ ]
+}

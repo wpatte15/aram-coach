@@ -1,0 +1,64 @@
+{
+ "champion": "Hwei",
+ "title": "Hwei",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item, and is the most common Mayhem start on him (32% of games). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Rabadon's Deathcap", "Shadowflame", "Void Staff"],
+   "why": "Each damaging spell from Subject: Disaster and Torment renews both burns, and Molten Fissure and his signature hit areas, so the burns reach several enemies. Blackfire Torch first: 80 ability power, 20 ability haste, 600 mana, and 4% more ability power for each burning champion. Liandry's Torment third: a burn of 1% of maximum health every 0.5 seconds and up to 6% more damage after 3 seconds of fighting. Rabadon's Deathcap fourth: the Blackfire, Liandry's, Rabadon's core won 57.1% in Mayhem against 53.2% with Shadowflame third. Shadowflame fifth for 20% more damage on enemies below 40% health. Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy one 4th",
+   "items": ["Void Staff", "Cryptbloom"],
+   "why": "Only one can be held. Void Staff ignores 40% of magic resist and gives 95 ability power. Cryptbloom ignores 30% and gives 75 ability power and 20 ability haste, and a takedown heals him and nearby allies. Move one up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health and slows by 30% on every ability hit; in standard ARAM it won 53% of the 7% of builds that bought it. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every damaging spell applies Grievous Wounds. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, so move Rabadon's Deathcap up to third, ahead of Liandry's Torment."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Shadowflame and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button. Upgrade Zhonya's improves the button and is not worth taking.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Hwei wins 52.6%. The most common core is Blackfire Torch, Liandry's Torment, Shadowflame (25.0% of games, 53.2% won). Blackfire, Liandry's, Rabadon's Deathcap is rarer (6.7%) and won 57.1%. Luden's Echo cores won 49.2%. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments, 14,232 games: Blackfire Torch, Sorcerer's Shoes, Liandry's Torment won 51.5% of 2,416 games. Luden's Echo, Sorcerer's Shoes, Shadowflame won 42.5% of 1,147.",
+  "The set has one build. Build A is the Mayhem burn core with Rabadon's Deathcap moved ahead of Shadowflame, as in the better-winning variant. No Luden's Echo build is offered because both sources show it winning less.",
+  "Zhonya's Hourglass is in 7% of standard ARAM builds and won 48%. It is left out because its effect is a button.",
+  "No purely defensive items, as the player decided for damage champions. Pool of Reflection can shield allies, but not often enough for ally items."
+ ]
+}

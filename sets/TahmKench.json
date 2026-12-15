@@ -1,0 +1,106 @@
+{
+ "champion": "TahmKench",
+ "title": "Tahm Kench",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 52.7% of Mayhem games (54.7% won) and in 3266 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Warmog's Armor",
+    "Riftmaker",
+    "Unending Despair",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Tongue Lash deals 4% of bonus health plus 1.5% of AP per 100 bonus health on top of 100% AP, and An Acquired Taste adds damage from total health, so health is his damage. Riftmaker third gives 350 health, 70 AP and AP equal to 2% of bonus health; Heartsteel, Warmog's Armor, Riftmaker won 55.0% in Mayhem against 49.9% for the more common Unending Despair core. Unending Despair then drains 3% of bonus health from every enemy nearby. Jak'Sho last gives 45 armor and 45 magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Spirit Visage",
+    "Riftmaker"
+   ],
+   "why": "Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health. Spirit Visage adds 50 magic resist and raises healing by 25%, which applies to Tongue Lash's heal and Thick Skin's grey-health heal; on Blitz, Heartsteel, Mercury's Treads, Spirit Visage won 52.6% of 1704 games. Riftmaker last for damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Warmog's Armor",
+    "Unending Despair",
+    "Frozen Heart",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Unending Despair gives 50 armor. Tahm Kench uses mana, so Frozen Heart's 400 mana is used, and it slows the attack speed of every enemy within 700 units by 20%. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Morellonomicon"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack him. Tahm Kench deals 72% of his damage as magic damage, so Morellonomicon applies the cut through Tongue Lash and Abyssal Dive and adds 350 health and 75 AP."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Lich Brain, BEES!!!): buy 4th",
+   "items": [
+    "Rabadon's Deathcap",
+    "Liandry's Torment"
+   ],
+   "why": "For Lich Brain (AP equal to 4% of bonus health), BEES!!! (70% AP), ADAPt and Back to Basics. Tongue Lash scales with 100% AP and Abyssal Dive with 150% AP, and Blitz rates Rabadon's Deathcap tier 1 on Tahm Kench in Mayhem. Liandry's Torment burns for 1% of maximum health per tick and adds 300 health. Buy in place of Unending Despair."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Sheen / Ethereal Weapon",
+   "items": [
+    "Dusk and Dawn"
+   ],
+   "why": "Upgrade Sheen adds 4% of the target's maximum health to Spellblade hits and heals 3.5% of it. Dusk and Dawn applies on-hit effects a second time after each ability and gives 300 health and 60 AP. Blitz rates it tier 1 on Tahm Kench in Mayhem, and it won 55% of the 6% of Blitz games that bought it. Buy it 3rd."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): 4th",
+   "items": [
+    "Titanic Hydra",
+    "Overlord's Bloodmail"
+   ],
+   "why": "For Heavy Hitter, Goliath, Tank Engine, Mad Scientist and Celestial Body. Titanic Hydra adds 1% of maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed, the passive alone justifies it. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Hollow Radiance won 55% of the 5% of Blitz games that bought it. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Tahm Kench is tier S+ with 55.2% won. The common core Heartsteel, Warmog's Armor, Unending Despair is in 30.8% of games but won 49.9%; Heartsteel, Warmog's Armor, Riftmaker (5.2%) won 55.0%. The site gives no game counts, so that gap is not measured; build A takes Riftmaker because Tongue Lash scales with both AP and bonus health.",
+  "Blitz, standard ARAM without augments: the Tank build won 50.6% of 11359 games; Heartsteel, Mercury's Treads plus Warmog's Armor won 54.1% of 868 and plus Spirit Visage 52.6% of 1704.",
+  "Thornmail is in 31% of Mayhem builds but those won 43.7%, and Spirit Visage 46.6%; both are kept out of build A. Thornmail is kept for the healing row.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

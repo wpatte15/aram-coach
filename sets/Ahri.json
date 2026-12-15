@@ -1,0 +1,64 @@
+{
+ "champion": "Ahri",
+ "title": "Ahri",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Blackfire Torch, the first items of both builds. 31% of Mayhem Ahri games start with it. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "Luden's Echo adds 75 + 5% AP to the first ability that lands and splits to nearby enemies; Q, W and E each start a new trigger. Shadowflame adds 110 AP and 15 magic penetration and makes her damage strike for 120% on targets below 40% health, which is where Spirit Rush finishes them. Rabadon's Deathcap fourth, when there is ability power to multiply by 30%. Stormsurge fifth: a full combo takes a quarter of a fragile target's health within 2.5 seconds. Void Staff last, once enemies have built magic resist. Her Q return is true damage (26% of her damage) and needs no penetration."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Against tanks, burst runs out before their health does. Liandry's burns 6% of maximum health over 3 seconds and her Q passes twice, W hits three times and R hits three times, so the burn stays on. Blackfire Torch adds 4% ability power per burning enemy. Void Staff third because tanks hold magic resist from their first items."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Cosmic Drive", "Rylai's Crystal Scepter"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability, such as a hook or engage spell. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit, which helps her keep range. Rylai's gives 65 AP and 400 health and slows every target her abilities hit by 30%. All three are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist, which is worth more than Rabadon's Deathcap once two or more enemies hold a magic resist item."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches. W and R hit several targets, so the cut spreads across a fight."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage, a larger gain than another ability power item once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+) needs Stormsurge; buy it second. The Wooglet's Witchcap quest (S-) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: the most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (15.4% of games, 52.9% won). Luden's Echo, Shadowflame, Stormsurge is second (12.2%, 50.5%). Malignance, Shadowflame, Rabadon's Deathcap wins 53.1% in 7.1% of games. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: 22,718 games at 50.8%; Luden's Echo is first in 71% and Shadowflame is in 74%. Rabadon's Deathcap wins 52% there, the most among common items.",
+  "Build A follows the most common Mayhem core. Malignance was left out: it wins about the same and its zone needs the ultimate, which Ahri has on a 100 to 140 second cooldown.",
+  "Build B uses burn items for teams with two or more tanks. Blackfire Torch won 55% in 5% of standard ARAM games, a small sample.",
+  "Zhonya's Hourglass is in 27% of standard ARAM builds and is left out because its effect is a button. No purely defensive items; the dive row holds ability power items."
+ ]
+}

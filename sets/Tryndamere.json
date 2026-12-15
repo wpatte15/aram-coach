@@ -1,0 +1,81 @@
+{
+ "champion": "Tryndamere",
+ "title": "Tryndamere",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Vampiric Scepter", "Dagger", "Dagger"],
+   "why": "Vampiric Scepter builds into Blade of The Ruined King, the first item of build A. The two Daggers build into Berserker's Greaves and Blade of The Ruined King. arammayhem.com shows Dagger and Vampiric Scepter as a common start (56.65% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT ON-HIT - default",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Phantom Dancer", "Infinity Edge", "Experimental Hexplate", "Bloodthirster"],
+   "why": "Blade of The Ruined King first: it is in 61.5% of his Mayhem builds and in every leading core, and its 9% current-health hit and 10% life steal work on every target. Phantom Dancer (65% attack speed, 25% crit chance) third and Infinity Edge (30% crit damage) fourth: Fury raises his crit chance, so the crit damage pays off early. Experimental Hexplate fifth for 450 health, 30 ultimate haste on Undying Rage (120/100/80s) and 50% attack speed for 8 seconds after each cast, which is the window in which he cannot die. Bloodthirster last: 80 attack damage and 15% life steal, with excess healing turned into a shield."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. Ruby Crystal builds into Heartsteel. Blitz shows this start in 158 games of the AD build."
+  },
+  {
+   "kind": "build",
+   "label": "B: HEARTSTEEL - our team has no frontline",
+   "items": ["Heartsteel", "Mercury's Treads", "Blade of The Ruined King", "Phantom Dancer", "Infinity Edge", "Death's Dance"],
+   "why": "For games where he has to stand at the front for long fights. Heartsteel gives 900 health and its stacking hit adds permanent health. Blade of The Ruined King third. Phantom Dancer and Infinity Edge keep his crit damage. Death's Dance last delays 30% of damage taken. In Mayhem the Heartsteel cores win 47.8% to 50.2%, below the 53.4% to 55.8% of the cores without it, so this is not the default. Blitz's standard-ARAM AD build won 57.1% of 973 games."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Wit's End", "Maw of Malmortius"],
+   "why": "Mercury's Treads in place of Berserker's Greaves. Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on-hit. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield. Buy one fourth. Infinity Edge and Experimental Hexplate move back one place, and Bloodthirster drops out."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Death's Dance", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Death's Dance gives 60 attack damage and 50 armor. Randuin's Omen cuts crit damage by 30% against crit marksmen; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: swap Bloodthirster for",
+   "items": ["Lord Dominik's Regards"],
+   "why": "35% armor penetration and up to 15% more damage against enemies with bonus health. Blitz rates it in his top tier, and it is in 21% of his standard-ARAM crit builds (57% to 58% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 5th. VS SHIELDS: 5th",
+   "items": ["Mortal Reminder", "Serpent's Fang"],
+   "why": "Mortal Reminder gives 30% armor penetration and 25% crit chance and inflicts Grievous Wounds on every physical hit. Serpent's Fang halves the shields of enemies he damages. Buy either in place of Experimental Hexplate in build A, or of Death's Dance in build B. Only one of Mortal Reminder and Lord Dominik's Regards can be held."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT: IE 2nd, Kraken for PD",
+   "items": ["Infinity Edge", "Kraken Slayer"],
+   "why": "For Zealot, Soul Siphon, Critical Rhythm and Tank It Or Leave It (25% crit chance each). With 25% from the augment and Fury's crit chance, Infinity Edge comes second. Phantom Dancer's 25% crit chance may then go past 100% with Infinity Edge, so Kraken Slayer (40% attack speed and a bonus hit every third attack) takes its place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): build B",
+   "items": ["Heartsteel", "Overlord's Bloodmail"],
+   "why": "Goliath (35% bonus health) is rated S on him at arammayhem.com, and Tank Engine stacks health per takedown. Heartsteel and Overlord's Bloodmail (2.5% of bonus health as attack damage) both grow with the multiplied health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "Death's Dance", "The Collector", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ on him. Ravenous Hydra gives 12% life steal and a cleave; Upgrade Ravenous Hydra raises the life steal to 20%. Its press-to-use part is not needed for its stats and cleave to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Tryndamere wins 50.89%. Blade of The Ruined King and Infinity Edge are each in 61.5% of builds. The best-won cores are Blade of The Ruined King, Phantom Dancer, Infinity Edge (2.8% of games, 55.8% won) and with Navori Flickerblade (2.6%, 53.4%). arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Crit/On-Hit won 58.8% of 2,396 games, Crit 56.9% of 2,647, AD 57.1% of 973 and On-Hit 56.6% of 903. The leading core is Berserker's Greaves, Blade of The Ruined King, Phantom Dancer (768 games, 57.8% won).",
+  "Build A follows that core and adds Experimental Hexplate in fifth for health, as the player's rule for melee fighters requires. Hexplate is in Blitz's top Mayhem tier for him, and its ultimate haste shortens Undying Rage.",
+  "Build B keeps Heartsteel, which 35% of Mayhem players buy, for games without a frontline. Its Mayhem cores win less than the crit cores, so it is the alternative.",
+  "Stridebreaker is left out: Blitz rates it in the top tier, but Experimental Hexplate gives the same health with ultimate haste that fits his kit. Sterak's Gage and Black Cleaver are in Blitz's lowest tiers on him."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "champion": "Belveth",
+ "title": "Bel'Veth",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Hearthbound Axe"],
+   "why": "Builds into Kraken Slayer, the first item: 20 attack damage and 20% attack speed. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT - default",
+   "items": ["Kraken Slayer", "Mercury's Treads", "Blade of The Ruined King", "Death's Dance", "Titanic Hydra", "Wit's End"],
+   "why": "Her passive gives attack speed that grows with every takedown, so effects that trigger per attack are worth more on her than on other fighters. Kraken Slayer first: 45 attack damage, 40% attack speed, and every third attack deals 150 to 200 bonus damage, up to 75% more against low-health targets. Blade of The Ruined King second: 25% attack speed, 10% life steal and 9% of the target's current health on every attack. It is in her most common core in both data sources. Death's Dance third: 60 attack damage, 50 armor, and 30% of the damage she takes is delayed and removed by a takedown. Endless Banquet's true form adds health equal to 120% of bonus attack damage, so the 145 attack damage on these three items is also about 170 health. Titanic Hydra fourth: 600 health, and each attack adds 1% of her maximum health to the target and 3% to the enemies behind it, in a mode where five enemies stand in one lane. Its press-to-use part is not needed for the item to be worth buying. Wit's End last: 50% attack speed, 45 magic resist, 20% tenacity and 45 magic damage on-hit."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 3rd",
+   "items": ["Wit's End", "Maw of Malmortius"],
+   "why": "Move Wit's End up from last to third. Maw of Malmortius gives 60 attack damage, 40 magic resist and a shield of 200 plus 150% of bonus attack damage against magic below 30% health; buy it in place of Death's Dance when nearly all the enemy damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 5th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Death's Dance is already third. Buy one of the others in place of Wit's End. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Jak'Sho gives 350 health and 45 of each resist, for teams with one strong mage."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy this 4th",
+   "items": ["Terminus"],
+   "why": "35% attack speed, 30 magic damage on-hit, and after six attacks 30% armor and magic penetration and 18 to 24 of each resist. Blade of The Ruined King and Kraken Slayer already deal with large health pools; Terminus removes the resistances. Buy it in place of Titanic Hydra."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 1st item. VS SHIELDS: 2nd",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy she deals physical damage to and carries 450 health, so it can take Titanic Hydra's place and the build keeps a health item. Serpent's Fang halves the shields of enemies she damages; buy it in place of Wit's End."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Dual Wield, Typhoon): one 4th",
+   "items": ["Guinsoo's Rageblade", "Terminus"],
+   "why": "Dual Wield and Typhoon fire an extra bolt on each attack that applies on-hit effects, and Third Times the Harm and Take'em Down Down Down also trigger per attack. Each on-hit item is then counted more than once per attack. Guinsoo's Rageblade adds 30 magic damage on-hit, up to 32% attack speed, and a phantom hit that applies on-hit effects again. Terminus adds 30 magic damage on-hit and penetration. Buy one in place of Titanic Hydra."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy one 3rd",
+   "items": ["Infinity Edge", "Immortal Shieldbow"],
+   "why": "For It's Critical (50% crit chance) and for Soul Siphon, Double Tap, Tank It Or Leave It, Zealot, Twin Fire and Critical Rhythm (25% each). Infinity Edge adds 25% chance and 30% crit damage, which is worth the most when the chance came free. Immortal Shieldbow adds 25% chance and a shield of 400 to 700 below 30% health. With Double Tap, critical strikes apply on-hit effects a second time, so buy both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH, Heavy Hitter: buy one 3rd",
+   "items": ["Heartsteel", "Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "Heavy Hitter adds 3.5% of maximum health to every basic attack, which her attack speed multiplies. Tank Engine and Goliath also raise maximum health. Heartsteel gives 900 health and grows. Titanic Hydra moves up from fourth; its damage is a share of maximum health. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage, and her true form turns attack damage back into health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "The Collector", "Ravenous Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40%; Death's Dance is already in the build. Upgrade Ravenous Hydra raises its life steal to 20%; Ravenous Hydra then replaces Titanic Hydra, because a player can hold only one of them. Ultra Hydra is a quest to own Titanic Hydra, Ravenous Hydra and Profane Hydra and lifts that limit. The press-to-use parts of the Hydras are not needed for either augment."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Bel'Veth wins 55.4% of games. The most common core is Kraken Slayer, Blade of The Ruined King, Death's Dance (11% of games). Blade of The Ruined King is in 76% of builds, Kraken Slayer in 63%, Death's Dance in 43%, Wit's End in 27% and Heartsteel in 24%. The page's win rates for her items are all between 43% and 49%, below her overall rate, so they are used only to compare items with each other.",
+  "Blitz, standard ARAM without augments: on-hit builds won 59.7% of 3,244 games. AD builds with Immortal Shieldbow and Trinity Force won 54.8% of 542, bruiser builds 53.4% of 249 and AP builds 54.5% of 146. The set has one build row because on-hit leads with by far the largest sample.",
+  "Build A is the common Mayhem core with Wit's End, which is in 57% of standard on-hit builds (60% won), and Titanic Hydra for the player's rule that a melee fighter's default build has health.",
+  "Titanic Hydra was chosen over Heartsteel, which has the lowest Mayhem win rate of her five most built items (43.5%), and over Trinity Force, which won 56% in standard on-hit builds against 59.7% for the build type. Titanic Hydra itself is in 11% of the 249 standard bruiser games, so its place here is reasoning from her attack speed and not a measured result.",
+  "Immortal Shieldbow is in 34% of standard on-hit builds (59% won). It is in the crit augment row, where its crit chance adds to chance the player already has."
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "champion": "Akali",
+ "title": "Akali",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Hextech Alternator", "Boots"],
+   "why": "Hextech Alternator builds into Stormsurge and Shadowflame, the first ability power items of build A. Boots build into Sorcerer's Shoes. This start was used in 4,392 Blitz ability power games."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BURST - default",
+   "items": ["Stormsurge", "Sorcerer's Shoes", "Shadowflame", "Lich Bane", "Rabadon's Deathcap", "Void Staff"],
+   "why": "87% of her damage in ARAM is magic. Five Point Strike (60% AP) has a 1.5 second cooldown, Shuriken Flip totals 110% AP, and Perfect Execution deals up to 90% AP on low-health targets. Stormsurge first: a full combo takes a quarter of a fragile target's health within 2.5 seconds, which triggers a lightning strike for 125 + 10% AP. Shadowflame third: 110 AP, 15 magic penetration, and 120% damage below 40% health, where the ultimate's recast deals its most. Lich Bane fourth: after each ability her next attack deals 75% base AD + 40% AP, and Five Point Strike can be cast every 1.5 seconds. Rabadon's Deathcap fifth, when there is ability power for its 30% to multiply. Void Staff last, once enemies hold magic resist."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Haunting Guise"],
+   "why": "Haunting Guise builds into Riftmaker and Liandry's Torment, the first two items of build B. It gives 200 health and 30 AP. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: RIFTMAKER - enemy has 2+ tanks",
+   "items": ["Riftmaker", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Against tanks, burst runs out before their health does. Riftmaker first: 350 health, 70 AP plus 2% of bonus health, up to 8% more damage after 4 seconds in combat and then 10% omnivamp; it is in 81% of Blitz bruiser builds. Liandry's Torment third: 300 health, and every ability hit burns 1% of maximum health every 0.5 seconds for 3 seconds, which Five Point Strike renews. Void Staff fourth because tanks hold magic resist from their first items. Rabadon's Deathcap fifth and Shadowflame last."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Rylai's Crystal Scepter", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 AP and 40 magic resist and blocks one ability every 40 seconds. Rylai's Crystal Scepter gives 65 AP and 400 health and slows every target her abilities hit by 30%. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit. All three are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy her magic damage touches, and adds 75 AP and 350 health. In build A it takes Lich Bane's place; in build B, Shadowflame's."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: A buys 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last in build A. It ignores 40% of magic resist, which is worth more than Shadowflame once two or more enemies hold a magic resist item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: buy 4th and 5th",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com, Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more while she casts, and Five Point Strike every 1.5 seconds keeps it at the cap. Infinity Edge adds 25% chance and 30% crit damage, and its 75 AD adds to Five Point Strike (65% AD) and Shuriken Flip (100% AD). They take the places of Lich Bane and Void Staff in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Lich Bane", "Rabadon's Deathcap"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Stormsurge is A+ on arammayhem.com and Blitz tier 1; in build B buy Stormsurge third. Upgrade Sheen upgrades every Spellblade item, so Lich Bane in build A counts. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Akali wins 44.2%. The most common core is Hextech Gunblade, Shadowflame, Rabadon's Deathcap (7.4% of games, 45.5% won), and Hextech Rocketbelt opens most of the others. Shadowflame is in 72.9% of builds and Stormsurge in 38.6%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: ability power builds won 43.6% of 9,702 games, tank builds 47.3% of 620 and bruiser builds 43.9% of 172. The data shows no attack damage build for Akali, so this set has no attack damage build.",
+  "Hextech Gunblade, Hextech Rocketbelt and Zhonya's Hourglass are left out because their effects are buttons, though they open or fill most public builds. Stormsurge opens build A in their place; it is in 53% of Blitz ability power builds and is Blitz tier 1.",
+  "Build B uses Riftmaker, the bruiser build's main item, with burn and penetration for teams with tanks. The tank build's Heartsteel, Unending Despair and Warmog's Armor are left out under the player's rule: Akali is an assassin only, and those items are purely defensive."
+ ]
+}

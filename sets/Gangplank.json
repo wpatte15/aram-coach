@@ -1,0 +1,76 @@
+{
+ "champion": "Gangplank",
+ "title": "Gangplank",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Sheen", "Long Sword"],
+   "why": "Sheen builds into Essence Reaver, the first item of both builds, and adds 100% of base attack damage to Parrrley, which applies on-hit effects. Long Sword builds into Caulfield's Warhammer, another part of Essence Reaver. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["Essence Reaver", "Ionian Boots of Lucidity", "The Collector", "Infinity Edge", "Lord Dominik's Regards", "Edge of Night"],
+   "why": "Essence Reaver first: Parrrley is on a 4.5 second cooldown and each cast triggers Spellblade for 125% of base attack damage and returns mana. It also gives 25% crit chance and 20 ability haste. Parrrley can critically strike, and a Powder Keg spreads the attack's damage to everyone in its area, so crit chance and crit damage raise both. The Collector second: 50 attack damage, 25% crit chance, 10 lethality, and an execute below 5% health that keg and Cannon Barrage damage can trigger. Infinity Edge third, when 75% crit chance is there for its 30% crit damage. Lord Dominik's Regards fourth: crit chance reaches 100% and 35% armor penetration applies to every enemy a keg hits. Edge of Night last: 250 health, 15 lethality and a spell shield that blocks one ability every 40 seconds. It is the health item of this build; he fights from Parrrley's range, so one is enough."
+  },
+  {
+   "kind": "build",
+   "label": "B: ULT RESETS - enemy has 0-1 tanks",
+   "items": ["Essence Reaver", "Ionian Boots of Lucidity", "The Collector", "Infinity Edge", "Axiom Arc", "Hubris"],
+   "why": "Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none, and Lord Dominik's Regards adds no damage against targets without bonus health. Axiom Arc fourth: each takedown within 3 seconds of damaging the enemy refunds 15% of Cannon Barrage's cooldown plus 0.15% per point of lethality, about 19% with The Collector. Cannon Barrage damages an area for several seconds, so most takedowns in a fight count. Hubris last: 55 attack damage, 18 lethality and more attack damage after each kill. Crit chance stays at 75%. This build has no health. With the augment Back to Basics the ultimate is sealed and Axiom Arc's refund does nothing: play build A."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy this 3rd in build A",
+   "items": ["Lord Dominik's Regards"],
+   "why": "Move it up, before Infinity Edge. 35% armor penetration is worth more the more armor the target has, and Giant Slayer adds up to 15% damage against enemies with 1500 bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 1st item. VS SHIELDS: 2nd",
+   "items": ["Mortal Reminder", "Serpent's Fang"],
+   "why": "Mortal Reminder takes Lord Dominik's Regards' place in build A, with 30% armor penetration and the same crit chance; a player can hold only one of the two. In build B it replaces Hubris. Parrrley, kegs and attacks all apply its healing cut. Serpent's Fang halves the shields of every enemy he damages, and kegs and Cannon Barrage reach all of them. Buy it in place of the last item."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then this 4th",
+   "items": ["Mercury's Treads", "Maw of Malmortius"],
+   "why": "Mercury's Treads give 20 magic resist in place of Ionian Boots' 10 ability haste. Remove Scurvy already cures crowd control, so the tenacity matters less than the resist. Maw of Malmortius gives 60 attack damage, 40 magic resist and a shield of 200 plus 150% of bonus attack damage against magic when he drops below 30% health. Buy it in place of the last item of the build."
+  },
+  {
+   "kind": "options",
+   "label": "VS DIVERS OR MOSTLY PHYSICAL: buy one 4th",
+   "items": ["Immortal Shieldbow", "Death's Dance", "Plated Steelcaps"],
+   "why": "Immortal Shieldbow shields for 400 to 700 when he drops below 30% health and has 25% crit chance, so in build A it takes Lord Dominik's Regards' place and crit chance stays at 100%. Death's Dance gives 60 attack damage and 50 armor and delays 30% of the damage he takes; it takes the last item's place. Plated Steelcaps cut basic attacks by 10%, for teams of attackers. Immortal Shieldbow cannot be held together with Maw of Malmortius."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Serylda's Grudge", "Axiom Arc", "Hubris"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Jeweled Bracelet, Zealot, Tank It Or Leave It, Twin Fire, Soul Siphon and Vulnerability (25% each). Infinity Edge's crit damage is worth the most when the chance came free. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments, and stop buying crit items at 100%. Serylda's Grudge fills the freed slot against tanks, with the 35% armor penetration of Lord Dominik's Regards and no crit chance. Axiom Arc or Hubris fills it against teams without tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ULT (Jeweled Bracelet, DOOM): buy 3rd",
+   "items": ["Axiom Arc", "Experimental Hexplate"],
+   "why": "For Jeweled Bracelet, which lets Cannon Barrage critically strike for 145% plus Infinity Edge's bonus, and for Pentakill: DOOM, Ultimate Recursion and other augments that make the ultimate stronger or more frequent. Axiom Arc refunds part of its cooldown on each takedown. Experimental Hexplate gives 30 ultimate haste and 450 health. Buy one, not both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item 1st",
+   "items": ["The Collector", "Infinity Edge", "Essence Reaver"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. All three are in both builds, so only the order changes. Upgrade Sheen works with Essence Reaver: Spellblade then adds 4% of the target's maximum health and heals him for 3.5% of it on every Parrrley."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Gangplank wins 48.0% of games. The most common core is Essence Reaver, The Collector, Infinity Edge (23.3% of games, 50.5% won). The Collector is in 87% of builds, Infinity Edge in 82%, Essence Reaver in 65% and Lord Dominik's Regards in 53%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: crit builds won 51.7% of 10,137 games. Builds with the same core and Axiom Arc in 67% of them won 54.2% of 2,811. Builds that open with Trinity Force and Axiom Arc won 44.8% of 377, and AP builds 52.5% of 280.",
+  "Both builds use the common core in the common order. Build A adds Lord Dominik's Regards, as most players do. Build B adds Axiom Arc and Hubris, after the second Blitz build type.",
+  "Edge of Night is in build A because of the player's rule that a melee fighter's default build has health. No public core for this champion has a health item, and Blitz rates Sterak's Gage, Black Cleaver, Sundered Sky and Heartsteel in its lowest Mayhem tiers here. Edge of Night is in its second tier and carries lethality, so it is placed last.",
+  "Trinity Force is left out: in standard crit builds it won 49% against 53% for Essence Reaver, and a player can hold only one of the two.",
+  "Immortal Shieldbow is in 23% of standard crit builds (52% won). It is in the diving row and not in a build, because a fifth crit item puts crit chance above 100%. The AP build has no row: its sample is small and its damage comes from Cannon Barrage alone."
+ ]
+}

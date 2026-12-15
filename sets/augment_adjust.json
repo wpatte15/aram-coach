@@ -1,0 +1,10 @@
+{
+ "about": "Our own judgment of augments, applied on top of augments.json when the shop rows are written. skip leaves an augment out of the rows. first puts it at the front of its tier. An entry under all applies to every champion whose ranking holds the augment. An entry under a champion applies to that champion and wins over all. Run python -m aramcoach.sets after a change.",
+ "all": {
+  "skip": {
+   "Heavy Hitter": "2026-12-15. The player finds it weak even at 10,000 health. In their matches, 80 holders set against the same champion without it dealt 156 more physical damage to champions per minute (plus or minus 135) and no measurable change in total damage, and won 41 of 82. A tank lands too few attacks for 3.5% of maximum health per attack to matter. Both public sources rate it highly."
+  },
+  "first": {}
+ },
+ "champions": {}
+}

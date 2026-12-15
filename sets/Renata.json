@@ -1,0 +1,74 @@
+{
+ "champion": "Renata",
+ "title": "Renata Glasc",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer and Imperial Mandate, the first and third items. Tear of the Goddess builds into Whispering Circlet. It is the most common Mayhem start (14.8% of games, 54.0% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Ionian Boots of Lucidity", "Imperial Mandate", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water"],
+   "why": "Loyalty Program sends two missiles that shield every ally they pass for 50 to 110 plus 50% of ability power, on a 10 to 14 second cooldown. Moonstone Renewer first: each shield chains 35% of its strength to another ally, and it gives 20 ability haste. Imperial Mandate third: Handshake roots, which marks the target as 7% Vulnerable and gives Handshake 20 more ability haste; it is in 51% of standard heal and shield builds (56% won). Whispering Circlet fourth for heal and shield power. Ardent Censer fifth: shielded allies gain 25% attack speed and 20 magic damage per hit, which adds to the attack speed from Bailout. Staff of Flowing Water last: 45 ability power to her and each shielded ally."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer and Bailout only help allies who basic attack. Echoes of Helia stores 35% of the damage from Handshake and Loyalty Program and adds it to the next shield as a heal."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team needs damage",
+   "items": ["Malignance", "Ionian Boots of Lucidity", "Imperial Mandate", "Liandry's Torment", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Malignance first for 90 ability power, 15 ability haste and 20 ultimate haste on Hostile Takeover's 110 to 150 second cooldown. Its burning zone needs ultimate damage and Hostile Takeover deals none, so the zone does not appear. Imperial Mandate third for the Handshake root. Liandry's Torment fourth: Handshake and Loyalty Program burn for 1% of maximum health every 0.5 seconds for 3 seconds. Rabadon's Deathcap fifth, Void Staff last once enemies have magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Loyalty Program hits enemies in two lines and applies Grievous Wounds to each. 75 ability power, 350 health and 15 ability haste. It takes the place of Ardent Censer in build A or Liandry's Torment in build B."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's makes Handshake and Loyalty Program slow by a further 30% and adds 400 health and 65 ability power. Banshee's Veil blocks one ability every 40 seconds, with 105 ability power and 40 magic resist. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 4th",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, so it shortens Handshake, Loyalty Program and Hostile Takeover. It takes the place of Ardent Censer in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power, so its own 12% gives 14% attack speed, about 9 ability haste, more with Whispering Circlet, on top of its own 15 ability haste. Her basic attacks mark enemies for Leverage, so its on-hit heal also fires."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Upgrade Sword of Blossoming Dawn does nothing until the item is owned. With it the item heals the lowest health ally 250% more on each hit and gives 100% attack speed."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Malignance, Imperial Mandate, Shurelya's Battlesong (7.7% of games, 52.9% won). Malignance is in 66% of builds (52.9% won) and Imperial Mandate in 56% (53.5%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 55.1% of 2,314 games and ability power builds 51.0% of 6,443. Both samples are large, so build A is heal and shield, and keeps Imperial Mandate from the Mayhem core.",
+  "Build B is the Mayhem core with Shurelya's Battlesong replaced: its effect is a button. Redemption and Locket of the Iron Solari are left out for the same reason. Malignance stays because the data shows it in 90% of standard ability power builds, but its zone does not fire on her ultimate.",
+  "Diadem of Songs (22.6% of Mayhem builds) is not on this patch's ARAM shop sheet. No purely defensive items, as the player and friends decided for support and damage champions."
+ ]
+}

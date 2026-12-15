@@ -1,0 +1,108 @@
+{
+ "champion": "Ornn",
+ "title": "Ornn",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. Giant's Belt and Ruby Crystal was the start in 32.6% of Mayhem games and in 1191 standard-ARAM games on Blitz."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Warmog's Armor",
+    "Unending Despair",
+    "Jak'Sho, The Protean",
+    "Thornmail"
+   ],
+   "why": "This is the most common Mayhem core in its common order: Heartsteel, Warmog's Armor, Unending Despair, 36.8% of games, 52.9% won. Heartsteel's empowered attack deals 70 + 6% of maximum health and adds health permanently, and Warmog's Armor adds 12% of bonus health from items and full regeneration between fights. Unending Despair drains 3% of bonus health from every enemy within 650 units every 4 seconds and heals 250% of it. Living Forge raises bonus armor and magic resist from every source, and Searing Charge deals 40% of bonus armor plus 40% of bonus magic resist, so Jak'Sho's 45 and 45 and Thornmail's 75 armor add damage as well as defense."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Force of Nature",
+    "Unending Despair"
+   ],
+   "why": "Kaenic Rookern second: 80 magic resist and a magic shield worth 15% of maximum health that returns after 15 seconds without magic damage. On Blitz, Heartsteel, Mercury's Treads, Kaenic Rookern won 57.9% of 508 standard-ARAM games. Force of Nature adds 55 magic resist and 400 health; it won 63% in the 5% of Blitz games that bought it. Unending Despair stays last for its healing and for the enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Frozen Heart",
+    "Thornmail",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Ornn uses mana, so Frozen Heart's 400 mana is not wasted, and it slows the attack speed of every enemy within 700 units by 20% and adds 20 ability haste. With Living Forge each armor item gives more than its listed armor, and Searing Charge scales with that bonus armor. Jak'Sho last keeps some magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Chempunk Chainsword"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Ornn; in build A, move it up to 3rd. Chempunk Chainsword applies the same cut whenever Ornn deals physical damage, and Volcanic Rupture and Searing Charge deal physical damage, so it reaches healers who never attack him."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: buy 3rd",
+   "items": [
+    "Randuin's Omen"
+   ],
+   "why": "Randuin's Omen cuts critical strike damage taken by 30% and gives 75 armor and 350 health. Its slow needs a button press; the passive and stats alone justify it against a fed critical strike marksman. On Blitz it won 59% of the 16% of games that bought it."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Icathia's Fall is a quest to own both. Hollow Radiance won 62% of the 13% of Blitz games that bought it."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. Living Forge raises the bonus armor further. Buy these in place of Warmog's Armor and Force of Nature."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy 4th",
+   "items": [
+    "Overlord's Bloodmail",
+    "Titanic Hydra"
+   ],
+   "why": "For Goliath, Tank Engine, Mad Scientist and Heavy Hitter. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, and Volcanic Rupture deals 110% of attack damage. Titanic Hydra adds 1% of maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed, the passive alone justifies it."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Heartsteel is in 95% of Ornn builds, and the core Heartsteel, Warmog's Armor, Unending Despair is in 36.8% of games with 52.9% won against the champion's 47.5%. Build A follows it.",
+  "Blitz, standard ARAM without augments: the cores Heartsteel, Mercury's Treads plus Unending Despair (59.1%, 479 games) or Kaenic Rookern (57.9%, 508 games) won more than the Warmog's Armor core (52.7%, 564 games). arammayhem.com gives no game counts, so the gap between its cores is not treated as measured.",
+  "Jak'Sho won 53.9% of the 28% of Mayhem games that bought it, the highest of Ornn's common items, and it is in builds A and C.",
+  "Winter's Approach (a Giant's Belt and Tear of the Goddess start, 373 Blitz games) is left out so one start serves all three builds. Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "champion": "Evelynn",
+ "title": "Evelynn",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Hextech Alternator",
+    "Boots"
+   ],
+   "why": "Hextech Alternator builds into Stormsurge and Shadowflame, the first ability power items of the build. Boots build into Sorcerer's Shoes. This start was used in 992 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": [
+    "Stormsurge",
+    "Sorcerer's Shoes",
+    "Shadowflame",
+    "Lich Bane",
+    "Rabadon's Deathcap",
+    "Void Staff"
+   ],
+   "why": "89% of her damage in ARAM is magic. Allure charms and cuts the target's magic resist by 35% to 45% and adds 250 to 450 + 60% AP; Whiplash deals 3% plus 1.5% per 100 AP of maximum health; Last Caress deals up to 300 to 900 + 180% AP to low-health targets. Stormsurge first: one Allure combo takes a quarter of a fragile target's health within 2.5 seconds, which triggers a strike for 125 + 10% AP; Stormsurge, Sorcerer's Shoes, Shadowflame won 52.3% of 214 Blitz games. Shadowflame third: 110 AP, 15 magic penetration, and 120% damage below 40% health, where Last Caress deals its empowered damage. Lich Bane fourth: Hate Spike has a 4 second cooldown, and after each ability her next attack deals 75% base AD + 40% AP. Rabadon's Deathcap fifth (54% won in Blitz) and Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": [
+    "Cosmic Drive",
+    "Riftmaker"
+   ],
+   "why": "Cosmic Drive gives 70 AP, 350 health and movement speed after each hit, which helps her leave a fight after Last Caress. Riftmaker gives 70 AP, 350 health and up to 10% omnivamp after 4 seconds in combat. Both are ability power items. Either takes Lich Bane's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS HOOK OR KEY ENGAGE SPELL: buy 4th",
+   "items": [
+    "Banshee's Veil"
+   ],
+   "why": "Banshee's Veil gives 105 AP and 40 magic resist and blocks one ability every 40 seconds, such as a hook or a single engage spell. It takes Lich Bane's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy 4th",
+   "items": [
+    "Morellonomicon"
+   ],
+   "why": "Cuts the healing of every enemy her magic damage touches, and adds 75 AP and 350 health. It takes Lich Bane's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy these 4th and 5th",
+   "items": [
+    "Void Staff",
+    "Liandry's Torment"
+   ],
+   "why": "Void Staff ignores 40% of magic resist, on top of Allure's cut; move it up from last. Liandry's Torment burns 1% of maximum health every 0.5 seconds for 3 seconds on every ability hit, and Hate Spike's repeated spikes keep it on. They take the places of Lich Bane and Rabadon's Deathcap."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: buy 4th and 5th",
+   "items": [
+    "Rite of Ruin",
+    "Infinity Edge"
+   ],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more while she casts, and Hate Spike's 4 second cooldown keeps it stacked. Infinity Edge adds 25% chance and 30% crit damage. They take the places of Lich Bane and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": [
+    "Stormsurge",
+    "Lich Bane",
+    "Rabadon's Deathcap"
+   ],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Stormsurge (A+ on arammayhem.com, Blitz tier 1) goes with the first item. Upgrade Sheen upgrades every Spellblade item; move Lich Bane up to third. The Wooglet's Witchcap quest (S- on arammayhem.com) needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Evelynn wins 47.4%. The most common cores are Lich Bane, Shadowflame, Rabadon's Deathcap (7.7% of games, 49.1% won) and Stormsurge, Shadowflame, Rabadon's Deathcap (5.0%, 49.9%). Luden's Echo cores win 44.5% to 48.4%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: ability power builds won 50.3% of 3,734 games. Stormsurge is in 70% (51% won), Lich Bane in 48% (51%) and Rabadon's Deathcap in 46% (54%).",
+  "The build combines the two best Mayhem cores: Stormsurge, Shadowflame, Lich Bane and Rabadon's Deathcap. Luden's Echo was left out because its Mayhem cores win less.",
+  "The data shows only ability power builds for Evelynn, and no second build type with a sample, so the set has one build and uses options rows for tanks, healing and divers. Zhonya's Hourglass and Hextech Rocketbelt are left out because their effects are buttons. No purely defensive items: Evelynn is an assassin and mage. Mercury's Treads are left out for the same reason: the player's rule gives champions of these classes the offensive boots."
+ ]
+}

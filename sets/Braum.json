@@ -1,0 +1,76 @@
+{
+ "champion": "Braum",
+ "title": "Braum",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of every build below."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Unending Despair", "Jak'Sho, The Protean", "Kaenic Rookern"],
+   "why": "Heartsteel first: he fights at 125 range, inside the 700 units it needs to charge, and each empowered attack adds permanent health. Winter's Bite deals 2.5% of his maximum health, so health adds a little damage as well. Warmog's Armor second: 1000 health, 12% more health from every item, and full regeneration between fights, which matters in a mode with no recall. Unending Despair third: 50 armor, and every 4 seconds a drain of 3% of bonus health from each enemy within 650 units that heals him for 250% of the damage dealt. He has no healing of his own, so this is his only sustain during a fight. Jak'Sho fourth: Stand Behind Me adds 36% of his bonus armor and bonus magic resist to himself and 12% to the ally he jumps to, and Jak'Sho raises both by 30% after five seconds of combat. Kaenic Rookern last: 80 magic resist and a shield against magic worth 15% of maximum health."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": ["Heartsteel", "Mercury's Treads", "Kaenic Rookern", "Warmog's Armor", "Spirit Visage", "Unending Despair"],
+   "why": "Kaenic Rookern second: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage, so it grows with every health item. Stand Behind Me adds 36% of the bonus magic resist on top while it lasts. Spirit Visage fourth: 50 magic resist, and it raises Warmog's regeneration and Unending Despair's healing by 25%. Unending Despair stays as the last item for its healing and for the one or two enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": ["Heartsteel", "Plated Steelcaps", "Unending Despair", "Warmog's Armor", "Frozen Heart", "Jak'Sho, The Protean"],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Unending Despair moves up to second for its armor. Frozen Heart fourth: 75 armor, a 20% attack speed cut on every enemy within 700 units, and 20 ability haste; he uses its 400 mana. Jak'Sho last, so the build still has some magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": ["Thornmail", "Morellonomicon"],
+   "why": "Thornmail cuts the healing of enemies who basic attack him and gives 75 armor. Morellonomicon applies the same cut with magic damage. Winter's Bite and the Concussive Blows stun both deal magic damage, so it reaches enemies who never attack him. Its 75 ability power adds only to Glacial Fissure (60% ratio), so buy it for the healing cut alone."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 1st item. FED MAGE: 2nd",
+   "items": ["Randuin's Omen", "Kaenic Rookern"],
+   "why": "For build A when one enemy does most of the damage: buy the item third. Randuin's Omen gives 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Kaenic Rookern moves up from last."
+  },
+  {
+   "kind": "options",
+   "label": "2+ ALLIES BASIC ATTACK: buy this 3rd",
+   "items": ["Bandlepipes"],
+   "why": "Slowing or immobilizing an enemy champion gives Braum and nearby allied champions 30% attack speed for 8 seconds. Winter's Bite slows on a 6 second cooldown at rank 5, so the bonus rarely drops. Allied basic attacks also add Concussive Blows stacks, so faster allies stun sooner. It costs 2300 gold and gives 200 health, 20 armor, 20 magic resist and 15 ability haste. In standard ARAM it is in 4% of his builds, about 330 games, and those won 58%; the sample is small."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Buy it third. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Frozen Heart", "Thornmail", "Randuin's Omen", "Jak'Sho, The Protean"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability. Fortified raises bonus armor by 25%. Stand Behind Me adds 20 to 40 armor plus 36% of his bonus armor while it lasts. With either augment, buy two of the 75-armor items in place of Warmog's Armor and Kaenic Rookern."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Tank Engine, Mad Scientist's large form, Celestial Body (1500 health) and Heavy Hitter. Titanic Hydra gives 600 health and adds 1% of his maximum health to every attack, and 3% to the enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, which on Braum raises basic attacks only. Blitz rates both in its second tier for him in Mayhem."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Braum wins 47.9% of games. The most common core is Heartsteel, Warmog's Armor, Unending Despair (20.4% of games, 50.1% won). Build A follows it in its most common order.",
+  "Blitz, standard ARAM without augments: tank builds won 52.3% of 8,345 games. Heartsteel, Mercury's Treads, Winter's Approach won 54.1% of 699 games, against 51.4% of 399 with Warmog's Armor third and 49.6% of 677 with Unending Despair third. In Mayhem the core with Winter's Approach is 3.2% of games and wins 45.3%, so it is left out and one start row serves all three builds.",
+  "Kaenic Rookern has the magic resist place that Spirit Visage has in other tank sets. It is in 19% of Mayhem builds and 36% of standard ARAM builds, against 11% for Spirit Visage, and Braum has no healing of his own for Spirit Visage to raise.",
+  "Thornmail is in 42% of Mayhem builds and those win 46.3%. The two cores that hold it win 46.5% and 47.4%, below the 50.1% of the core without it. It is bought in reaction to a losing matchup, so the figure does not show the item is bad. It is kept for the healing row and the armor augment row.",
+  "Locket of the Iron Solari (11% of standard ARAM builds) and Knight's Vow (8%) are left out because their effect is a button and the player does not press item buttons.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

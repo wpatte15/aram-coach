@@ -1,0 +1,70 @@
+{
+ "champion": "Morgana",
+ "title": "Morgana",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item of the build. 32% of Mayhem Morgana games start with it alone. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Rylai's Crystal Scepter", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Tormented Shadow deals damage every tick for its whole duration, so both burns stay on everyone standing in it. Blackfire Torch first: 80 ability power and 4% more ability power per burning enemy. Liandry's second: 300 health and a burn of 6% of maximum health over 3 seconds. Rylai's third: 65 ability power and 400 health, and every tick of Tormented Shadow slows by 30%, which keeps enemies in the pool. Shadowflame fourth: 110 ability power, 15 magic penetration, and 20% more magic damage on targets below 40% health, where Tormented Shadow already deals up to 170% more. Rabadon's Deathcap last, when there is ability power to multiply by 30%."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Banshee's Veil", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds; Black Shield can then go on an ally. Cosmic Drive gives 70 ability power, 350 health, 25 ability haste and movement speed after each hit. Rylai's is already in the build. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy one 4th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Void Staff ignores 40% of magic resist and gives 95 ability power. Bloodletter's Curse cuts the magic resist of every enemy she hits by up to 30%, for the whole team, and gives 400 health; Tormented Shadow stacks it fast. Blitz rates both in its top Mayhem tier on Morgana. Both are in the Blight group, so only one can be held. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every tick of Tormented Shadow applies the healing cut. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS 0-1 TANKS: buy this 2nd",
+   "items": ["Luden's Echo", "Stormsurge"],
+   "why": "Against five fragile enemies, Dark Binding (300 + 90% AP) and Soul Shackles (700 + 160% AP) can kill before burns finish. Luden's Echo adds 75 + 5% AP to the first ability that lands. Stormsurge strikes again any target who loses a quarter of their health within 2.5 seconds. Both are in Blitz's top Mayhem tier. Buy one in place of Liandry's. In standard ARAM the Luden's opening won 47.8% of 1,488 games against 51.1% of 4,080 for Blackfire Torch, so this is the exception."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Twin Fire (A) gives 25%. Rite of Ruin adds 25% and up to 20% more on spell cast, and its crit-chance shield can land on an ally she targets with Black Shield. Infinity Edge adds 25% chance and 30% crit damage once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S, Blitz tier 1) gives ability haste equal to 30% of ability power. ADAPt and Witchful Thinking add ability power. With any of them, move Rabadon's Deathcap and its 30% multiplier up from last to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Rabadon's Deathcap", "Zhonya's Hourglass", "Stormsurge"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Upgrade Zhonya's (A-) needs Zhonya's Hourglass. Zhonya's Hourglass is here only for those augments, because its own effect is a button. Upgrade Stormsurge needs Stormsurge."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Morgana is tier S at 53.9%. Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter is the core in 34.6% of games (53.0% won). Blackfire Torch, Liandry's Torment, Shadowflame wins 53.0% in 6.0%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: 28,887 games at 49.8%. Blackfire Torch, Sorcerer's Shoes, Liandry's Torment won 51.1% of 4,080; the Luden's Echo opening won 47.8% of 1,488.",
+  "The set has one build because the data shows one dominant build. The Luden's and Stormsurge burst option is a row for enemy teams with no tank, not a second build.",
+  "Zhonya's Hourglass is in 31% of Mayhem builds (47.6% won) and 57% of standard builds. It is left out because its effect is a button. Ally items such as Moonstone Renewer are left out: Black Shield has a 16 to 26 second cooldown, and Blitz rates those items in its third tier or lower on Morgana.",
+  "No purely defensive items. The dive row holds ability power items."
+ ]
+}

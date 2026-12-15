@@ -1,0 +1,82 @@
+{
+ "champion": "Corki",
+ "title": "Corki",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A, and gives 20 attack damage and 10 lethality. Long Sword builds into the Pickaxe that The Collector also needs."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Infinity Edge", "Lord Dominik's Regards", "Essence Reaver", "Bloodthirster"],
+   "why": "Every ability scales with bonus attack damage (Phosphorus Bomb 130%, Missile Barrage 85% and 170% for the Big One, Gatling Gun 240% in total), so attack damage items raise abilities and attacks together. The Collector first: 50 attack damage, 10 lethality while enemies have the least armor, 25% crit chance, and an execute at 5% health that missiles trigger from range. Berserker's Greaves second: the build has no other attack speed. Infinity Edge third: 75 attack damage and 30% crit damage on 50% crit chance. Lord Dominik's Regards fourth: 35% armor penetration works on missiles and attacks, and a third 25% of crit chance. Essence Reaver fifth: crit chance reaches 100%, 20 ability haste, and the attack after each ability deals 125% of base attack damage and returns mana for missiles. Bloodthirster last: 80 attack damage, life steal and a shield."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Sheen", "Tear of the Goddess"],
+   "why": "Sheen builds into Trinity Force and Tear of the Goddess into Manamune, the first two items of build B. The Tear starts counting mana from the first minute. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: MISSILE POKE - when you cannot attack",
+   "items": ["Trinity Force", "Gluttonous Greaves", "Manamune", "The Collector", "Infinity Edge", "Lord Dominik's Regards"],
+   "why": "For games where he cannot stand in attack range and the damage comes from missiles and Phosphorus Bomb thrown from distance. Trinity Force first: 36 attack damage, 30% attack speed, 333 health and 15 ability haste, and the attack after each ability deals 200% of base attack damage. Gluttonous Greaves second: 4% omnivamp, rising to 10% with takedowns, which heals from ability damage as well as attacks. Manamune third: 500 mana and up to 360 more pays for a missile every 2 seconds, and it gives attack damage equal to 2% of maximum mana. The Collector, Infinity Edge and Lord Dominik's Regards follow for attack damage, armor penetration and 75% crit chance on the attacks he does make."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: Dominik's 2nd, Blade 5th",
+   "items": ["Lord Dominik's Regards", "Blade of The Ruined King"],
+   "why": "Buy Lord Dominik's Regards before Infinity Edge: 35% armor penetration and up to 15% more damage to enemies with bonus health. Gatling Gun removes 12 to 20 armor on top of that. In build A, Blade of The Ruined King takes Essence Reaver's place: 6% of the target's current health on every attack, 25% attack speed and 10% life steal. It adds nothing to missiles, so it is not for build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration and the same crit chance, and every missile and attack cuts the target's healing. Missile Barrage hits an area, so one missile can apply it to several enemies. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG SHIELDS: buy this 4th",
+   "items": ["Serpent's Fang"],
+   "why": "55 attack damage and 15 lethality. Any damage he deals cuts the target's shields by 35% for 3 seconds, and missiles and Phosphorus Bomb hit an area. It takes Bloodthirster's place in build A and Infinity Edge's place in build B."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Maw of Malmortius", "Bloodthirster"],
+   "why": "All three carry attack damage, which his abilities use. Immortal Shieldbow shields for 320 to 560 when he drops below 30% health and adds 25% crit chance. Maw of Malmortius against magic burst: 60 attack damage, 40 magic resist and a magic shield; it cannot be held together with Immortal Shieldbow. Bloodthirster moves up from last in build A. Keep Valkyrie for leaving, not for entering."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Serylda's Grudge"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Jeweled Bracelet, Tank It Or Leave It, Soul Siphon, Twin Fire, Vulnerability and Zealot (25% each). Jeweled Gauntlet lets every ability critically strike and Jeweled Bracelet lets missiles do so, for 145% damage plus Infinity Edge's 30%; with either one, play build A. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments. Drop Essence Reaver first and buy Bloodthirster in its place. When the count reaches 100% without Lord Dominik's Regards, Serylda's Grudge gives the same 35% armor penetration with 45 attack damage and 15 ability haste. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Death's Dance"],
+   "why": "Draw Your Sword makes his attacks melee and gives attack damage, health and 20% life steal. He now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Immortal Shieldbow's shield is larger on melee champions (400 to 700). Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge", "Essence Reaver", "Trinity Force"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector and Upgrade Infinity Edge fit build A as written. Upgrade Sheen works on every Spellblade item: it adds 4% of the target's maximum health to the attack after each ability and heals him. With it, buy Essence Reaver second in build A, or play build B, which opens with Trinity Force. A player can hold only one Spellblade item."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Corki wins 52.4% of games. The most common core is The Collector, Infinity Edge, Lord Dominik's Regards (17.7% of games, 53.1% won). The Collector is in 82.7% of builds and Infinity Edge in 84.2%. Build A follows that core.",
+  "Blitz, standard ARAM without augments: crit builds won 49.6% of 13,116 games and Trinity Force with Manamune builds 50.3% of 3,714. Build B is that second type. The two win at the same rate without augments, and in Mayhem the core with Trinity Force (3.1% of games, 50.9% won) is below the default, so build B has a condition and is not the default.",
+  "Boots in build B: Mercury's Treads are the most common pair there (40%, 52% won) and are left out under the player's rule that these champions wear an offensive pair. Ionian Boots of Lucidity won 45% of about 1,000 games. Gluttonous Greaves won 61% of about 260 games in that build and 58% of about 1,300 crit games, against 50% for Berserker's Greaves. The first sample is small.",
+  "Blade of The Ruined King is kept to the tank row. Blitz rates it in its top tier in Mayhem, but in standard ARAM it is in 2% to 4% of builds and those won 43% to 45%.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters. The diving row holds items that carry attack damage.",
+  "Ultra Hydra is in Blitz's top augment tier here but has no row: its quest needs three Hydra items that each have a press-to-use part, and the augment sheet does not give the reward."
+ ]
+}

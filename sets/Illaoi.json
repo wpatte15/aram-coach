@@ -1,0 +1,80 @@
+{
+ "champion": "Illaoi",
+ "title": "Illaoi",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Tunneler", "Glowing Mote"],
+   "why": "Tunneler builds into Sundered Sky, the first item of build A, and into Sterak's Gage. Glowing Mote builds into Death's Dance and Black Cleaver. It is the most common start of the bruiser build in standard ARAM, 1,412 games."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Sundered Sky", "Mercury's Treads", "Spirit Visage", "Death's Dance", "Sterak's Gage", "Black Cleaver"],
+   "why": "Sundered Sky first: 40 attack damage, 400 health and 10 ability haste, and one attack per target every 10 seconds critically strikes for 60% more and heals her for 100% of base attack damage plus 6% of missing health. Harsh Lesson leaps her to a new target every 4 seconds, so the crit lands on each one. Spirit Visage third: 400 health, 50 magic resist, and 25% more on all healing, including the heals from Tentacle hits on champions. Death's Dance fourth: 60 attack damage and 50 armor, and 30% of damage taken is spread over 3 seconds and removed on a takedown. Sterak's Gage fifth: attack damage equal to 45% of base attack damage and a shield from bonus health when she drops low. Black Cleaver last: 400 health, and each physical hit cuts armor by 6%, up to 30%. Harsh Lesson deals 4% of the target's maximum health per 100 attack damage, and Test of Spirit passes on 8% more damage per 100 attack damage, so the attack damage in every item adds to both."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1300g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Both build into Heartsteel, the first item of build B. It is the most common Mayhem start for her, 37% of games."
+  },
+  {
+   "kind": "build",
+   "label": "B: HEALTH - team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Overlord's Bloodmail", "Spirit Visage", "Sterak's Gage"],
+   "why": "Heartsteel first: 900 health, and each empowered attack adds permanent health. Warmog's Armor third: 1000 health, 12% more health from every item, and full regeneration between fights. Overlord's Bloodmail fourth: 550 health, attack damage equal to 2.5% of bonus health, and up to 12% more attack damage; with the two health items before it, it gives her about as much attack damage as build A. Heartsteel, Warmog's Armor, Overlord's Bloodmail is 3.9% of Mayhem games and won 52.8%, the best of her common cores. Spirit Visage raises the Tentacle heals by 25%. Sterak's Gage last: its shield is 60% of bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 3rd",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen gives 350 health and 75 armor and cuts critical strike damage by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack her. Either takes Spirit Visage's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Force of Nature"],
+   "why": "Kaenic Rookern gives 400 health and 80 magic resist, and a magic shield worth 15% of maximum health. Force of Nature gives 400 health and 55 magic resist, and more magic resist each time a champion hits her with magic. Either takes Death's Dance's place in build A or Sterak's Gage's place in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: buy this 4th",
+   "items": ["Chempunk Chainsword"],
+   "why": "94% of her damage is physical, so Chempunk Chainsword's healing cut reaches every enemy her Tentacles and attacks hit. It gives 45 attack damage and 450 health. It takes Black Cleaver's place in build A or Spirit Visage's in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play build B",
+   "items": ["Overlord's Bloodmail", "Warmog's Armor", "Titanic Hydra"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (attacks deal 3.5% of maximum health), Tank Engine and Mad Scientist's large form; arammayhem.com rates all four S or S- on her. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, which Harsh Lesson and Test of Spirit scale with. Titanic Hydra gives 600 health and adds 1% of her maximum health to every attack; its press-to-use part is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": ["Death's Dance", "Randuin's Omen", "Thornmail"],
+   "why": "Armored Impact adds 25 to 125 plus 220% of bonus armor, as area damage, to the attack after each ability, and Harsh Lesson has a 4 second cooldown. Fortified raises bonus armor by 25% and adds 20. With either, buy Death's Dance second and one of the 75-armor items in place of Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": ["Sunfire Aegis", "Hollow Radiance"],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy champion burning and needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. She fights in melee range, inside the 325-unit burn. Buy it second. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Trinity Force", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance is rated A+ on her at arammayhem.com and raises its damage spread to 40% for melee. Upgrade Sundered Sky cuts the crit and heal cooldown to 5 seconds. Upgrade Sheen works with Trinity Force; Harsh Lesson triggers Spellblade every 4 seconds. Ravenous Hydra and Titanic Hydra share the Cleave group: a player can hold only one."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Illaoi wins 47.8% of games. Heartsteel is in 80% of builds (48.6% won). The most common core is Heartsteel, Sundered Sky, Spirit Visage (8.1% of games, 46.5% won); Heartsteel, Warmog's Armor, Overlord's Bloodmail is 3.9% and wins 52.8%.",
+  "Blitz, standard ARAM without augments: the bruiser build won 54.5% of 4,453 games, the bruiser-tank build 50.7% of 2,863 and the tank build 49.0% of 2,394. Sundered Sky, Mercury's Treads, Spirit Visage won 57.1% of 506 games. Build A follows it, with Death's Dance, Sterak's Gage and Black Cleaver, the next three bruiser items by share.",
+  "Build B follows the Mayhem core with the best win rate. arammayhem.com gives no game counts, so its 52.8% is not a measured lead over build A.",
+  "Iceborn Gauntlet is in 47% of standard bruiser builds and those won 54%, the same as the build; it is left out so that the attack damage items fit. Thornmail is in 12% of bruiser builds and those won 48%; it is kept for the physical and armor rows."
+ ]
+}

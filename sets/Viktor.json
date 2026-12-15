@@ -1,0 +1,70 @@
+{
+ "champion": "Viktor",
+ "title": "Viktor",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Blackfire Torch, so it serves both builds. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Lich Bane", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Luden's Echo first: 100 ability power, 600 mana, and 75 plus 5% of ability power added to the first ability that lands, split to nearby enemies. Lich Bane third: 100 ability power, and after each ability his next attack deals 75% of base attack damage plus 40% of ability power. Siphon Power already empowers his next attack, so Q followed by an attack carries both. In standard ARAM, Luden's, Sorcerer's Shoes, Lich Bane won 55.2% of 1,415 games against 51.0% of 3,797 with Shadowflame third. Shadowflame fourth for 15 magic penetration and 20% more damage on enemies below 40% health. Rabadon's Deathcap fifth, Void Staff last."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Against tanks, damage from maximum health is worth more than burst. Hextech Ray hits every enemy in a line and Arcane Storm ticks on everyone near it, so both burns spread. Blackfire Torch gives 4% more ability power for each burning champion. Liandry's burn is 1% of maximum health every 0.5 seconds. The Blackfire, Liandry's, Shadowflame core won 53.8% in Mayhem and the Blackfire, Sorcerer's, Liandry's core 53.9% of 1,260 standard ARAM games."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: Void Staff 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last to fourth. It ignores 40% of magic resist and gives 95 ability power."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health and slows by 30% on every hit, which adds to Gravity Field's slow and stun. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Hextech Ray and Arcane Storm apply Grievous Wounds to every enemy they hit. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. Each makes a point of ability power worth more, so move Rabadon's Deathcap up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Every Arcane Storm tick can crit. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage, which also applies to his empowered attacks. Buy them in place of Shadowflame and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge; buy it third in build A. A Hextech Ray and Siphon Power take a quarter of a fragile enemy's health. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Viktor wins 52.1%. The most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (13.1% of games, 50.7% won). Blackfire Torch, Liandry's Torment, Shadowflame is rarer (7.7%) and won 53.8%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments, 18,352 games: Luden's Echo, Sorcerer's Shoes, Lich Bane won 55.2% of 1,415 games; with Shadowflame third, 51.0% of 3,797; Blackfire Torch, Sorcerer's Shoes, Liandry's Torment 53.9% of 1,260.",
+  "Build A uses the best-winning standard ARAM core, which has a large sample; Luden's cores with Lich Bane won 48.9% in Mayhem, so this choice leans on the queue without augments. Build B is the Mayhem burn core, for teams with tanks; that condition is reasoning, not a measured split.",
+  "Zhonya's Hourglass is in 16% of standard ARAM builds. It is left out because its effect is a button.",
+  "No purely defensive items, as the player decided for damage champions."
+ ]
+}

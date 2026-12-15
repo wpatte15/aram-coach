@@ -1,0 +1,74 @@
+{
+ "champion": "Bard",
+ "title": "Bard",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo, the first item. It is the most common start for his ability power builds in standard ARAM. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP SPELLBLADE - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Lich Bane", "Rabadon's Deathcap", "Nashor's Tooth", "Void Staff"],
+   "why": "Cosmic Binding deals 80 to 240 plus 80% of ability power and stuns when it hits a wall or a second enemy. Luden's Echo first adds 75 plus 5% of ability power to it. Lich Bane third: after each ability his next attack gains 50% attack speed and deals 40% of ability power more, and his meeps add magic damage to the same attack. Luden's Echo, Lich Bane, Sorcerer's Shoes won 54.4% of 482 standard games. Rabadon's Deathcap fourth (26% of standard builds, 54% won). Nashor's Tooth fifth: 50% attack speed and 15 plus 15% of ability power on every attack. Void Staff last once enemies have magic resist."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1100g)",
+   "items": ["Recurve Bow", "Amplifying Tome"],
+   "why": "Recurve Bow builds into Nashor's Tooth and Guinsoo's Rageblade; Amplifying Tome builds into Guinsoo's Rageblade. Use it when the first augment gives attack speed."
+  },
+  {
+   "kind": "build",
+   "label": "B: ON-HIT AP - AUG GIVES ATTACK SPEED",
+   "items": ["Nashor's Tooth", "Berserker's Greaves", "Guinsoo's Rageblade", "Lich Bane", "Rabadon's Deathcap", "Void Staff"],
+   "why": "For Zealot, Deft or Marksmage. Nashor's Tooth first: on-hit magic damage of 15 plus 15% of ability power and 50% attack speed. Guinsoo's Rageblade third: 30 magic damage per hit and up to 32% more attack speed. Lich Bane fourth for the empowered attack after each ability. Rabadon's Deathcap and Void Staff last. Statikk Shiv, Rapid Firecannon and Blade of The Ruined King are left out: the attack damage builds won 41% to 44% in standard ARAM and the Statikk Shiv cores 39% to 41% in Mayhem."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Cosmic Binding and his meeps apply Grievous Wounds to each enemy hit. 75 ability power, 350 health and 15 ability haste. It takes the place of Nashor's Tooth in build A."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy 4th",
+   "items": ["Banshee's Veil"],
+   "why": "Banshee's Veil blocks one ability every 40 seconds, against a hook or a single engage spell, with 105 ability power and 40 magic resist. Magical Journey is also an escape through walls."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Eureka (haste from AP): buy 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. Rabadon's Deathcap adds 130 ability power and 30% of the total, so it shortens Cosmic Binding and Tempered Fate and triggers Lich Bane more often."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: buy this 4th",
+   "items": ["Rite of Ruin"],
+   "why": "Jeweled Gauntlet lets abilities critically strike and gives 25% critical strike chance plus 4.5% per 100 ability power. Rite of Ruin adds 25% critical strike chance and up to 20% more while casting, with 55 ability power. It takes the place of Nashor's Tooth."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sword of Blossoming Dawn", "Stormsurge"],
+   "why": "Upgrade Sword of Blossoming Dawn (Blitz tier 1 on him) and Upgrade Stormsurge do nothing until the item is owned. Sword of Blossoming Dawn heals the lowest health ally near him on each of his attacks; Stormsurge takes the place of Nashor's Tooth."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Bard wins 47.6%. The most common core is Luden's Echo, Lich Bane, Nashor's Tooth (4.1% of games, 42.0% won); Luden's Echo, Lich Bane, Rabadon's Deathcap won 47.3%. Statikk Shiv is in 51% of builds but won 40.7%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: ability power builds won 50.1% of 4,276 games, hybrid 46.7% of 2,277, on-hit 43.9% of 1,315 and attack damage 41.3% of 875. Build A is the ability power build with Lich Bane, which most of those games use.",
+  "Build B is an on-hit build for attack speed augments only. It keeps ability power items so that Cosmic Binding still scales, and its win rate in this form is not measured.",
+  "No heal and shield build: Caretaker's Shrine heals the first ally who walks over it, a few times a fight, which is too seldom for those items. Zhonya's Hourglass is left out because its effect is a button. No purely defensive items."
+ ]
+}

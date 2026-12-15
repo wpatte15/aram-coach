@@ -1,0 +1,74 @@
+{
+ "champion": "Sett",
+ "title": "Sett",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build A. Ruby Crystal builds into Overlord's Bloodmail and Warmog's Armor. This start is 31.7% of Mayhem games (53.5% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEALTH - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Overlord's Bloodmail", "Warmog's Armor", "Titanic Hydra", "Sterak's Gage"],
+   "why": "Heartsteel first: 900 health and an attack for 70 + 6% of maximum health on each champion every 30 seconds; Knuckle Down's speed toward champions puts him on them. Overlord's Bloodmail third: 550 health and attack damage equal to 2.5% of bonus health. Knuckle Down's maximum health damage grows with each 100 attack damage, and Haymaker's ratio grows with bonus attack damage. Warmog's Armor fourth: 1000 health plus 12% of bonus health from items, which Bloodmail turns into more attack damage. Titanic Hydra fifth: 600 health, and 1% of maximum health on each attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Sterak's Gage last: 400 health and a shield worth 60% of bonus health."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Phage", "Boots"],
+   "why": "Phage builds into Stridebreaker, the first item of build B. Boots build into Mercury's Treads. This is Blitz's most common bruiser start (920 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: BRUISER - team has another tank",
+   "items": ["Stridebreaker", "Mercury's Treads", "Overlord's Bloodmail", "Sterak's Gage", "Spear of Shojin", "Death's Dance"],
+   "why": "For games where an ally holds the front and Sett needs damage sooner. Stridebreaker first: 40 attack damage, 25% attack speed, 450 health and a cleave on every attack. Its press-to-use slow is not needed for the item to be worth buying. Overlord's Bloodmail third and Sterak's Gage fourth keep the health. Spear of Shojin fifth: 450 health, 25 basic ability haste for Knuckle Down, Haymaker and Facebreaker, and up to 12% more ability damage. Death's Dance last for 50 armor and delayed damage. In Blitz, Stridebreaker, Mercury's Treads, Overlord's Bloodmail won 55.5% of 492 games."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Force of Nature", "Spirit Visage", "Kaenic Rookern"],
+   "why": "Force of Nature: 55 magic resist, 400 health and movement speed; Blitz rates it in its top tier on Sett. Spirit Visage: 50 magic resist, 400 health and 25% more from Pit Grit's regeneration and Haymaker's shield. Kaenic Rookern: 80 magic resist and a magic shield worth 15% of maximum health. Buy one in place of Titanic Hydra in A or Spear of Shojin in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Thornmail", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%; Heartsteel, Plated Steelcaps, Overlord's Bloodmail won 60.3% of 73 standard ARAM games. Thornmail: 75 armor and a healing cut on every attacker. Randuin's Omen against crit marksmen: 75 armor and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Buy one in place of Titanic Hydra in A or Spear of Shojin in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: B buys one 5th",
+   "items": ["Black Cleaver", "Blade of The Ruined King"],
+   "why": "In place of Spear of Shojin. Black Cleaver cuts armor by 30% for the whole team and adds 400 health. Blade of The Ruined King adds 9% of current health to every attack, and Knuckle Down empowers two of them. The Show Stopper already deals 40-60% of the target's bonus health. Build A's Heartsteel and Titanic Hydra deal maximum health damage on their own."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy this 4th",
+   "items": ["Thornmail"],
+   "why": "75 armor, 150 health and a healing cut on every enemy who attacks him; Blitz rates it in its top tier on Sett. Buy it in place of Titanic Hydra in A or Spear of Shojin in B. Healing cuts with damage stats are in Blitz's lowest tiers on him."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play A",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine, Celestial Body (1500 health), Steel Your Heart (a quest that needs Heartsteel and then triples its health gain) and Mad Scientist's large form. Build A holds all three, and Overlord's Bloodmail turns the extra health into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Sunfire Aegis", "Hollow Radiance", "Death's Dance", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Immolate (rated S- on Sett) pays 12 gold a tick for each enemy champion burning; buy Sunfire Aegis or Hollow Radiance third. Only one can be held, except with Icathia's Fall, a quest to own both. Upgrade Ravenous Hydra replaces Titanic Hydra or Stridebreaker; only one Hydra can be held, except with Ultra Hydra, a quest to own Profane, Ravenous and Titanic Hydra."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Sett wins 51.45% of games. Heartsteel, Overlord's Bloodmail, Warmog's Armor is the most common core by far (39.3% of games, 55.4% won). Hubris, Axiom Arc, The Collector is 6.5% (48.1% won).",
+  "Blitz, standard ARAM without augments: bruiser and tank builds won 56.6% of 1,119 games, bruiser builds 54.2% of 5,263 and tank builds 52.2% of 4,079. Titanic Hydra (63%, 58% won) and Sterak's Gage (38%, 58% won) are the common later items in the bruiser and tank build.",
+  "Build A is the Mayhem core with Titanic Hydra and Sterak's Gage from Blitz's bruiser and tank build. Both sources put this build first.",
+  "Build B is Blitz's bruiser build, which wins 2.4 points less in standard ARAM; it is for games where an ally already tanks. The lethality build (Hubris, Axiom Arc, The Collector) is left out: it wins 3 points below his average in Mayhem and has no health."
+ ]
+}

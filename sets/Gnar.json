@@ -1,0 +1,81 @@
+{
+ "champion": "Gnar",
+ "title": "Gnar",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt and Ruby Crystal build into Heartsteel, the first item of build A: 500 health at the start. This is the most common Mayhem start (21.4% of games)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEALTH TANK - default",
+   "items": ["Heartsteel", "Mercury's Treads", "Warmog's Armor", "Overlord's Bloodmail", "Sterak's Gage", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health, and every 30 seconds per target an attack that deals 70 plus 6% of maximum health and adds 8% of that to his health for good. Warmog's Armor second: 1000 health, 12% more health from items, and fast regeneration out of combat. Overlord's Bloodmail third: 550 health and attack damage equal to 2.5% of bonus health, 60 or more by then, which his Boomerang Throw (125% of attack damage) and GNAR! (50% of bonus attack damage) use. Crunch deals 6% of maximum health and Hyper deals 6 to 14% of the target's maximum health, so health adds damage on both forms. Sterak's Gage fourth: 400 health and a shield of 60% of bonus health below 30% health, over 1,000 by then. Jak'Sho last: 350 health, 45 armor and 45 magic resist, raised by 30% after 5 seconds of combat."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Phage", "Boots"],
+   "why": "Phage builds into Trinity Force and Black Cleaver. Boots build into Mercury's Treads. This is the most common standard ARAM start (2,506 bruiser games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: BRUISER - team has another tank",
+   "items": ["Trinity Force", "Mercury's Treads", "Sterak's Gage", "Black Cleaver", "Death's Dance", "Kaenic Rookern"],
+   "why": "Trinity Force first: 36 attack damage, 30% attack speed, 333 health, and after each ability an attack that deals 200% of base attack damage. Boomerang Throw and Wallop trigger it. Sterak's Gage second: the standard ARAM core Trinity Force, Mercury's Treads, Sterak's Gage won 54.4% of 522 games, more than the Black Cleaver core's 51.1% of 948. Black Cleaver third: 400 health, and five physical hits cut the target's armor by 30% for the whole team; Crunch and GNAR! hit several enemies at once. Death's Dance fourth: 60 attack damage, 50 armor, and 30% of damage taken is delayed and removed by a takedown. Kaenic Rookern last: 400 health, 80 magic resist and a magic shield of 15% of maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Force of Nature", "Wit's End"],
+   "why": "Kaenic Rookern gives 400 health and 80 magic resist and won 58% of the standard ARAM tank games it was in. Force of Nature gives 400 health and 55 magic resist and more after magic damage. Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on every attack, which adds to Hyper's third-hit damage. In build A buy one in place of Jak'Sho, fourth. In build B move Kaenic Rookern up."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 150 health and 75 armor and cuts the healing of enemies who attack him. Buy one in place of Jak'Sho in build A or Kaenic Rookern in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 3rd item. VS SHIELDS: 4th",
+   "items": ["Thornmail", "Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Thornmail cuts the healing of enemies who attack him; it fits build A. Chempunk Chainsword cuts the healing of every enemy he deals physical damage to and carries 450 health; it fits build B in place of Death's Dance. Serpent's Fang halves the shields of enemies he damages, and Boulder Toss, Crunch and GNAR! hit several of them."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play build A",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Tank Engine, Celestial Body, Mad Scientist's large form and Heavy Hitter, whose attacks deal 3.5% of his maximum health. Every percent of bonus health multiplies the health items, and Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Steel Your Heart is a quest that needs Heartsteel."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR or Icathia's Fall: buy one 3rd",
+   "items": ["Thornmail", "Randuin's Omen", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "Armored Impact makes the attack after each ability deal 25 to 125 plus 220% of bonus armor to the target and the enemies around it. Fortified raises bonus armor by 25%. With either, Thornmail or Randuin's Omen (75 armor each) adds damage. Icathia's Fall is a quest that needs both Sunfire Aegis and Hollow Radiance, and lifts the rule that a player can hold only one of them; Sunfire Aegis gives 50 armor and both burn enemies around him by bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Dual Wield...): buy one 3rd",
+   "items": ["Wit's End", "Blade of The Ruined King"],
+   "why": "Dual Wield fires a bolt with each attack that applies on-hit effects at 40%; Deft gives 60% attack speed and Still Here up to 200%. Hyper's third hit deals 6 to 14% of the target's maximum health, so faster attacks bring it more often. Wit's End gives 50% attack speed and 45 magic damage on every attack. Blade of The Ruined King deals 9% of current health on every attack. Buy one in place of Jak'Sho or Death's Dance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Trinity Force", "Death's Dance", "Sundered Sky", "Titanic Hydra", "Ravenous Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen adds 4% of the target's maximum health to Trinity Force's attack. Upgrade Death's Dance raises the delayed share to 40%. Upgrade Sundered Sky halves its cooldown to 5 seconds. Ultra Hydra is a quest to own Titanic Hydra, Ravenous Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed. Titanic Hydra alone gives 600 health and adds 1% of maximum health to every attack."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Gnar wins 46.4% of games, and Blitz rates him in its lowest Mayhem tier. The most common core is Heartsteel, Warmog's Armor, Overlord's Bloodmail (4.4% of games, 48.8% won). The Trinity Force and Black Cleaver cores win 45.8% to 46.9%. Heartsteel is in 51.5% of builds. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: tank builds won 55.1% of 2,127 games and bruiser builds 52.6% of 6,352. Heartsteel, Mercury's Treads, Warmog's Armor won 55.2% of 194 games.",
+  "Build A is the health tank build, which leads in both sources, with Sterak's Gage and Jak'Sho after the common core. Build B is the standard bruiser build in the order of its better core, for games where the team already has a frontline.",
+  "Goliath is his highest rated augment on arammayhem.com and Heavy Hitter and Tank Engine are in Blitz's top augment tier, and all three pay off with health, which is a second reason to make the health build the default.",
+  "There is no separate row against tanks: Hyper and Crunch already deal a share of maximum health, and build B has Black Cleaver."
+ ]
+}

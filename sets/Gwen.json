@@ -1,0 +1,83 @@
+{
+ "champion": "Gwen",
+ "title": "Gwen",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Blasting Wand", "Ruby Crystal"],
+   "why": "Both build into Dusk and Dawn, the first item of both builds: 45 ability power and 150 health. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT AP - default",
+   "items": ["Dusk and Dawn", "Mercury's Treads", "Nashor's Tooth", "Riftmaker", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Dusk and Dawn first: 60 ability power, 300 health, 20 ability haste and 20% attack speed. After each ability its Spellblade adds 75% of base attack damage plus 10% of ability power to the next attack and applies on-hit effects a second time. Her on-hit effects are A Thousand Cuts, which deals damage from the target's health and heals her, and the 8 to 20 plus 25% of ability power from Skip 'n Slash. Snip Snip! is on a 6.5 to 3.5 second cooldown, so Spellblade is ready in every exchange. Nashor's Tooth second: 80 ability power, 50% attack speed and 15 plus 15% of ability power on-hit, which Spellblade also doubles. Riftmaker third: 70 ability power, 350 health, up to 8% more damage after 4 seconds of fighting and then 10% omnivamp. Shadowflame fourth: 110 ability power, 15 magic penetration, and 20% more magic and true damage against enemies below 40% health. Rabadon's Deathcap last, when its 30% multiplies four items of ability power. Mercury's Treads for tenacity; Sorcerer's Shoes are the alternative against teams with little crowd control."
+  },
+  {
+   "kind": "build",
+   "label": "B: FRONTLINE - when the team has no tank",
+   "items": ["Dusk and Dawn", "Mercury's Treads", "Riftmaker", "Spirit Visage", "Nashor's Tooth", "Jak'Sho, The Protean"],
+   "why": "The same three damage items, with Riftmaker's 350 health and omnivamp moved up to second. Spirit Visage third: 400 health, 50 magic resist, and 25% more healing from A Thousand Cuts and from Riftmaker's omnivamp. Jak'Sho last: 350 health, 45 armor and 45 magic resist, and 30% more of both after 5 seconds in combat. Hallowed Mist keeps enemies outside it from targeting her, so the resists are for the enemies who walk in."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Spirit Visage", "Banshee's Veil", "Kaenic Rookern"],
+   "why": "In build A, buy Spirit Visage or Banshee's Veil in place of Shadowflame. Spirit Visage raises her healing by 25%. Banshee's Veil gives 105 ability power, 40 magic resist and a spell shield that blocks one ability every 40 seconds. Build B already has Spirit Visage; there, Kaenic Rookern takes Jak'Sho's place with 80 magic resist and a magic shield worth 15% of maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Jak'Sho, The Protean", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. In build A, buy Jak'Sho in place of Shadowflame; in build B, move it up to fourth. Randuin's Omen gives 75 armor and cuts the damage of critical strikes by 30%, for enemy crit marksmen. Its press-to-use slow is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 4th",
+   "items": ["Void Staff", "Liandry's Torment"],
+   "why": "Her passive and the center of Snip Snip! already deal a share of the target's maximum health, and the center damage is true damage. The rest is magic damage, and tanks buy magic resist: Void Staff ignores 40% of it and gives 95 ability power. Liandry's Torment adds a burn of 6% of maximum health over 3 seconds, which every snip renews, and 300 health. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy this 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every instance of her magic damage cuts the target's healing, and Snip Snip! and Needlework hit several enemies. It takes Shadowflame's place in build A and Jak'Sho's in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEALING (Goredrink, Juicebox): 4th",
+   "items": ["Spirit Visage"],
+   "why": "For Goredrink (15% omnivamp), Warlock Juicebox (10% omnivamp plus 3% per 100 ability power) and Still Here (life steal that grows with missing health). Spirit Visage raises all of that healing by 25%, on top of her passive and Riftmaker. Buy it in place of Shadowflame in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Marksmage, ADAPt): buy this 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Marksmage adds 75% of ability power to every basic attack as physical damage. ADAPt raises ability power by 15%. Master of Duality grants 6 to 18 ability power per attack, stacking without limit. With any of them, ability power is worth more per point, so move Rabadon's Deathcap and its 30% multiplier up from last to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH, Heavy Hitter: buy 3rd",
+   "items": ["Heartsteel"],
+   "why": "For Heavy Hitter, which adds 3.5% of maximum health to every basic attack, for Goliath and Tank Engine, for Lich Brain, which gives 4% of bonus health as ability power, and for Steel Your Heart, a quest that needs Heartsteel. Heartsteel gives 900 health and an empowered attack of 70 plus 6% of maximum health on each enemy every 30 seconds. Riftmaker turns 2% of bonus health into ability power. Blitz rates Heartsteel in its top Mayhem tier on Gwen. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Rabadon's Deathcap", "Zhonya's Hourglass", "Dusk and Dawn"],
+   "why": "The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button. Upgrade Sheen works with Dusk and Dawn: Spellblade then adds 4% of the target's maximum health and heals her for 3.5% of it.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Gwen wins 54.3% of games. The most common core is Dusk and Dawn, Nashor's Tooth, Riftmaker (36.9% of games, 58.9% won), and each of the three is in 76% to 80% of builds. Shadowflame is in 42% (57.4% won) and Rabadon's Deathcap in 30% (59.4% won). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: builds with all three core items won 58.3% of 2,008 games. Builds with Riftmaker and Dusk and Dawn but no Nashor's Tooth won 55.3% of 1,283, and AP builds that mostly skip Dusk and Dawn won 49.9% of 1,164.",
+  "Build A is the common Mayhem core in its most common order, then the two items most often bought after it. Build B keeps the core and puts Spirit Visage and Jak'Sho in the last two places. The public pages do not split builds by team, so the condition on build B is reasoning.",
+  "Boots: Mercury's Treads are in 20% of Mayhem builds and Sorcerer's Shoes in 10%, with win rates within one point. In standard ARAM the core with Sorcerer's Shoes won 59.3% of 209 games against 53.8% of 221 with Mercury's Treads. Those samples are small, so the set keeps the more common pair and names the other in build A's reasoning.",
+  "Zhonya's Hourglass is in 9% to 21% of standard ARAM builds. It is left out of the builds because its effect is a button, and is in the augment row only for the Wooglet's Witchcap quest.",
+  "Blade of The Ruined King and Guinsoo's Rageblade are left out: Blitz rates both in its third Mayhem tier here, and the damage of her attacks comes from ability power."
+ ]
+}

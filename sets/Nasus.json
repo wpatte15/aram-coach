@@ -1,0 +1,81 @@
+{
+ "champion": "Nasus",
+ "title": "Nasus",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Sheen", "Ruby Crystal"],
+   "why": "Sheen builds into Trinity Force, the first item of build A, and Siphoning Strike triggers it from the first level. Ruby Crystal builds into Sterak's Gage. Ruby Crystal and Sheen is the most common start in standard ARAM, 815 games in the tank build."
+  },
+  {
+   "kind": "build",
+   "label": "A: SHEEN BRUISER - default",
+   "items": ["Trinity Force", "Mercury's Treads", "Sundered Sky", "Spirit Visage", "Frozen Heart", "Sterak's Gage"],
+   "why": "Trinity Force first: 36 attack damage, 30% attack speed, 333 health and 15 ability haste, and after each ability the next attack deals 200% of base attack damage as bonus damage. Siphoning Strike is an ability and an attack on a 3.5 second cooldown at rank 5, so it triggers Spellblade at almost every cast. Sundered Sky third: 400 health, and one attack per target every 10 seconds critically strikes for 60% more and heals him for 100% of base attack damage plus 6% of missing health. Spirit Visage fourth: 50 magic resist, and 25% more on all healing, including Soul Eater life steal. Frozen Heart fifth: 75 armor, 20 ability haste, and a 20% attack speed cut on enemies within 700 units; he uses its 400 mana. Sterak's Gage last: attack damage equal to 45% of base attack damage and a shield from bonus health when he drops low."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1200g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item of build B. It is the most common start of the ability-power build in standard ARAM, with a potion, 378 games."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP - team lacks magic damage",
+   "items": ["Blackfire Torch", "Mercury's Treads", "Liandry's Torment", "Rylai's Crystal Scepter", "Shadowflame", "Spirit Visage"],
+   "why": "Spirit Fire deals 100 to 340 magic damage plus 120% of ability power over its duration, and Fury of the Sands deals 1.5% to 2.5% of maximum health plus 0.5% per 100 ability power every tick. Blackfire Torch first: 80 ability power, a burn on every ability hit, and 4% more ability power per enemy burning. Liandry's Torment adds a burn of 1% of maximum health per 0.5 seconds and 300 health. Rylai's Crystal Scepter adds 400 health and a 30% slow on ability hits. Shadowflame fifth: 110 ability power and 15 magic penetration. Spirit Visage last for magic resist and healing. Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter is the most common Mayhem core, 12.4% of games."
+  },
+  {
+   "kind": "options",
+   "label": "NO TANK ON TEAM: A swaps Trinity for",
+   "items": ["Iceborn Gauntlet"],
+   "why": "Iceborn Gauntlet gives 300 health, 50 armor and 20 ability haste, and its Spellblade attack deals 150% of base attack damage and leaves a 25% slow field. Iceborn Gauntlet, Mercury's Treads, Spirit Visage won 54.9% of 477 standard ARAM games against 52.5% of 537 for the core with Trinity Force. A player can hold only one Spellblade item. Ruby Crystal and Sheen start it as well."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen gives 350 health and 75 armor and cuts critical strike damage by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Either takes Spirit Visage's place, and Frozen Heart moves up to fourth."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Force of Nature", "Kaenic Rookern"],
+   "why": "Force of Nature gives 400 health and 55 magic resist, and more magic resist each time a champion hits him with magic; in standard ARAM bruiser builds it won 64% of the 10% of games that held it, a small sample. Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health. Either takes Frozen Heart's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A swaps Sterak's for one",
+   "items": ["Black Cleaver", "Blade of The Ruined King"],
+   "why": "Spirit Fire already cuts armor by 30% to 50%. Black Cleaver gives 400 health and cuts armor by 6% per physical hit, up to 30%, for the whole team. Blade of The Ruined King deals 9% of the target's current health on every attack and heals through 10% life steal. Buy one."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: A buys 5th, B buys 4th",
+   "items": ["Chempunk Chainsword", "Morellonomicon"],
+   "why": "Chempunk Chainsword cuts healing on every physical hit and gives 45 attack damage and 450 health; it takes Frozen Heart's place in build A. Morellonomicon does the same with magic damage and gives 75 ability power and 350 health; it takes Rylai's Crystal Scepter's place in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): buy 4th",
+   "items": ["Titanic Hydra", "Overlord's Bloodmail"],
+   "why": "For Heavy Hitter (attacks deal 3.5% of maximum health), Goliath, Tank Engine and Mad Scientist's large form; arammayhem.com rates all four S or S- on him. Titanic Hydra gives 600 health and adds 1% of his maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed for the item to be worth buying. Overlord's Bloodmail turns 2.5% of bonus health into attack damage, and Siphoning Strike adds its stacks to an attack. Both take Spirit Visage's place in build A."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Trinity Force", "Sundered Sky", "Death's Dance", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen, rated in Blitz's first tier for him, adds 4% of the target's maximum health as damage and heals 3.5% of it on each Spellblade attack, and works with Trinity Force or Iceborn Gauntlet. Upgrade Sundered Sky cuts the cooldown of the crit and heal to 5 seconds. Ravenous Hydra replaces Titanic Hydra: a player can hold only one Cleave item."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Nasus wins 49.9% of games. The most common core is Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter (12.4% of games, 49.4% won). Trinity Force is in 27.6% of builds (46.5% won) and Heartsteel in 40.0% (45.0% won).",
+  "Blitz, standard ARAM without augments: the attack-damage bruiser build won 53.9% of 623 games and the bruiser-tank build 54.7% of 494; the ability-power build won 46.8% of 984 and the tank build 50.7% of 4,559. Trinity Force, Mercury's Treads, Sundered Sky won 55.4% of 101 games, a small sample.",
+  "Build A is the Sheen bruiser build because it wins most in standard ARAM and Siphoning Strike triggers Spellblade on nearly every cast. Standard ARAM has no augments and the Mayhem players lean to ability power, so the ability-power build is kept as build B.",
+  "Heartsteel is in no build row: its Mayhem builds win 45.0%, the lowest of his common items.",
+  "Thornmail is in 23% to 54% of his standard ARAM builds and wins 45% to 52%, below each build's average; it is kept for the physical damage row."
+ ]
+}

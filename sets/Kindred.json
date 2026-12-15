@@ -1,0 +1,75 @@
+{
+ "champion": "Kindred",
+ "title": "Kindred",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A. Boots build into Berserker's Greaves, second. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT ON-HIT - default, best vs tanks",
+   "items": ["The Collector", "Berserker's Greaves", "Blade of The Ruined King", "Runaan's Hurricane", "Infinity Edge", "Lord Dominik's Regards"],
+   "why": "Her most common Mayhem core is The Collector, Blade of The Ruined King, Infinity Edge (7.1% of games, 52.7% won), and Blitz's crit with on-hit builds won 58.0% of 4,834 standard ARAM games, the best of her samples; their core, The Collector, Berserker's Greaves, Blade of The Ruined King, won 60.2% of 734. Mounting Dread deals 100% of bonus attack damage plus 5% of missing health and 0.5% more per mark and Dance of Arrows 75% of bonus attack damage. The Collector first: 50 attack damage, 10 lethality, 25% crit chance and the execute at 5% health. Blade of The Ruined King third: 6% of current health per attack, 25% attack speed and 10% life steal; it takes enemies down to where Mounting Dread's missing-health damage is largest. Runaan's Hurricane fourth: two bolts per attack that apply the Blade's damage and can crit. Infinity Edge fifth, at 50% crit chance, then Lord Dominik's Regards for 35% armor penetration and the fourth 25% of crit chance."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["B. F. Sword"],
+   "why": "Builds into Yun Tal Wildarrows, the first item of build B. It is the most common start in Blitz's crit builds (1,689 games). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: CRIT - enemy has 0-1 tanks",
+   "items": ["Yun Tal Wildarrows", "Berserker's Greaves", "The Collector", "Infinity Edge", "Runaan's Hurricane", "Bloodthirster"],
+   "why": "Blitz's crit builds won 54.7% of 8,799 standard ARAM games, and their core Yun Tal Wildarrows, Berserker's Greaves, The Collector won 53.1% of 1,321. In Mayhem, The Collector, Runaan's Hurricane, Infinity Edge is 7.1% of games (55.8% won). Against enemies with little health and armor, attack damage and crit do more than a share of current health. Yun Tal Wildarrows first: 50 attack damage, 45% attack speed, and crit chance that grows to 25%. Bloodthirster last: 80 attack damage, 15% life steal and a shield; it won 58% of the 19% of Blitz crit games that built it."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build A, buy this 4th",
+   "items": ["Lord Dominik's Regards"],
+   "why": "Move Lord Dominik's Regards before Runaan's Hurricane: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health. Wolf's Frenzy and Blade of The Ruined King both deal a share of current health, so build A is the one for these games."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every attack and arrow cuts the target's healing. A player can hold only one of the two. In build B it takes Bloodthirster's place."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Bloodthirster moves up from last in build B, and takes Lord Dominik's Regards' place in build A. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health and keeps the crit chance. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Dance of Arrows tumbles her away, and Lamb's Respite stops anyone in the zone from dying, then heals for 375 at rank 3."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Blade of The Ruined King"],
+   "why": "For It's Critical (50% crit chance) and for Tank It Or Leave It, Soul Siphon, Critical Rhythm and Zealot (25% each), all rated A- or better on her. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments, and fill the slot that frees up with Bloodthirster, or with Blade of The Ruined King in build B against tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on her. It makes her melee and gives attack damage, attack speed, health and 20% life steal, and she now takes the damage a melee champion takes. On a melee champion Blade of The Ruined King deals 9% of current health per attack, not 6%. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge is rated A+ and Upgrade Collector A on her. Both items are in both builds. With Upgrade Infinity Edge, buy Infinity Edge right after boots."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Kindred wins 46.9% of games. The most common cores are The Collector, Blade of The Ruined King, Infinity Edge (7.1% of games, 52.7% won) and The Collector, Runaan's Hurricane, Infinity Edge (7.1%, 55.8% won). arammayhem.com gives no game counts, so the gap between them is not a measured difference.",
+  "Blitz, standard ARAM without augments: crit with on-hit builds won 58.0% of 4,834 games, on-hit 55.3% of 1,605 and crit 54.7% of 8,799. That queue has no augments.",
+  "Build A uses Blade of The Ruined King because it is in 57% of her Mayhem builds and in her most common Mayhem core, and the crit with on-hit build wins the most in standard ARAM. Build B is the crit build without it, for teams with 0 or 1 tanks.",
+  "Rapid Firecannon is in Blitz's top Mayhem tier but in 17% of standard ARAM crit builds at 52% won, below the items used here; it is left out.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters."
+ ]
+}

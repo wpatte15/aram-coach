@@ -1,0 +1,108 @@
+{
+ "champion": "Galio",
+ "title": "Galio",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 24.9% of Mayhem games, 54.9% won."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Unending Despair",
+    "Warmog's Armor",
+    "Hollow Radiance",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Heartsteel, Unending Despair, Warmog's Armor is the most common Mayhem core (15.8%, 54.5% won), and Unending Despair second won 56.0%. Shield of Durand's damage reduction rises by 1% of magic damage per 100 bonus health and 8% per 100 bonus magic resist, so health and magic resist make the taunt stance stronger. Hollow Radiance adds 40 magic resist and burns enemies nearby for 1% of bonus health per second; on Blitz, Heartsteel, Mercury's Treads, Hollow Radiance won 56.9% of 1437 standard-ARAM games. Jak'Sho last gives 45 armor and 45 magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Hollow Radiance",
+    "Force of Nature",
+    "Warmog's Armor"
+   ],
+   "why": "Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health; it won 59% of the 20% of Blitz tank games that bought it. Shield of Durand's magic damage reduction rises by 8% per 100 bonus magic resist, so magic resist counts twice here. Force of Nature adds 55 magic resist and 400 health. Warmog's Armor last for the health that the other items multiply."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Frozen Heart",
+    "Thornmail",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Galio uses mana, so Frozen Heart's 400 mana is used, and it slows the attack speed of every enemy within 700 units by 20% and adds 20 ability haste. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Jak'Sho last keeps some magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Morellonomicon"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Galio. Galio deals 86% of his damage as magic damage, so Morellonomicon applies the cut with every ability and gives 350 health and 75 AP; it reaches healers who never attack him."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: buy 3rd",
+   "items": [
+    "Randuin's Omen"
+   ],
+   "why": "Randuin's Omen cuts critical strike damage taken by 30% and gives 75 armor and 350 health. Its slow needs a button press; the passive and stats alone justify it against a fed critical strike marksman."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Lich Brain...): Riftmaker 3rd",
+   "items": [
+    "Riftmaker",
+    "Liandry's Torment"
+   ],
+   "why": "For Lich Brain (AP equal to 4% of bonus health), Back to Basics and Recursion. Riftmaker gives 350 health, 70 AP and AP equal to 2% of bonus health, so it suits a health build; Blitz rates it tier 1 on Galio in Mayhem. Winds of War, Justice Punch and Hero's Entrance scale with 70-90% AP. Liandry's Torment burns for 1% of maximum health per tick from every ability and adds 300 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so move the Immolate item up to 2nd: Hollow Radiance against magic, Sunfire Aegis against physical damage. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. With either, the 75-armor items give damage as well as defense. Buy them in place of Warmog's Armor and Hollow Radiance."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Galio is tier A with 52.4% won. Heartsteel is in 78% of builds, and the core Heartsteel, Warmog's Armor, Unending Despair in 15.8% (54.5% won). Build A follows it and adds Hollow Radiance, in 27% of builds.",
+  "Blitz, standard ARAM without augments: the Tank build won 55.7% of 12713 games. The AP build won 51.2% of 987 games and the AP/Bruiser build 49.2% of 530, with no core above 54 games; that sample is too small to make an AP build one of the three, so AP items are an augment row instead.",
+  "Winter's Approach (42% of Blitz tank games, 57% won, from a Giant's Belt and Tear of the Goddess start) is left out so one start serves all three builds; Blitz's figures come from a queue without augments.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

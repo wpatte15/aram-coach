@@ -1,0 +1,75 @@
+{
+ "champion": "Yone",
+ "title": "Yone",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["B. F. Sword"],
+   "why": "B. F. Sword builds into Yun Tal Wildarrows, the first item of build A, and later into Infinity Edge. It is the most common Mayhem start on him (11.17%, 57.43% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: YUN TAL RITE - default",
+   "items": ["Yun Tal Wildarrows", "Berserker's Greaves", "Rite of Ruin", "Death's Dance", "Infinity Edge", "Jak'Sho, The Protean"],
+   "why": "Yun Tal Wildarrows first: 50 attack damage, 45% attack speed, and crit chance that grows with each attack up to 25%. Spirit Cleave's cooldown scales with attack speed. Rite of Ruin third: 25% crit chance and 2.5% more per spell cast up to 20%, and Mortal Steel has a 4-second cooldown at rank 5. His passive raises the crit chance he gets from items. Death's Dance fourth: 60 attack damage and 50 armor, and 30% of damage taken is delayed and wiped on a takedown. Infinity Edge fifth. Jak'Sho last for 350 health and both resistances, raised by 30% after 5 seconds in a fight."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Vampiric Scepter", "Dagger"],
+   "why": "Both build into Blade of The Ruined King, the first item of build B. Dagger also builds into Berserker's Greaves. Blitz shows this start in 853 games of his crit build."
+  },
+  {
+   "kind": "build",
+   "label": "B: BOTRK SHIELDBOW - enemy has 2+ tanks",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Immortal Shieldbow", "Infinity Edge", "Death's Dance", "Jak'Sho, The Protean"],
+   "why": "Blade of The Ruined King deals 9% of current health per attack, which is worth most against large health pools. Immortal Shieldbow third: 25% crit chance and a 400 to 700 shield below 30% health. Infinity Edge, Death's Dance and Jak'Sho follow as in build A. Blitz: Berserker's Greaves, Blade of The Ruined King, Immortal Shieldbow won 58.9% of 3,029 standard-ARAM games."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Wit's End", "Maw of Malmortius"],
+   "why": "Mercury's Treads in place of Berserker's Greaves. Wit's End gives 50% attack speed, 45 magic resist and 45 magic damage on-hit; Blitz rates it in his top tier. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield; in build B only one of it and Immortal Shieldbow can be held. Buy one in place of Death's Dance."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then 5th",
+   "items": ["Plated Steelcaps", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen in place of Jak'Sho cuts crit damage by 30% against crit marksmen; its press-to-use slow is not needed for its 350 health and 75 armor to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build B, IE swaps for",
+   "items": ["Lord Dominik's Regards"],
+   "why": "35% armor penetration and up to 15% more damage against enemies with bonus health. Spirit Cleave already deals 8% to 12% of maximum health. Blitz shows Lord Dominik's Regards in 8% of crit builds at 59% won."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: swap IE for. VS SHIELDS: 5th",
+   "items": ["Mortal Reminder", "Serpent's Fang"],
+   "why": "Mortal Reminder gives 25% crit chance and inflicts Grievous Wounds on every physical hit. Serpent's Fang halves the shields of enemies he damages, and Mortal Steel and Spirit Cleave hit several of them."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT: IE 3rd",
+   "items": ["Infinity Edge", "Bloodthirster"],
+   "why": "For Jeweled Gauntlet (rated S on him: abilities can crit, so Mortal Steel, Spirit Cleave and Fate Sealed crit), Zealot, Tank It Or Leave It and Soul Siphon (25% each). His passive raises item crit chance, so he reaches a high crit chance early and Infinity Edge third adds the most. Bloodthirster can then replace Jak'Sho when he is not the frontline."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "Death's Dance", "The Collector", "Ravenous Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge and Upgrade Death's Dance are rated A+ on him. Ravenous Hydra's press-to-use part is not needed for its 12% life steal and cleave to be worth buying."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Yone wins 53.64%. Yun Tal Wildarrows, Rite of Ruin, Death's Dance is the most common core (5.8% of games, 61.8% won). Rite of Ruin wins 58.8% in 40.5% of builds. Blade of The Ruined King is in 69.1% of builds at 52.1% won. arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Crit won 57.2% of 9,849 games, Crit/On-Hit 54.6% of 1,839, On-Hit 50.5% of 2,373 and AD 48.7% of 1,564. Rite of Ruin is a Mayhem item that the standard data does not show.",
+  "Build A follows the best-won Mayhem core and adds Jak'Sho for health, as the player's rule for melee fighters requires. Blitz rates Jak'Sho in his top Mayhem tier.",
+  "Build B is Blitz's most played crit core, for games with two or more tanks.",
+  "Experimental Hexplate, Stridebreaker and Black Cleaver are left out: Blitz rates them in his lowest tiers."
+ ]
+}

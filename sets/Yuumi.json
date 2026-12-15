@@ -1,0 +1,62 @@
+{
+ "champion": "Yuumi",
+ "title": "Yuumi",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1300g)",
+   "items": ["Tear of the Goddess", "Bandleglass Mirror"],
+   "why": "Bandleglass Mirror builds into Moonstone Renewer, the first item. Tear of the Goddess builds into Whispering Circlet, the second. It is the most common Mayhem start (32.4% of games, 56.1% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: HEAL AND SHIELD - default",
+   "items": ["Moonstone Renewer", "Whispering Circlet", "Ardent Censer", "Staff of Flowing Water", "Dawncore", "Rabadon's Deathcap"],
+   "why": "No boots: attached to an ally she moves with them and is untargetable, and only 4.5% of Mayhem builds buy boots. Zoomies shields the ally for 65 to 165 plus 30% of ability power every 10 seconds, You and Me! gives her 5% to 15% heal and shield power and the ally healing on hit, and Final Chapter heals 150 to 250 plus 50% of ability power. Moonstone Renewer first: every shield chains 35% to another ally. Whispering Circlet second, then Ardent Censer: the attached ally gains 25% attack speed and 20 magic damage per hit; Moonstone, Whispering Circlet, Ardent Censer won 54.8% of 767 standard games. Staff of Flowing Water and Dawncore next. Rabadon's Deathcap last raises every heal and shield that scales with ability power."
+  },
+  {
+   "kind": "options",
+   "label": "NO ALLY ATTACKS? buy instead of Ardent",
+   "items": ["Echoes of Helia"],
+   "why": "Ardent Censer only helps allies who basic attack. Echoes of Helia stores 35% of the damage from Prowling Projectile and Final Chapter and adds it to the next shield or heal."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP DAMAGE - only if team has no damage",
+   "items": ["Luden's Echo", "Horizon Focus", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "No boots, for the same reason as build A. Prowling Projectile deals up to 380 plus 30% of ability power when it flies at least 1.35 seconds, so it is usually cast from more than 600 units away and marks the target through Horizon Focus for 10% more damage. Luden's Echo first, Horizon Focus second, Shadowflame third, Rabadon's Deathcap fourth. This build won 43.5% of 1,953 standard games, against 49.3% for heal and shield."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Prowling Projectile and Final Chapter apply Grievous Wounds to every enemy hit. 75 ability power, 350 health and 15 ability haste. In build A it takes the place of Staff of Flowing Water."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Purist - Caster: buy this 3rd",
+   "items": ["Sword of Blossoming Dawn"],
+   "why": "Purist - Caster turns bonus attack speed into ability haste at 0.65 per 1%. Sword of Blossoming Dawn gives 1.2% attack speed per 1% heal and shield power. With its own 12%, Whispering Circlet and You and Me!'s up to 15%, that is above 40% attack speed, about 26 ability haste, plus its own 15. Blitz rates Purist - Caster tier 1 on her."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge"],
+   "why": "Upgrade Stormsurge does nothing until Stormsurge is owned. In build A buy it in place of Rabadon's Deathcap. Upgrade Sword of Blossoming Dawn is not listed: its heal fires on her basic attacks, and attached she does not attack."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: the most common core is Moonstone Renewer, Whispering Circlet, Ardent Censer (18.3% of games, 52.6% won). Mikael's Blessing is in 41% of builds and Dawncore in 32%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: heal and shield builds won 49.3% of 4,685 games and ability power builds 43.5% of 1,953. Build A follows the heal and shield core.",
+  "Both builds have no boots. The brief asks for one pair, but she spends fights attached to an ally and the Mayhem data shows 4.5% of her builds with boots.",
+  "Mikael's Blessing, Redemption and Shurelya's Battlesong are left out because their effect is a button. Diadem of Songs (61% of Mayhem builds) is not on this patch's ARAM shop sheet. No dive row: attached, she is untargetable. No purely defensive items."
+ ]
+}

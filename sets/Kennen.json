@@ -1,0 +1,105 @@
+{
+  "champion": "Kennen",
+  "title": "Kennen",
+  "patch": "16.24",
+  "written": "2026-12-14",
+  "rows": [
+    {
+      "kind": "start",
+      "label": "START for A (1400g)",
+      "items": [
+        "Hextech Alternator",
+        "Boots"
+      ],
+      "why": "Hextech Alternator builds into Stormsurge, the first item of build A; Boots build into Sorcerer's Shoes. This start is in 3,185 standard ARAM games. Kennen uses energy, so Lost Chapter and the mana items are not for him."
+    },
+    {
+      "kind": "build",
+      "label": "A: BURST - default",
+      "items": [
+        "Stormsurge",
+        "Sorcerer's Shoes",
+        "Shadowflame",
+        "Rabadon's Deathcap",
+        "Liandry's Torment",
+        "Void Staff"
+      ],
+      "why": "His R deals up to 825 + 168.75% AP to each enemy near him, and Q, W and E each add a mark toward a stun. One R plus a Q takes a quarter of a target's health within 2.5 seconds, which triggers Stormsurge. Shadowflame third makes his damage strike for 120% below 40% health. Rabadon's Deathcap fourth. Liandry's fifth: the R bolts keep its burn of 1% maximum health every 0.5 seconds on every enemy in the storm, and it adds 300 health. Void Staff last."
+    },
+    {
+      "kind": "start",
+      "label": "START for B (1400g)",
+      "items": [
+        "Haunting Guise"
+      ],
+      "why": "Haunting Guise builds into Liandry's Torment, the first item of build B. It gives 30 ability power, 200 health and up to 6% more damage as a fight goes on. The 100 gold left over carries to the next purchase."
+    },
+    {
+      "kind": "build",
+      "label": "B: BURN - enemy has 2+ tanks",
+      "items": [
+        "Liandry's Torment",
+        "Sorcerer's Shoes",
+        "Void Staff",
+        "Rabadon's Deathcap",
+        "Shadowflame",
+        "Rylai's Crystal Scepter"
+      ],
+      "why": "Tanks survive the burst, and his R bolts hit for several seconds, so Liandry's burn of 6% maximum health over 3 seconds is renewed on every tank in the storm. Liandry's won 54% in 9% of standard ARAM games. Void Staff third because tanks hold magic resist early. Rylai's last adds 400 health and a 30% slow on every hit."
+    },
+    {
+      "kind": "options",
+      "label": "THEY KEEP DIVING YOU: buy one 3rd",
+      "items": [
+        "Banshee's Veil",
+        "Rylai's Crystal Scepter",
+        "Cosmic Drive"
+      ],
+      "why": "Banshee's Veil gives 105 AP and blocks one ability. Rylai's gives 65 AP and 400 health and slows every enemy his R hits by 30%; it won 56% in 4% of standard ARAM games. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit. All three are ability power items."
+    },
+    {
+      "kind": "options",
+      "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+      "items": [
+        "Void Staff"
+      ],
+      "why": "Move Void Staff up from last. It ignores 40% of magic resist. 89% of his damage is magic."
+    },
+    {
+      "kind": "options",
+      "label": "VS BIG HEALING: buy 3rd",
+      "items": [
+        "Morellonomicon"
+      ],
+      "why": "Cuts the healing of every enemy his magic damage touches. His R reaches the whole enemy team in a fight. It adds 350 health."
+    },
+    {
+      "kind": "options",
+      "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+      "items": [
+        "Rite of Ruin",
+        "Infinity Edge"
+      ],
+      "why": "Jeweled Gauntlet (S on arammayhem.com, Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP; every R bolt can crit. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+    },
+    {
+      "kind": "options",
+      "label": "AUG NAMES AN ITEM: buy that item",
+      "items": [
+        "Stormsurge",
+        "Rabadon's Deathcap",
+        "Zhonya's Hourglass"
+      ],
+      "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge, already first in build A. The Wooglet's Witchcap quest (Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+      "allow": [
+        "Zhonya's Hourglass"
+      ]
+    }
+  ],
+  "basis": [
+    "arammayhem.com, Mayhem patch 16.24: Kennen is tier C at 45.2% won. The cores open with Hextech Rocketbelt (Rocketbelt, Shadowflame, Rabadon's Deathcap 6.5%, 47.7%). Stormsurge, Shadowflame, Rabadon's Deathcap wins 48.8% in 3.5%. The page gives no game counts.",
+    "Blitz, standard ARAM without augments: Hextech Rocketbelt, Sorcerer's Shoes, Stormsurge won 52.1% of 687 games and Shadowflame third 51.1% of 573; Zhonya's Hourglass third won 44.3% of 1,017.",
+    "Hextech Rocketbelt and Zhonya's Hourglass are left out because their effects are buttons. Build A starts with Stormsurge, the item that wins most after Rocketbelt in both sources.",
+    "Kennen uses energy, so Luden's Echo and Malignance (mana items) are left out. Build B and the Liandry's and Rylai's placements lean on standard ARAM samples of 4% to 9%. No purely defensive items."
+  ]
+}

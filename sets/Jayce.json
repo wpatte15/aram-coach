@@ -1,0 +1,75 @@
+{
+ "champion": "Jayce",
+ "title": "Jayce",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Tear of the Goddess", "Serrated Dirk"],
+   "why": "Tear of the Goddess builds into Manamune and Serrated Dirk into Hubris, the first and third items of build A. Blitz shows this start in 7,367 games. Tear stacks mana from the first minute."
+  },
+  {
+   "kind": "build",
+   "label": "A: LETHALITY POKE - default",
+   "items": ["Hubris", "Ionian Boots of Lucidity", "Manamune", "The Collector", "Serylda's Grudge", "Edge of Night"],
+   "why": "Jayce spends most fights in Cannon Stance, firing Shock Blast through Acceleration Gate. Lethality removes a fixed amount of armor, which suits poke on targets who have not built armor. Hubris first: bonus attack damage per kill. Ionian Boots for ability haste on Shock Blast (16s to 6s by rank). Manamune third: 35 attack damage plus 2% of maximum mana as attack damage, and Hyper Charge's mana per strike keeps it fed. The Collector fourth executes below 5% health. Serylda's Grudge fifth: 35% armor penetration and a slow on targets below half health. Edge of Night last for 250 health and a spell shield."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Tear of the Goddess", "Long Sword", "Glowing Mote"],
+   "why": "Tear of the Goddess builds into Manamune. Long Sword and Glowing Mote build into Eclipse, the first item of build B."
+  },
+  {
+   "kind": "build",
+   "label": "B: BRUISER - our team has no frontline",
+   "items": ["Eclipse", "Mercury's Treads", "Manamune", "Spear of Shojin", "Death's Dance", "Maw of Malmortius"],
+   "why": "For games where he has to fight in Hammer Stance. Eclipse first: two hits within 2 seconds deal 6% of maximum health and give a shield, and To the Skies into Thundering Blow is two hits. Spear of Shojin fourth: 450 health, 25 basic ability haste and up to 12% more ability damage. Death's Dance and Maw of Malmortius give armor and magic resist with attack damage. Spear of Shojin is in 19% of Mayhem builds at 45.8% won, so this build has little data behind it."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Maw of Malmortius"],
+   "why": "Mercury's Treads in place of Ionian Boots in build A. Maw of Malmortius gives 60 attack damage, 40 magic resist and a magic shield; it is in 35% of Blitz's standard-ARAM AD builds. In build A it replaces The Collector."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Death's Dance"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Death's Dance gives 60 attack damage and 50 armor, and wipes delayed damage on a takedown. In build A it replaces The Collector."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: swap Serylda's for",
+   "items": ["Lord Dominik's Regards", "Black Cleaver"],
+   "why": "Lord Dominik's Regards adds up to 15% damage against bonus health; Blitz shows it at 50% to 54% won, above his other items. Black Cleaver cuts armor for the team and gives 400 health, for build B. Only one of these and Serylda's Grudge can be held."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: swap Serylda's. SHIELDS: 4th",
+   "items": ["Mortal Reminder", "Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Mortal Reminder inflicts Grievous Wounds on every physical hit and keeps 30% armor penetration; only one of it and Serylda's Grudge can be held. Chempunk Chainsword does the same with 450 health, for build B. Serpent's Fang halves the shields of enemies he damages; in build A it replaces The Collector."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT (Jeweled Gauntlet): 4th",
+   "items": ["Infinity Edge", "Lord Dominik's Regards"],
+   "why": "Jeweled Gauntlet is rated S on him: Shock Blast and his other abilities can crit. With The Collector's 25% and the augment's 25%, Infinity Edge's 30% crit damage applies to half his hits. Lord Dominik's Regards then replaces Serylda's Grudge."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Death's Dance", "Sundered Sky"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector is rated A on him."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Jayce wins 48.39%. The most common core is Hubris, The Collector, Manamune (31.9% of games, 46.1% won); Hubris, Manamune, Serylda's Grudge won 48.6% in 6.6%. arammayhem.com gives no game counts.",
+  "Blitz, standard ARAM without augments: Lethality won 46.1% of 16,282 games, AD 47.5% of 1,053, Crit 43.7% of 483 and Crit/Lethality 43.4% of 2,601. Hubris, Manamune, Ionian Boots won 49.9% of 946 games.",
+  "Build A is the lethality poke build that the data shows. Jayce fights at range for much of a fight, so the player's health rule for melee fighters is met with Edge of Night's 250 health and spell shield rather than a full health item.",
+  "Build B is a bruiser build for Hammer Stance when the team has no frontline. Few players buy it and its items show no better win rate, so it is an alternative and not a measured improvement.",
+  "Every build on Jayce wins under 50% in both sources."
+ ]
+}

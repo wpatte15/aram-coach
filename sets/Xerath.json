@@ -1,0 +1,70 @@
+{
+ "champion": "Xerath",
+ "title": "Xerath",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Blackfire Torch, the first items of both builds. 33% of Mayhem Xerath games start with it alone. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Horizon Focus", "Void Staff"],
+   "why": "Luden's Echo first: 100 ability power and a burst of 75 + 5% AP on the first ability that lands, split to nearby enemies. Arcanopulse (5 second cooldown at rank 5) and each of the 6 Rite of the Arcane shots renew the chance to trigger it. Shadowflame second: 110 ability power, 15 magic penetration, and 20% more magic damage on targets below 40% health, which is where the ultimate's barrages finish them. Rabadon's Deathcap third, once two items of ability power are there to multiply by 30%; it won 52% of standard ARAM games, the most among his common items. Horizon Focus fourth: Arcanopulse and the ultimate hit from 600 or more units away almost every cast, so the 10% damage mark is close to permanent. Void Staff last, once enemies have built magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Void Staff", "Rabadon's Deathcap"],
+   "why": "Against tanks, burst runs out before their health does. Liandry's burns 1% of maximum health every 0.5 seconds for 3 seconds and adds 300 health. Arcanopulse and Eye of Destruction hit several enemies, so Blackfire Torch adds 4% ability power per burning enemy. Void Staff fourth because tanks hold magic resist from their first items. This core won 51.9% of Mayhem games in 3.1% of builds, a small share."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's gives 65 ability power and 400 health, and every ability hit slows by 30%; with Eye of Destruction's 80% center slow, divers rarely reach him. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds, for enemies who open with a hook or one engage spell. The ultimate roots him in place, so these matter more for him than for mobile mages."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 96% of his damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power and 350 health. Every instance of magic damage cuts the target's healing for 3 seconds, and Arcanopulse and the ultimate reach targets the rest of his team cannot."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com, Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast; Xerath casts often. Infinity Edge adds 25% chance and 30% crit damage, a larger gain than another ability power item once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 2nd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. Witchful Thinking gives up to 80. With any of them, each point of ability power is worth more, so move Rabadon's Deathcap and its 30% multiplier up to second item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge: buy it second. A Rite of the Arcane volley easily takes a quarter of a fragile target's health within 2.5 seconds. The Wooglet's Witchcap quest (A+, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: the most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (17.2% of games, 50.2% won). Luden's Echo, Horizon Focus, Shadowflame is second (11.2%, 48.7%). Blackfire Torch, Liandry's Torment, Shadowflame wins 51.9% in 3.1%. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: 25,185 games at 50.0%. Luden's Echo is in 82% and Shadowflame in 72%. Rabadon's Deathcap and Stormsurge each win 52%, the most among common items.",
+  "Build A follows the most common Mayhem core and adds Horizon Focus fifth because his long-range abilities trigger it on nearly every cast. Build B is the burn core for teams with two or more tanks.",
+  "Malignance (15% of standard builds, 49% won) was left out: its zone needs the ultimate, which is on a 100 to 130 second cooldown. Zhonya's Hourglass (7%, 46% won) is left out because its effect is a button.",
+  "No purely defensive items. The dive row holds ability power items with health or a spell shield."
+ ]
+}

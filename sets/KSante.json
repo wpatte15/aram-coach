@@ -1,0 +1,99 @@
+{
+ "champion": "KSante",
+ "title": "K'Sante",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Chain Vest",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Unending Despair, the first item of every build below. A Chain Vest start was 3.2% of Mayhem games and won 58.8%, the highest of K'Sante's starts; the site gives no game counts."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Unending Despair",
+    "Mercury's Treads",
+    "Jak'Sho, The Protean",
+    "Iceborn Gauntlet",
+    "Kaenic Rookern",
+    "Thornmail"
+   ],
+   "why": "K'Sante's damage comes from resistances, not health: Ntofo Strikes deals 40% of bonus armor plus 40% of bonus magic resist, and Path Maker's share of maximum health rises with both. Unending Despair first gives 50 armor and 400 health and heals from its drain. Jak'Sho gives 45 armor and 45 magic resist and raises both by 30% in long fights. Iceborn Gauntlet adds 50 armor and a Spellblade hit of 150% base AD with a slow after every ability; Ntofo Strikes has a 3.5 second cooldown, so it triggers often. Kaenic Rookern and Thornmail add 80 magic resist and 75 armor."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Unending Despair",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Jak'Sho, The Protean",
+    "Force of Nature",
+    "Iceborn Gauntlet"
+   ],
+   "why": "Kaenic Rookern moves to third: 80 magic resist and a magic shield worth 15% of maximum health. It won 51% of the 37% of Blitz games that bought it, the best of K'Sante's common items. Force of Nature adds 55 magic resist and 400 health. Every point of magic resist also feeds Ntofo Strikes and Path Maker."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Unending Despair",
+    "Plated Steelcaps",
+    "Iceborn Gauntlet",
+    "Jak'Sho, The Protean",
+    "Thornmail",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Iceborn Gauntlet, Thornmail and Randuin's Omen give 50, 75 and 75 armor, and every point of bonus armor adds to Ntofo Strikes and Path Maker. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the stats and passive alone justify it."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Chempunk Chainsword"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack K'Sante and is already in builds A and C; move it up. K'Sante deals 83% of his damage as physical damage, so Chempunk Chainsword applies the same cut to every enemy his abilities hit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy 4th",
+   "items": [
+    "Heartsteel",
+    "Warmog's Armor"
+   ],
+   "why": "For Goliath, Tank Engine, Mad Scientist and Heavy Hitter, which multiply or reward health. Footwork's shield is 15% of bonus health and All Out's strike 5% of bonus health. Heartsteel adds health permanently; Warmog's Armor adds 12% of bonus health from items. Buy them in place of Kaenic Rookern and Thornmail."
+  },
+  {
+   "kind": "options",
+   "label": "AUG RESISTS (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Randuin's Omen",
+    "Force of Nature"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor to the attack after each ability, and Fortified, Mystic Guard and Steadfaster Presence raise bonus armor or magic resist by 16-25%. Each also raises Ntofo Strikes and Path Maker damage. K'Sante uses mana, so Frozen Heart's 400 mana is used."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Hollow Radiance won 54% of the 10% of Blitz games that bought it. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: K'Sante is tier C with 45.0% won. The common items all win below that champion average: Heartsteel 41.9% in 84% of builds, Iceborn Gauntlet 42.0%, Jak'Sho 43.2%, Unending Despair 43.6%.",
+  "Blitz, standard ARAM without augments: the Tank build won 47.3% of 2592 games; Kaenic Rookern (51%) and Hollow Radiance (54%) were the only common items above 50%.",
+  "This set leaves the common Heartsteel-first build because K'Sante's abilities scale with bonus armor and magic resist and only Footwork and All Out use health. Heartsteel builds won the least of his common items. This is reasoning from the kit; the data does not show a resist-first build winning more.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

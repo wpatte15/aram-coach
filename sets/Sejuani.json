@@ -1,0 +1,108 @@
+{
+ "champion": "Sejuani",
+ "title": "Sejuani",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 29.1% of Mayhem games and in 853 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Warmog's Armor",
+    "Unending Despair",
+    "Jak'Sho, The Protean",
+    "Hollow Radiance"
+   ],
+   "why": "This is the most common Mayhem core: Heartsteel, Warmog's Armor, Unending Despair in 28.2% of games, 51.4% won. Winter's Wrath deals 12% of Sejuani's maximum health over its two swings with a 5 second cooldown at rank 5, so health is her damage. On Blitz, Heartsteel, Mercury's Treads, Warmog's Armor won 54.8% of 431 games. Jak'Sho adds 45 armor and 45 magic resist. Hollow Radiance burns nearby enemies for 1% of bonus health per second; it won 55% of the 11% of Blitz games that bought it."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Spirit Visage",
+    "Unending Despair"
+   ],
+   "why": "Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health; it won 54% of the 36% of Blitz games that bought it. Spirit Visage adds 50 magic resist and raises healing by 25%, which applies to Unending Despair's drain and Warmog's Armor's regeneration; it won 56% of the 12% of Blitz games that bought it."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10% and won 49.2% in Mayhem against 47.5% for Mercury's Treads. Sejuani uses mana, so Frozen Heart's 400 mana is used, and it slows the attack speed of every enemy within 700 units by 20%. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Chempunk Chainsword"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Sejuani. Winter's Wrath deals physical damage to everyone in its arc, so Chempunk Chainsword applies the same cut to healers who never attack her and adds 450 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): 4th",
+   "items": [
+    "Titanic Hydra",
+    "Overlord's Bloodmail"
+   ],
+   "why": "For Heavy Hitter, Goliath, Tank Engine, Mad Scientist and Celestial Body. Titanic Hydra adds 1% of maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed, the passive alone justifies it. Overlord's Bloodmail turns 2.5% of bonus health into attack damage. Buy them in place of Jak'Sho and Hollow Radiance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Lich Brain...): Riftmaker 4th",
+   "items": [
+    "Riftmaker"
+   ],
+   "why": "For Lich Brain (AP equal to 4% of bonus health) and Back to Basics. Riftmaker gives 350 health, 70 AP and AP equal to 2% of bonus health. Winter's Wrath scales with 80% AP, and Arctic Assault, Permafrost and Glacial Prison with 60-80% AP."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. With either, the 75-armor items give damage as well as defense. Buy them in place of Warmog's Armor and Hollow Radiance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so move the Immolate item up to 2nd: Hollow Radiance against magic, Sunfire Aegis against physical damage. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Heartsteel is in 95% of Sejuani builds, and the core Heartsteel, Warmog's Armor, Unending Despair in 28.2% (51.4% won, against the champion's 48.3%). Build A follows it.",
+  "Blitz, standard ARAM without augments: the Tank build won 52.6% of 5811 games; the Warmog's Armor core won 54.8% of 431 and the Unending Despair core 50.1% of 541.",
+  "Winter's Approach (41% of Blitz games, from a Giant's Belt and Tear of the Goddess start) is left out so one start serves all three builds; with Heartsteel it won 46.6% in Mayhem. Thornmail won 46.4% in Mayhem and is kept to build C and the healing row.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "champion": "Veigar",
+ "title": "Veigar",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Blasting Wand", "Tear of the Goddess"],
+   "why": "Blasting Wand builds into Rod of Ages and Tear of the Goddess into Archangel's Staff. Tear starts gaining mana from the first fight. This start won 52.3% in 7.1% of Mayhem games."
+  },
+  {
+   "kind": "build",
+   "label": "A: STACKING - default",
+   "items": ["Rod of Ages", "Sorcerer's Shoes", "Archangel's Staff", "Rabadon's Deathcap", "Shadowflame", "Void Staff"],
+   "why": "Rod of Ages first because it grows for 10 minutes: up to 75 AP and 450 health. Archangel's Staff gains up to 360 mana and gives AP equal to 1% bonus mana. Veigar gains permanent AP from every ability hit and takedown, so Rabadon's Deathcap's 30% multiplies a larger total than on other mages. Shadowflame makes his R, which already scales with missing health, strike for 120% below 40% health. Void Staff last."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURST - enemy has 0-1 tanks",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Rabadon's Deathcap", "Shadowflame", "Void Staff", "Stormsurge"],
+   "why": "Against fragile teams, damage early is worth more than mana that grows. Luden's Echo adds 75 + 5% AP to the first ability that lands and gives 100 AP at once. Rabadon's Deathcap third: Luden's, Rabadon's, Shadowflame in that order won 53.0% in Mayhem, and the same Rabadon's-third core won 51.6% of 1,788 standard ARAM games."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Liandry's Torment", "Void Staff"],
+   "why": "Liandry's burns 1% of maximum health every 0.5 seconds for 3 seconds; Q and W renew it. Void Staff ignores 40% of magic resist. Either comes before Rabadon's Deathcap against two tanks."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability. Cosmic Drive gives 70 AP, 350 health and 25 ability haste, which brings his E cage back sooner. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 94% of his damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy his magic damage touches. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG MIND TO MATTER: play build A",
+   "items": ["Rod of Ages", "Archangel's Staff"],
+   "why": "Mind to Matter gives health equal to 50% of maximum mana. Rod of Ages gives up to 800 mana and Archangel's Staff up to 960, so build A turns into about 900 bonus health with no defensive item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP; his stacked AP raises that further. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (Blitz tier 1) needs Stormsurge. The Wooglet's Witchcap quest (A+) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Luden's Echo, Shadowflame, Rabadon's Deathcap is in 11.5% of games (50.8% won) and Rod of Ages, Archangel's Staff, Rabadon's Deathcap in 10.1% (52.4%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the Luden's Echo build won 49.4% of 21,640 games and the Rod of Ages build 52.6% of 2,138. Both sources favor Rod of Ages, so it is build A.",
+  "Build B keeps the Luden's Echo build for teams with few tanks, ordered with Rabadon's Deathcap third as in the best of its cores.",
+  "Warmog's Armor, Kaenic Rookern and the Blitz 'Tank' build (54.0% of 632 games) are left out: they are purely defensive and Veigar is a mage.",
+  "Zhonya's Hourglass (17% of standard builds) is left out because its effect is a button."
+ ]
+}

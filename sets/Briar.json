@@ -1,0 +1,75 @@
+{
+ "champion": "Briar",
+ "title": "Briar",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Caulfield's Warhammer", "Long Sword"],
+   "why": "Caulfield's Warhammer is half of Hubris, the first item of both builds. Long Sword builds into Hubris, The Collector and Death's Dance. Together: 30 attack damage and 10 ability haste. Long Sword, Pickaxe, Caulfield's Warhammer is the most common Mayhem start that leads to Hubris (53.7% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: LETHALITY BRUISER - default",
+   "items": ["Hubris", "Mercury's Treads", "The Collector", "Death's Dance", "Sterak's Gage", "Spirit Visage"],
+   "why": "Hubris first: 55 attack damage, 18 lethality, 10 ability haste, and more attack damage after each kill. Head Rush scales with 80% of bonus attack damage, Chilling Scream with 100%, and Blood Frenzy's attacks with 60 to 100% of attack damage. Head Rush also cuts the target's armor by 10 to 20%, which adds to lethality. The Collector second: 50 attack damage, 10 lethality, 25% crit chance for Blood Frenzy's fast attacks, and it executes enemies left below 5% of maximum health, which follows Snack Attack's missing-health damage. Mercury's Treads: 30% tenacity, because Blood Frenzy and Certain Death make her run at the nearest enemy and she cannot walk out of crowd control. Death's Dance third: 60 attack damage, 50 armor, and 30% of the damage she takes is delayed and removed by a takedown. Sterak's Gage fourth: 400 health, attack damage equal to 45% of base, and a shield of 60% of bonus health below 30% health. Spirit Visage last: 400 health and 50 magic resist, and it raises her passive's bleed healing, Chilling Scream's heal of up to 16% of maximum health and Certain Death's life steal by 25%."
+  },
+  {
+   "kind": "build",
+   "label": "B: CRIT - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "The Collector", "Infinity Edge", "Death's Dance", "Bloodthirster"],
+   "why": "The Mayhem core Hubris, The Collector, Infinity Edge (8.6% of games, 56.1% won). The Collector and Infinity Edge give 50% crit chance, and Infinity Edge adds 75 attack damage and 30% crit damage. Blood Frenzy adds 55 to 95% attack speed, so she attacks enough for crit to pay. Death's Dance fourth as in build A. Bloodthirster last: 80 attack damage, 15% life steal on top of Certain Death's 10 to 20%, and life steal above full health becomes a shield. This build has no health and is for games where few enemies buy armor or health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Spirit Visage", "Maw of Malmortius", "Kaenic Rookern"],
+   "why": "In build A move Spirit Visage up to fourth. Maw of Malmortius gives 60 attack damage, 40 magic resist and a shield against magic; it takes Sterak's Gage's place, because a player can hold only one of the two, and fits build B in place of Bloodthirster. Kaenic Rookern gives 400 health and 80 magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Death's Dance is already in both builds. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack her. Buy one in place of Spirit Visage in build A or Bloodthirster in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Black Cleaver", "Lord Dominik's Regards", "Blade of The Ruined King"],
+   "why": "Play build A. Black Cleaver gives 400 health, and Blood Frenzy's attacks apply all five stacks in under two seconds, a 30% armor cut for the whole team; it won 59% of the standard ARAM bruiser games it was in. Lord Dominik's Regards gives 35% armor penetration and up to 15% more damage against bonus health. A player can hold only one of the two. Blade of The Ruined King deals 9% of the target's current health on every attack, which is worth buying only against large health pools. Buy one in place of Death's Dance."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 3rd item. VS SHIELDS: 3rd",
+   "items": ["Chempunk Chainsword", "Mortal Reminder", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy she deals physical damage to and carries 450 health; it fits build A in place of Death's Dance. Mortal Reminder does the same with 30% armor penetration and 25% crit chance and fits build B. Serpent's Fang halves the shields of enemies she damages, and Blood Frenzy's attacks hit an area around the target."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Overlord's Bloodmail", "Heartsteel", "Sterak's Gage"],
+   "why": "For Goliath, Tank Engine, Celestial Body and Mad Scientist's large form. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage, which all of her abilities scale with. Heartsteel gives 900 health, and Steel Your Heart is a quest that needs it. Sterak's Gage moves up: its shield is 60% of bonus health. Chilling Scream heals a share of maximum health, so health also raises her healing."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy this 3rd",
+   "items": ["Infinity Edge"],
+   "why": "For It's Critical (50% crit chance) and for Soul Siphon, Zealot, Tank It Or Leave It, Twin Fire and Critical Rhythm (25% each). Soul Siphon also heals for 12% of crit damage. Infinity Edge adds 75 attack damage, 25% chance and 30% crit damage. In build A it takes Spirit Visage's place; build B already has it."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "The Collector", "Infinity Edge", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40% and the heal to 125% of bonus attack damage. Upgrade Collector raises the execute threshold with each kill. Upgrade Sundered Sky halves its cooldown to 5 seconds. Ultra Hydra is a quest to own Ravenous Hydra, Titanic Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Briar wins 49.1% of games. The most common core is Hubris, The Collector, Death's Dance (20% of games, 54.8% won), then Hubris, The Collector, Infinity Edge (8.6%, 56.1%). Hubris is in 67% of builds. Sundered Sky is in 29% and those win 49.6%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: bruiser builds won 55.1% of 1,246 games, AD builds 54.5% of 376, lethality builds 53.7% of 285 and tank builds 50.0% of 308.",
+  "Build A is the most common Mayhem core with Sterak's Gage and Spirit Visage added, for the player's rule that a melee fighter's default build has health: the core itself has none. Spirit Visage is in Blitz's top Mayhem tier and won 57% of the standard ARAM bruiser games it was in, and it raises all of her healing.",
+  "Build B is the second Mayhem core, which wins the most of the common cores, for games where the enemy buys little armor or health.",
+  "The Sundered Sky bruiser build from standard ARAM is left out: its Mayhem builds win below her average. Eclipse is left out: it is in Blitz's top tier but in no common Mayhem core."
+ ]
+}

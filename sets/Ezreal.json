@@ -1,0 +1,75 @@
+{
+ "champion": "Ezreal",
+ "title": "Ezreal",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Sheen", "Tear of the Goddess"],
+   "why": "Sheen builds into Trinity Force, the first item of build A. Tear of the Goddess builds into Manamune and starts stacking mana from the first fight. This is the most common start in every standard ARAM AD build (2,993 and 5,096 games). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: SPELLBLADE AD - default",
+   "items": ["Trinity Force", "Ionian Boots of Lucidity", "Manamune", "Spear of Shojin", "Serylda's Grudge", "Endless Hunger"],
+   "why": "Mystic Shot has a 4.5 second cooldown at rank 5, deals 130% of attack damage, and lowers all his cooldowns when it hits, so each cast readies the next Spellblade attack. Trinity Force first: 36 attack damage, 30% attack speed, 333 health, 15 ability haste, and a Spellblade attack for 200% of base attack damage. Ionian Boots of Lucidity second for 10 ability haste. Manamune third: 35 attack damage plus 2% of maximum mana, and Mystic Shot stacks it every cast. Spear of Shojin fourth: 45 attack damage, 450 health, 25 basic ability haste, and up to 12% more ability damage. Serylda's Grudge fifth, when enemies have armor: 35% armor penetration, and abilities slow targets below 50% health. Endless Hunger last: 65 attack damage, 5% omnivamp, and ability haste from bonus attack damage."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo, the first item of build B. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP - team lacks magic damage",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Lich Bane", "Stormsurge", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Essence Flux deals 70% to 90% of ability power, Arcane Shift 75%, and Trueshot Barrage 90% to every enemy in its line, while Mystic Shot gains only 15%. Take this build when the team has little magic damage. Luden's Echo first: 100 ability power, and the first ability to hit fires 75 + 5% of ability power at up to 6 enemies. Lich Bane third: 100 ability power, and each Mystic Shot readies a Spellblade attack for 75% of base attack damage plus 40% of ability power. Stormsurge fourth: 90 ability power, 15 magic penetration, and a strike of 125 + 10% of ability power on enemies who lose 25% of their health in 2.5 seconds. Shadowflame fifth: 20% more magic damage to targets below 40% health. Rabadon's Deathcap last, to multiply the most ability power by 30%."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A Serylda's 4th, B Void 5th",
+   "items": ["Serylda's Grudge", "Void Staff"],
+   "why": "Build A: move Serylda's Grudge up for its 35% armor penetration. Build B: Void Staff ignores 40% of magic resist and takes Shadowflame's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: A swap Serylda's, B 4th",
+   "items": ["Mortal Reminder", "Morellonomicon"],
+   "why": "Mortal Reminder for build A: 30% armor penetration and 25% crit chance, and his physical damage applies Grievous Wounds. It cannot be held with Serylda's Grudge. Morellonomicon for build B: 75 ability power and 350 health, and his magic damage applies Grievous Wounds. It takes Stormsurge's place."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Maw of Malmortius", "Death's Dance", "Banshee's Veil"],
+   "why": "All three carry damage. Maw of Malmortius for build A against magic damage: 60 attack damage, 40 magic resist, and a magic shield of 150 + 112.5% of bonus attack damage below 30% health. Death's Dance for build A against physical damage: 60 attack damage and 50 armor, and it delays 10% of damage taken. Banshee's Veil for build B: 105 ability power, 40 magic resist, and a shield that blocks one ability every 40 seconds. Arcane Shift blinks him away on a 14 second cooldown at rank 5."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: buy one 4th",
+   "items": ["Infinity Edge", "The Collector", "Rite of Ruin"],
+   "why": "Jeweled Gauntlet lets abilities critically strike for 145% damage plus bonus crit damage, and gives 25% crit chance. Build A: Infinity Edge adds 25% chance, 30% crit damage and 75 attack damage, which Mystic Shot gains at 130%. The Collector adds 25% chance and an execute at 5% health. Build B: Rite of Ruin adds 55 ability power and 25% chance, plus up to 20% more while casting. Twin Fire and Jeweled Bracelet also give 25% crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Maw of Malmortius"],
+   "why": "Draw Your Sword makes him melee and gives attack damage, health and 20% life steal. He now takes the damage a melee champion takes. Bloodthirster turns healing above full health into a shield of 165 to 315. Death's Dance delays 30% of damage on a melee champion. Maw of Malmortius's magic shield is 200 + 150% of bonus attack damage on a melee champion. Use build A with this augment."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Trinity Force", "Stormsurge", "The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen upgrades every Spellblade item: Trinity Force in build A, Lich Bane in build B. Upgrade Stormsurge is for build B. In build A, The Collector or Infinity Edge takes Endless Hunger's place."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Ezreal wins 46.95% of games. The most common core is Trinity Force, Manamune, Spear of Shojin (14.8% of games, 47% won), then Trinity Force, Manamune, Serylda's Grudge (5.4%, 48%). Trinity Force is in 59.7% of builds.",
+  "Blitz, standard ARAM without augments: AD builds won 51.5% of 9,083 games and bruiser builds 50.9% of 14,159, both on Trinity Force and Manamune. Crit builds won 47.3% of 1,681 and AP builds 47.2% of 3,518.",
+  "Build A follows the common Mayhem core and adds Serylda's Grudge and Endless Hunger (54% won in 22% of standard ARAM AD builds). Build B is the AP build: it wins less in standard ARAM, but Blitz rates Luden's Echo, Stormsurge, Lich Bane, Shadowflame and Rabadon's Deathcap tier 1 in Mayhem, and it gives the team magic damage when it has none.",
+  "Hextech Gunblade, the first item of most standard ARAM AP builds, is left out because its effect is a button. Blade of The Ruined King (28.7% of Mayhem builds, 42.9% won, the lowest of his five most built items) is left out.",
+  "No armor, magic resist or health-only items in any row: the player's rule for champions that are neither tanks nor fighters. Spear of Shojin and Trinity Force carry health with attack damage."
+ ]
+}

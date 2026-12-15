@@ -1,0 +1,75 @@
+{
+ "champion": "Varus",
+ "title": "Varus",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Pickaxe", "Dagger"],
+   "why": "Pickaxe builds into Statikk Shiv, the first item of build A. Dagger builds into Berserker's Greaves. This is the most common start in standard ARAM on-hit builds (2,139 games). The 275 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: ON-HIT - default",
+   "items": ["Statikk Shiv", "Berserker's Greaves", "Guinsoo's Rageblade", "Runaan's Hurricane", "Terminus", "Wit's End"],
+   "why": "Blighted Quiver adds 30 + 35% of ability power magic damage to every attack and a Blight stack, and Piercing Arrow, Hail of Arrows and Chain of Corruption detonate the stacks for up to 15% of the target's maximum health plus 4.5% per 100 ability power. Attack speed puts stacks on faster. Statikk Shiv first: 45 attack damage, 45 ability power, 30% attack speed, and three empowered attacks of 60 magic damage that bounce to 5 targets. Guinsoo's Rageblade third: 30 attack damage, 30 ability power, 30 magic damage on-hit, up to 32% more attack speed, and a second application of on-hit effects every third attack at full stacks. Runaan's Hurricane fourth: two bolts per attack that apply on-hit effects, so Blight goes on three enemies at once. Terminus fifth: 30 magic damage on-hit and up to 30% armor and magic penetration, for both of his damage types. Wit's End last: 50% attack speed, 45 magic damage on-hit, 45 magic resist and 20% tenacity."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Tear of the Goddess", "Serrated Dirk"],
+   "why": "Serrated Dirk builds into Hubris and The Collector. Tear of the Goddess builds into Manamune and starts stacking mana from the first fight. This is the most common start in standard ARAM lethality builds (4,300 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY POKE - enemy has 0-1 tanks",
+   "items": ["Hubris", "Ionian Boots of Lucidity", "Manamune", "The Collector", "Serylda's Grudge", "Edge of Night"],
+   "why": "Piercing Arrow deals up to 370 + 170% of bonus attack damage at rank 5 from long range, and Hail of Arrows 220 + 100%. Lethality removes a fixed amount of armor, so this build is for teams with 0-1 tanks. Hubris first: 55 attack damage, 18 lethality, 10 ability haste, and attack damage on kills. Ionian Boots of Lucidity second for 10 ability haste. Manamune third: 35 attack damage plus 2% of maximum mana. The Collector fourth: 25% crit chance and an execute at 5% health. Serylda's Grudge fifth: 35% armor penetration, and abilities slow targets below 50% health. Edge of Night last: 50 attack damage, 15 lethality, 250 health, and a shield that blocks one ability every 40 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: use A, BotRK 4th",
+   "items": ["Blade of The Ruined King"],
+   "why": "Build A is the build against tanks: Blight detonations deal a share of maximum health. Blade of The Ruined King adds 6% of the target's current health per attack, 40 attack damage, 25% attack speed and 10% life steal, and Runaan's bolts apply it to two more enemies. It takes Runaan's Hurricane's place against one target, Wit's End's otherwise. It is in 78% of his standard ARAM on-hit builds."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Terminus or Serylda's",
+   "items": ["Mortal Reminder"],
+   "why": "Hail of Arrows already reduces healing on the ground it hits. For more, Mortal Reminder gives 30% armor penetration and 25% crit chance, and his physical damage applies Grievous Wounds. It cannot be held with Terminus or Serylda's Grudge, so it takes their place."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Wit's End", "Edge of Night", "Maw of Malmortius"],
+   "why": "All three carry damage. Wit's End for build A, moved up from last. Edge of Night for build B, moved up: its shield blocks one engage ability every 40 seconds. Maw of Malmortius for build B against magic burst: 60 attack damage, 40 magic resist and a magic shield below 30% health. Chain of Corruption roots the first diver and spreads to others."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: buy IE 4th",
+   "items": ["Infinity Edge"],
+   "why": "For Jeweled Gauntlet (rated S on him), which lets Piercing Arrow and Hail of Arrows critically strike for 145% damage, and for Zealot, Twin Fire and Critical Rhythm (25% each). Build B: Infinity Edge adds 75 attack damage, 25% crit chance and 30% crit damage, and takes Serylda's Grudge's place. Build A: only Runaan's Hurricane gives crit chance, so with the augment Infinity Edge takes Terminus's place."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Maw of Malmortius"],
+   "why": "Draw Your Sword makes him melee and gives attack damage, health and 20% life steal. He now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield of 165 to 315. Death's Dance delays 30% of damage on a melee champion and adds 50 armor with 60 attack damage. Maw of Malmortius's magic shield is 200 + 150% of bonus attack damage on a melee champion."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector gives 250 gold and raises the execute threshold by 0.5% per kill: in build B buy it second. Upgrade Infinity Edge gives 500 gold: Infinity Edge takes Serylda's Grudge's place in B, or Terminus's place in A."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Varus wins 47.98% of games. The most common core is Hubris, The Collector, Manamune (11.8% of games, 44.8% won); The Collector, Blade of The Ruined King, Runaan's Hurricane is 2% (47.9% won). Of his five most built items, Runaan's Hurricane (47.8%) and Guinsoo's Rageblade (47.5%) win most and Hubris and The Collector least.",
+  "Blitz, standard ARAM without augments: on-hit builds won 57.2% of 9,573 games, with Statikk Shiv, Berserker's Greaves, Guinsoo's Rageblade at 57.9% of 1,879. Lethality builds won 50.4% of 6,925, crit and on-hit 51.4% of 3,759, crit and lethality 48.7% of 3,388.",
+  "Build A is the on-hit build because of that gap on large samples, and the Mayhem item win rates point the same way. That gap comes from a queue without augments and the Mayhem page gives no game counts, so it is an indication. Build B is the most common Mayhem build, kept for teams with 0-1 tanks.",
+  "Blade of The Ruined King (78% of standard ARAM on-hit builds) is not in his most common Mayhem core, so it is in the tank row and not in build A. Jak'Sho, The Protean (8% of on-hit builds) is left out under the player's rule against purely defensive items on champions that are neither tanks nor fighters.",
+  "Youmuu's Ghostblade is left out: its passive gives 10 movement speed out of combat for a ranged champion, and the rest is a button."
+ ]
+}

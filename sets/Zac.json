@@ -1,0 +1,107 @@
+{
+ "champion": "Zac",
+ "title": "Zac",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 37.9% of Mayhem games and in 2238 Blitz games."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Spirit Visage",
+    "Unending Despair",
+    "Warmog's Armor",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Stretching Strikes deals 6% of Zac's maximum health, so health is damage. Cell Division heals Zac each time he picks up a chunk, which happens after every ability hit, and Spirit Visage raises that healing by 25%; on Blitz, Heartsteel, Mercury's Treads, Spirit Visage won 51.9% of 1155 games, the most common core by far. Unending Despair drains 3% of bonus health from every enemy nearby and heals 250% of it. Warmog's Armor adds 12% of bonus health from items. Jak'Sho last gives 45 armor and 45 magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Spirit Visage",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Force of Nature"
+   ],
+   "why": "Kaenic Rookern gives 80 magic resist and a magic shield worth 15% of maximum health; it won 53% of the 9% of Blitz games that bought it. Force of Nature adds 55 magic resist and 400 health. Unending Despair is dropped because its 50 armor does little here."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it. Zac has no mana, so Frozen Heart is left out."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Morellonomicon"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Zac. Zac deals 80% of his damage as magic damage, so Morellonomicon applies the cut through Unstable Matter every 5 seconds and adds 350 health and 75 AP."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Lich Brain...): buy 4th",
+   "items": [
+    "Riftmaker",
+    "Liandry's Torment"
+   ],
+   "why": "For Lich Brain (AP equal to 4% of bonus health) and Back to Basics. Unstable Matter deals 3% more of the target's maximum health per 100 AP, and Let's Bounce! scales with 100% AP. Riftmaker gives 350 health, 70 AP and AP equal to 2% of bonus health; Blitz rates it tier 1 on Zac in Mayhem. Liandry's Torment burns for 1% of maximum health per tick and adds 300 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Circle of Death: Warmog's 3rd",
+   "items": [
+    "Warmog's Armor",
+    "Spirit Visage"
+   ],
+   "why": "Circle of Death deals 70% of Zac's healing and health regeneration as magic damage. Cell Division heals on every ability hit and Spirit Visage raises it by 25%; Warmog's Armor adds 100% base health regeneration and its out-of-combat healing."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): 4th",
+   "items": [
+    "Titanic Hydra",
+    "Overlord's Bloodmail"
+   ],
+   "why": "For Heavy Hitter, Goliath, Tank Engine, Mad Scientist and Celestial Body. Titanic Hydra adds 1% of maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed, the passive alone justifies it. Overlord's Bloodmail turns 2.5% of bonus health into attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Hollow Radiance won 54% of the 10% of Blitz games that bought it. Icathia's Fall is a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Zac is tier C with 46.0% won. Heartsteel is in 86% of builds and Spirit Visage in 62%; the most common core is Heartsteel, Spirit Visage, Unending Despair (23.8%, 46.1% won). Build A follows it.",
+  "Blitz, standard ARAM without augments: the Tank build won 50.5% of 6622 games. The AP build won 41.9% of 196 games, so no AP build is included; AP items are an augment row.",
+  "Thornmail is in 31% of Mayhem builds but those won 42.6%, and Heartsteel, Plated Steelcaps, Thornmail won 46.2% of 327 Blitz games; Thornmail is kept to build C and the healing row.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

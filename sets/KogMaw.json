@@ -1,0 +1,81 @@
+{
+ "champion": "KogMaw",
+ "title": "Kog'Maw",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance, the first item of build A, and into Archangel's Staff. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP ARTILLERY - default",
+   "items": ["Malignance", "Sorcerer's Shoes", "Archangel's Staff", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Living Artillery has a cooldown of 2, 1.5 and 1 seconds by rank, deals 35% to 70% of ability power, and deals the most to enemies at low health. Malignance first: 90 ability power and 600 mana, and each artillery hit on a champion leaves a zone under them that deals 15 + 1.25% of ability power every 0.25 seconds and cuts 10 magic resist. Archangel's Staff third: artillery shots fired in a row cost more mana each, and the staff gives 600 mana, up to 360 more from casting, and ability power equal to 1% of bonus mana. Liandry's Torment fourth: each hit burns for 1% of the target's maximum health every 0.5 seconds for 3 seconds, and artillery renews it. Shadowflame fifth: 110 ability power, 15 magic penetration, and 20% more magic damage to enemies below 40% health, the targets artillery already hits hardest. Rabadon's Deathcap last, when there is the most ability power for its 30% to multiply."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Vampiric Scepter", "Dagger", "Dagger"],
+   "why": "Vampiric Scepter builds into Blade of The Ruined King, the first item of build B, and its 7% life steal keeps him healthy in a mode with no recall. The two Daggers build into Berserker's Greaves."
+  },
+  {
+   "kind": "build",
+   "label": "B: ON-HIT - 2+ tanks or attack augments",
+   "items": ["Blade of The Ruined King", "Berserker's Greaves", "Guinsoo's Rageblade", "Runaan's Hurricane", "Terminus", "Wit's End"],
+   "why": "Bio-Arcane Barrage adds 130 to 210 attack range and 3% to 6% of the target's maximum health as magic damage on every attack, so attack speed is his damage and tanks lose health as fast as anyone. Blade of The Ruined King first: it is in his most common Mayhem core and adds 6% of current health per attack, 25% attack speed and 10% life steal. Guinsoo's Rageblade third: 30 magic damage on-hit, up to 32% more attack speed, and at full stacks every third attack applies on-hit effects a second time. Runaan's Hurricane fourth: two bolts per attack that apply on-hit effects, so Barrage and the Blade hit three enemies. Terminus fifth: 30 magic damage on-hit and up to 30% armor and magic penetration, and his damage is both types. Wit's End last: 50% attack speed, 45 magic damage on-hit, 45 magic resist and 20% tenacity. Take this build when an augment adds attack speed, attack range or extra attacks: Dual Wield, Deft, Scopier Weapons, Typhoon, Tap Dancer, Lil' Extra Help."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: 1st item. VS MAGIC RESIST: 2nd",
+   "items": ["Morellonomicon", "Void Staff"],
+   "why": "Morellonomicon cuts the healing of every enemy his magic damage touches. In build A buy it fourth and drop Shadowflame. It also works in build B, where Barrage, Guinsoo's Rageblade and Wit's End put magic damage on every attack; it takes Wit's End's place. Void Staff is for build A when two or more enemies buy magic resist: it ignores 40%. Buy it fourth and drop Shadowflame. Void Staff cannot be held with Terminus, so it is not for build B."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil", "Wit's End"],
+   "why": "Build A: Rylai's Crystal Scepter makes every ability hit slow by 30% for 1 second, so artillery slows whoever is running at him, and it adds 65 ability power and 400 health. Banshee's Veil blocks one ability every 40 seconds and adds 105 ability power and 40 magic resist, for enemies who start on him with a hook or a single engage spell. Build B: move Wit's End up from last against divers who deal magic damage. All three carry ability power or attack speed."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Jeweled Gauntlet: A buys both 4th-5th",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities critically strike for 145% damage and gives 25% crit chance plus 4.5% per 100 ability power. Rite of Ruin adds 25%, and 2.5% more per spell cast for 6 seconds up to 20%, which artillery keeps at the cap. Infinity Edge adds 25% chance and 30% crit damage, and its 75 attack damage adds 56 to 112 to each artillery shot (75% to 150% of bonus attack damage). They take the places of Liandry's Torment and Shadowflame. Rabadon's Deathcap stays last: with this augment its ability power is also crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Double Tap (B): swap last two for",
+   "items": ["Phantom Dancer", "Navori Flickerblade"],
+   "why": "Double Tap applies on-hit effects a second time on every attack that critically strikes, and gives 25% crit chance. Runaan's Hurricane makes that 50%. Phantom Dancer (65% attack speed) and Navori Flickerblade (40% attack speed) add 25% each, for 100%: every attack and bolt then applies Barrage, the Blade and Guinsoo's Rageblade twice. Navori Flickerblade also cuts 15% off the remaining cooldown of Bio-Arcane Barrage (17 seconds) with each attack. They take the places of Terminus and Wit's End."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Marksmage (A): buy 3rd, then attack",
+   "items": ["Nashor's Tooth"],
+   "why": "Marksmage adds 75% of ability power to every basic attack as physical damage. Build A with Nashor's Tooth in Shadowflame's place ends near 580 ability power, so each attack gains about 430 damage. Nashor's Tooth gives 80 ability power, 50% attack speed and 15 + 15% of ability power on-hit, and Bio-Arcane Barrage gains 1% of maximum health per 100 ability power."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Back to Basics (no R): use build B",
+   "items": ["Blade of The Ruined King", "Guinsoo's Rageblade"],
+   "why": "Back to Basics seals the ultimate, and build A is built around Living Artillery: Malignance's zone only comes from ultimate hits. Build B does not use the ultimate. The augment's 70 ability haste cuts the cooldown of Bio-Arcane Barrage from 17 seconds to 10. These are the first two items of build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap"],
+   "why": "Upgrade Stormsurge does nothing until Stormsurge is owned; buy it third in build A. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass. Zhonya's Hourglass is not in this set because its effect is a button, so the quest cannot be finished from these rows alone."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Kog'Maw wins 48.0% of games. The most common core is Blade of The Ruined King, Guinsoo's Rageblade, Runaan's Hurricane (20.7% of games, 51.0% won). No ability power core is among the five most common. Sorcerer's Shoes are in 15.1% of builds (48.3% won) and Berserker's Greaves in 27.2% (47.1% won).",
+  "Blitz, standard ARAM without augments: ability power builds won 54.1% of 7,054 games, on-hit builds 51.4% of 9,990 and crit builds 47.1% of 1,016.",
+  "Build A is the ability power build because of that 2.7 point gap on two large samples, and the boots figures in Mayhem point the same way. The gap comes from a queue without augments and the Mayhem page gives no game counts, so it is an indication, not a measured result for Mayhem. Build B is the most common Mayhem build, and Blade of The Ruined King opens it because it is in his most common core.",
+  "Luden's Echo (43% of standard ARAM ability power builds, 54% won) is left out of build A: Liandry's Torment (62%, 54%) and Shadowflame (52%, 53%) are bought more often and add to every artillery hit. Kraken Slayer (35% of on-hit builds, 49% won) is left out of build B for Terminus (52% won) and Wit's End (50% won).",
+  "Jak'Sho, The Protean (11% of on-hit builds) is left out under the player's rule against purely defensive items on champions that are neither tanks nor fighters. Zhonya's Hourglass is in no row because its effect is a button."
+ ]
+}

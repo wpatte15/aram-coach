@@ -1,0 +1,69 @@
+{
+ "champion": "Taliyah",
+ "title": "Taliyah",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch and into Luden's Echo, the first items of both builds. 26% of Mayhem Taliyah games start with it alone (51.6% won). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Threaded Volley fires five rocks on a 3 second cooldown at rank 5, and each rock renews both burns. Blackfire Torch first: 80 ability power, 20 ability haste, and 4% more ability power per burning enemy. Liandry's second: 300 health and a burn of 6% of maximum health over 3 seconds. Shadowflame third: 110 ability power, 15 magic penetration, and 20% more magic damage on targets below 40% health. Rabadon's Deathcap fourth, when there is ability power to multiply by 30%. Void Staff last, once enemies have built magic resist."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURST - enemy has 0-1 tanks",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "Against five fragile enemies, damage up front is worth more than burn over time. Luden's Echo adds 75 + 5% AP to the first ability that lands and splits to nearby enemies. Seismic Shove into Unraveled Earth stuns and detonates the mines for up to 262 + 75% AP, and Threaded Volley follows. Stormsurge strikes again any target who loses a quarter of their health within 2.5 seconds. This is the most common Mayhem core (12.7%, 48.0% won)."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's gives 65 ability power and 400 health, and every rock slows by 30%; it is in Blitz's top Mayhem tier and in 33% of standard builds (48% won). Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds. Both are ability power items. Divers who dash through Unraveled Earth are stunned."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 94% of her damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power and 350 health. Every Threaded Volley rock applies the healing cut for 3 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (Blitz tier 1) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP; each of the five rocks can crit. Twin Fire (A) gives 25%. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 2nd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S-, Blitz tier 1) gives ability haste equal to 30% of ability power. ADAPt (S-) raises ability power by 15%. Witchful Thinking adds up to 80. With any of them, move Rabadon's Deathcap and its 30% multiplier up to second item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge: buy it second. The Wooglet's Witchcap quest (A+, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Upgrade Zhonya's (A-) needs Zhonya's Hourglass. Zhonya's Hourglass is here only for those augments, because its own effect is a button."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Taliyah is tier C at 49.8%. The most common core is Luden's Echo, Shadowflame, Rabadon's Deathcap (12.7%, 48.0% won). Blackfire Torch, Liandry's Torment, Shadowflame is second (8.4%, 50.4%). Blackfire Torch wins 50.8%, the most among her finished items. The page gives no game counts, so these gaps are not measured.",
+  "Blitz, standard ARAM without augments: 10,602 games at 46.8%. Luden's Echo openings won 45.7% to 46.7%; Blackfire Torch and Rylai's Crystal Scepter won 48%, the most among her common items.",
+  "Build A is the burn core because both sources show it winning more and Threaded Volley's five rocks keep the burns on. Build B is the most common Mayhem core, for enemy teams with no tank; that condition is reasoning.",
+  "Zhonya's Hourglass (16% of standard builds, 45% won) is left out because its effect is a button. No purely defensive items. The dive row holds ability power items."
+ ]
+}

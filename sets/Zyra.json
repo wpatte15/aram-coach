@@ -1,0 +1,69 @@
+{
+ "champion": "Zyra",
+ "title": "Zyra",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item of the build. 30% of Mayhem Zyra games start with it alone (51.3% won). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: BURN - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Rylai's Crystal Scepter", "Shadowflame", "Rabadon's Deathcap"],
+   "why": "Deadly Spines (5 second cooldown) and Grasping Roots hit areas and lines, so both burns land on several enemies. Blackfire Torch first: 80 ability power and 4% more ability power per burning enemy. Liandry's second: 300 health and a burn of 6% of maximum health over 3 seconds. Rylai's third: 65 ability power and 400 health, and every ability hit slows by 30%, which keeps enemies in reach of her plants. Shadowflame fourth: 110 ability power and 15 magic penetration, and 20% more magic damage on targets below 40% health. Rabadon's Deathcap last, when there is ability power to multiply by 30%."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Banshee's Veil", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 ability power, 40 magic resist and blocks one ability every 40 seconds. Cosmic Drive gives 70 ability power, 350 health, 25 ability haste and movement speed after each hit. Rylai's is already in the build. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy one 4th",
+   "items": ["Void Staff", "Bloodletter's Curse"],
+   "why": "Void Staff ignores 40% of magic resist and gives 95 ability power. Bloodletter's Curse cuts the magic resist of every enemy she hits by up to 30%, for the whole team, and gives 400 health; it won 53% of 9% of standard ARAM builds. Blitz rates both in its top Mayhem tier on Zyra. Both are in the Blight group, so only one can be held. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Every instance of magic damage cuts the target's healing for 3 seconds. It is in 29% of standard ARAM builds and in Blitz's top Mayhem tier. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS 0-1 TANKS: swap Rylai's for one",
+   "items": ["Rabadon's Deathcap", "Luden's Echo"],
+   "why": "Against fragile teams, ability power is worth more than the slow. Move Rabadon's Deathcap up in place of Rylai's. Luden's Echo adds 75 + 5% AP to the first ability that lands; it won 51% of 9% of standard builds. The Shadowflame core won 54.0% of Mayhem games in 6.6%, a small share."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Twin Fire (A) gives 25%. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage once most hits crit."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, ADAPt): buy this 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka (S-, Blitz tier 1) gives ability haste equal to 30% of ability power. ADAPt raises ability power by 15%. With either, move Rabadon's Deathcap and its 30% multiplier up from last to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Rabadon's Deathcap", "Zhonya's Hourglass", "Stormsurge"],
+   "allow": ["Zhonya's Hourglass"],
+   "why": "The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Upgrade Zhonya's (A-) needs Zhonya's Hourglass. Zhonya's Hourglass is here only for those augments, because its own effect is a button. Upgrade Stormsurge needs Stormsurge."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Blackfire Torch, Liandry's Torment, Rylai's Crystal Scepter is the core in 43.9% of games (52.8% won). Blackfire Torch, Liandry's Torment, Shadowflame wins 54.0% in 6.6%. Zyra wins 50.1% overall. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: 15,365 games at 50.7%. Blackfire Torch, Sorcerer's Shoes, Liandry's Torment won 51.2% of 2,314; the Malignance opening won 46.2% of 777 and is not used.",
+  "The set has one build because one build dominates both sources. Shadowflame comes fourth and Rabadon's Deathcap last, the next two items by share in Mayhem.",
+  "Zhonya's Hourglass is left out of the build because its effect is a button. No purely defensive items. The dive row holds ability power items."
+ ]
+}

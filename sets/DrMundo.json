@@ -1,0 +1,108 @@
+{
+ "champion": "DrMundo",
+ "title": "Dr. Mundo",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below. It was the start in 41% of Mayhem games (52.7% won) and in 2846 standard-ARAM games on Blitz."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Warmog's Armor",
+    "Unending Despair",
+    "Spirit Visage",
+    "Overlord's Bloodmail"
+   ],
+   "why": "The most common Mayhem core is Heartsteel, Warmog's Armor, Unending Despair (28%, 52.5% won). Blunt Force Trauma gives attack damage equal to 2.8% of maximum health and Heart Zapper deals 7% of bonus health, so health is damage. Warmog's Armor second adds 12% of bonus health from items and full regeneration out of combat. Spirit Visage raises healing and health regeneration by 25%, which multiplies Maximum Dosage's 30% of maximum health over its duration. Overlord's Bloodmail last turns 2.5% of bonus health into attack damage; the core with it won 53.3%."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Spirit Visage",
+    "Warmog's Armor",
+    "Kaenic Rookern",
+    "Unending Despair"
+   ],
+   "why": "Spirit Visage moves to third for its 50 magic resist; Heartsteel, Mercury's Treads, Spirit Visage won 51.3% of 1161 Blitz games. Kaenic Rookern adds 80 magic resist and a magic shield worth 15% of maximum health, which grows with every health item. Unending Despair stays last for its healing and for the physical damage that remains."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Warmog's Armor",
+    "Unending Despair",
+    "Thornmail",
+    "Randuin's Omen"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%; Heartsteel, Plated Steelcaps, Warmog's Armor won 53.0% of 691 Blitz games. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Randuin's Omen cuts critical strike damage by 30%; its slow needs a button press, and the 75 armor, 350 health and passive alone justify it."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Chempunk Chainsword"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack Mundo. Chempunk Chainsword applies the same cut whenever he deals physical damage, so Blunt Force Trauma and his attacks reach healers who never attack him; it also gives 450 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Heavy Hitter...): 4th",
+   "items": [
+    "Titanic Hydra",
+    "Overlord's Bloodmail"
+   ],
+   "why": "For Heavy Hitter, Goliath, Tank Engine, Mad Scientist and Celestial Body. Titanic Hydra adds 1% of maximum health to every attack and 3% to enemies behind the target; its press-to-use part is not needed, the passive alone justifies it. It won 56% of the 8% of Blitz games that bought it. Overlord's Bloodmail moves up from sixth."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. With either, buy these in place of Spirit Visage and Overlord's Bloodmail."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate pays 12 gold per tick for each enemy burned, so buy one Immolate item 2nd: Sunfire Aegis against physical damage, Hollow Radiance against magic. Both deal 1% of bonus health per second. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Circle of Death: Visage 2nd",
+   "items": [
+    "Spirit Visage",
+    "Warmog's Armor"
+   ],
+   "why": "Circle of Death deals 70% of Mundo's healing and health regeneration as magic damage. His passive, Maximum Dosage and Heart Zapper all heal, so Spirit Visage's 25% and Warmog's Armor's regeneration become damage."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, patch 16.24: Mundo is tier S with 51.5% won. Heartsteel is in 98% of builds and Warmog's Armor in 83%. The common cores add Unending Despair (28%, 52.5%), Spirit Visage (13.5%, 50.4%) or Overlord's Bloodmail (10.1%, 53.3%); build A holds all three after Heartsteel and Warmog's Armor.",
+  "Blitz, standard ARAM without augments: Heartsteel, Mercury's Treads plus Warmog's Armor won 52.3% of 1275 games and plus Spirit Visage 51.3% of 1161; the differences between cores are small.",
+  "Mundo has no mana, so Frozen Heart is left out. Thornmail is in 52% of Blitz builds at 50% won; it is kept for build C and the healing row.",
+  "Rows B and C are reasoning from the kit and the item sheet; the public pages do not split builds by enemy team."
+ ]
+}

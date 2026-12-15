@@ -1,0 +1,70 @@
+{
+ "champion": "Smolder",
+ "title": "Smolder",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Sheen", "Long Sword"],
+   "why": "Both build into Essence Reaver, the first item of the build. Sheen adds 100% of base attack damage to the attack after each ability. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["Essence Reaver", "Ionian Boots of Lucidity", "Spear of Shojin", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "Essence Reaver first: 50 attack damage, 20 ability haste and 25% crit chance, and the attack after each ability deals 125% of base attack damage and returns mana, which pays for Super Scorcher Breath on a 5.5 to 3.5 second cooldown. Ionian Boots second: 10 more ability haste means more breaths and more Dragon Practice stacks. Spear of Shojin third: 25 basic ability haste, up to 12% more ability damage, and 450 health on an item that still gives 45 attack damage. Infinity Edge fourth: Super Scorcher Breath can critically strike, and its crit scaling rises from 227.5% to 279.5% of bonus attack damage with Infinity Edge. Lord Dominik's Regards fifth: a third 25% of crit chance and 35% armor penetration once enemies have armor. Bloodthirster last: 80 attack damage adds 104 to each breath before crits, and its life steal and shield keep him in the fight."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: Dominik's 3rd, this last",
+   "items": ["Liandry's Torment"],
+   "why": "Buy Lord Dominik's Regards before Spear of Shojin: 35% armor penetration and up to 15% more damage against enemies with bonus health. Liandry's Torment takes Bloodthirster's place: every ability hit burns for 1% of the target's maximum health every 0.5 seconds for 3 seconds, and Super Scorcher Breath renews it on each cast. Its 60 ability power adds to Achooo! (80% of ability power) and to the ultimate (100%). Blade of The Ruined King is not here: it works on basic attacks, and his damage comes from abilities."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration and the same crit chance, and every breath, sneeze and attack cuts the target's healing. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG SHIELDS: buy this 4th",
+   "items": ["Serpent's Fang"],
+   "why": "55 attack damage and 15 lethality. Any damage he deals cuts the target's shields by 35% for 3 seconds, and his abilities reach several enemies per cast. It takes Bloodthirster's place in the build."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Maw of Malmortius", "Bloodthirster"],
+   "why": "All three carry attack damage. Immortal Shieldbow shields for 320 to 560 when he drops below 30% health and adds 25% crit chance. Maw of Malmortius against magic burst: 40 magic resist and a magic shield; it cannot be held together with Immortal Shieldbow. Bloodthirster moves up from last. Spear of Shojin already gives 450 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Serylda's Grudge", "Bloodthirster"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Twin Fire, Vulnerability, Soul Siphon and Tank It Or Leave It (25% each). Infinity Edge's crit damage is worth the most when the chance came free. Crit chance above 100% does nothing: count 25% for Essence Reaver, Infinity Edge, Lord Dominik's Regards and each of those augments. When the count reaches 100% without Lord Dominik's Regards, buy Serylda's Grudge in its place: the same 35% armor penetration with 45 attack damage and 15 ability haste, and ability hits slow enemies below half health. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Death's Dance"],
+   "why": "Draw Your Sword makes him melee and gives attack damage, health and 20% life steal. He now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Immortal Shieldbow's shield is larger on melee champions (400 to 700). Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Infinity Edge", "The Collector", "Essence Reaver"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Infinity Edge: buy Infinity Edge second. Upgrade Collector: The Collector takes Bloodthirster's place. Upgrade Sheen works on every Spellblade item, and Essence Reaver is one, so the build already has it."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Smolder wins 50.3% of games. The most common cores are Essence Reaver, Infinity Edge, Lord Dominik's Regards (8.6% of games, 49.2% won) and Essence Reaver, Rapid Firecannon, Infinity Edge (8.4%, 45.4% won). Essence Reaver, Spear of Shojin, Infinity Edge is 4.6% of games (49.0% won).",
+  "Blitz, standard ARAM without augments: crit builds won 48.4% of 13,709 games, Trinity Force bruiser builds 45.4% of 3,773 and Manamune builds 44.2% of 1,709. The set has one build row because the other build types win less on large samples.",
+  "Build A is the most common standard ARAM opening, Essence Reaver, Ionian Boots of Lucidity, Spear of Shojin (48.4% of 3,193 games), followed by the two items that finish the most common Mayhem core.",
+  "Rapid Firecannon is left out, although it is in 33.8% of Mayhem builds and 70% of standard ARAM crit builds. Those builds win 45.3% in Mayhem, the lowest of his five most built items, and 48% in standard ARAM against 51% for Infinity Edge and 52% for Lord Dominik's Regards.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters. The diving row holds items that carry attack damage.",
+  "Ultra Hydra is in Blitz's top augment tier here but has no row: its quest needs three Hydra items that each have a press-to-use part, and the augment sheet does not give the reward."
+ ]
+}

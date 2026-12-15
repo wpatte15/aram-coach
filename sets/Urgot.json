@@ -1,0 +1,81 @@
+{
+ "champion": "Urgot",
+ "title": "Urgot",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Phage", "Boots"],
+   "why": "Phage builds into Black Cleaver, the first item of build A. Boots build into Mercury's Treads. This is Blitz's most common start for the AD build (351 games)."
+  },
+  {
+   "kind": "build",
+   "label": "A: CLEAVER - default",
+   "items": ["Black Cleaver", "Mercury's Treads", "Sterak's Gage", "Titanic Hydra", "Jak'Sho, The Protean", "Kaenic Rookern"],
+   "why": "Black Cleaver first: 45 attack damage, 400 health, 20 ability haste, and 30% armor reduction after five hits. Purge fires many shots a second at rank 5 with no cooldown, so all five stacks land within a second and the whole team hits into it. Sterak's Gage third: attack damage equal to 45% of base attack damage, 400 health and a shield worth 60% of bonus health. Titanic Hydra fourth: 600 health and a share of maximum health on each attack; Urgot's 350 range uses the ranged values (0.5% to the target, 1.5% in a cone). Its press-to-use part is not needed for the item to be worth buying. Jak'Sho and Kaenic Rookern last for both resists, since he stands in front at 350 range. In Blitz, Black Cleaver, Mercury's Treads, Sterak's Gage won 58.1% of 241 games."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. This start is 31.6% of Mayhem games."
+  },
+  {
+   "kind": "build",
+   "label": "B: HEALTH - team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Titanic Hydra", "Overlord's Bloodmail", "Warmog's Armor", "Unending Despair"],
+   "why": "The most common Mayhem build. Heartsteel first: 900 health and an attack for 70 + 6% of maximum health on each champion every 30 seconds. Disdain's shield grows with 13.5% of bonus health. Titanic Hydra third: 600 health and 1.5% of maximum health to enemies in a cone on every attack. Overlord's Bloodmail fourth: attack damage equal to 2.5% of bonus health. Warmog's Armor fifth: 1000 health plus 12% of bonus health from items. Unending Despair last: 50 armor and a drain of 3% of bonus health from every enemy within 650 units. Heartsteel, Titanic Hydra, Overlord's Bloodmail is 11.9% of Mayhem games (48.1% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Force of Nature"],
+   "why": "Build A: move Kaenic Rookern up to fourth: 80 magic resist, 400 health and a magic shield worth 15% of maximum health. Build B: Force of Nature in place of Unending Despair: 55 magic resist, 400 health and movement speed. Blitz's AD build won 60% of the games that had Kaenic Rookern."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Thornmail", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Thornmail: 75 armor and a healing cut on every attacker; buy it in place of Kaenic Rookern in A or Warmog's Armor in B. Randuin's Omen against crit marksmen: 75 armor and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: B buys Cleaver 4th",
+   "items": ["Black Cleaver"],
+   "why": "Build A already has it. In build B buy it in place of Warmog's Armor: Purge applies all five stacks within a second, and the 30% armor reduction helps the whole team. Heartsteel, Titanic Hydra, Black Cleaver is 5% of Mayhem games (48.1% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Thornmail", "Chempunk Chainsword"],
+   "why": "Thornmail cuts the healing of every enemy who attacks him. Chempunk Chainsword cuts healing with every physical hit, and Purge hits several enemies many times a second; it also gives 45 attack damage and 450 health. Buy one in place of Kaenic Rookern in A or Warmog's Armor in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG DRAW YOUR SWORD: buy these 3rd",
+   "items": ["Titanic Hydra", "Death's Dance"],
+   "why": "Draw Your Sword makes him melee and adds 24% attack damage, 24% health and 20% life steal. As a melee champion, Titanic Hydra deals the melee values (1% to the target, 3% in a cone) and Death's Dance delays 30% of damage taken instead of 10%. Buy Titanic Hydra third, and Death's Dance in place of Jak'Sho in A or Unending Despair in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): play B",
+   "items": ["Heartsteel", "Warmog's Armor", "Overlord's Bloodmail"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine, Steel Your Heart (a quest that needs Heartsteel and then triples its health gain) and Mad Scientist's large form. Build B holds all three. Disdain's shield grows with bonus health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "Death's Dance", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Ravenous Hydra makes Cleave trigger on ability hits and raises life steal to 20%; buy it in place of Titanic Hydra. Only one Hydra can be held, except with Ultra Hydra, a quest to own Profane, Ravenous and Titanic Hydra. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; only one can be held, except with Icathia's Fall, a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Urgot wins 45.72% of games. Heartsteel is in 86% of builds (45.7% won). The most common cores are Heartsteel, Titanic Hydra, Overlord's Bloodmail (11.9%, 48.1% won) and Heartsteel, Titanic Hydra, Warmog's Armor (9.3%, 47.6% won).",
+  "Blitz, standard ARAM without augments: AD builds won 56.2% of 1,698 games, bruiser and tank builds 52.2% of 1,453 and tank builds 51.7% of 2,418. In the AD build, Black Cleaver is in 89% of games (56% won) and Sterak's Gage in 66% (58% won).",
+  "Build A is the AD build because it wins the most in the largest Blitz sample, and it keeps 1,400 bonus health from Black Cleaver, Sterak's Gage and Titanic Hydra. Those figures come from a queue without augments. Build B is the Mayhem health core, for games with no other frontline and for health augments.",
+  "Urgot's 350 range makes him ranged for item effects. Death's Dance delays only 10% of damage for him, so it is kept to the Draw Your Sword row.",
+  "Thornmail is kept to the physical and healing rows: Heartsteel, Titanic Hydra, Thornmail wins 42.5% in Mayhem."
+ ]
+}

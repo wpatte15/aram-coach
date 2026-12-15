@@ -1,0 +1,81 @@
+{
+ "champion": "Shyvana",
+ "title": "Shyvana",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Sheen", "Ruby Crystal"],
+   "why": "Sheen builds into Dusk and Dawn, the first item of build A, and Ruby Crystal builds into its Kindlegem. This is Blitz's most common start for the ability power build (431 games)."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BRUISER - default",
+   "items": ["Dusk and Dawn", "Mercury's Treads", "Liandry's Torment", "Riftmaker", "Jak'Sho, The Protean", "Rabadon's Deathcap"],
+   "why": "Dusk and Dawn first: 300 health, 60 ability power, 20 ability haste and 20% attack speed, and after each ability her next attack deals 75% base attack damage + 10% ability power and applies on-hit effects again. Emberstrike's attacks trigger it. Liandry's Torment third: 300 health and a burn of 1% of maximum health every 0.5 seconds from Molten Burst and Inferno Aegis, which hit every enemy near her. Riftmaker fourth: 350 health, ability power equal to 2% of bonus health, and 10% omnivamp in long fights. Jak'Sho fifth for both resists, raised by 30% after 5 seconds. Rabadon's Deathcap last: 130 ability power and 30% more; Molten Burst scales with 70-90% and Dragon's Descent with 100% of ability power."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. Ruby Crystal builds into Unending Despair. This start is 20.5% of Mayhem games (53.6% won)."
+  },
+  {
+   "kind": "build",
+   "label": "B: TANK - when the team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Unending Despair", "Warmog's Armor", "Riftmaker", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health and an attack for 70 + 6% of maximum health on each champion every 30 seconds. Unending Despair third: 50 armor and a drain of 3% of bonus health from every enemy within 650 units every 4 seconds. Warmog's Armor fourth: 1000 health plus 12% of bonus health from items. Riftmaker fifth: 350 health and ability power equal to 2% of bonus health, about 60 at this point, for Molten Burst and Dragon's Descent. Jak'Sho last for both resists. Heartsteel, Unending Despair, Warmog's Armor is 7% of Mayhem games (53.8% won)."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Kaenic Rookern", "Force of Nature", "Spirit Visage"],
+   "why": "Kaenic Rookern: 80 magic resist, 400 health and a magic shield worth 15% of maximum health. Force of Nature: 55 magic resist, 400 health and movement speed. Spirit Visage: 50 magic resist, 400 health and 25% more from Inferno Aegis's shield, its heal in Dragon Form and Riftmaker's omnivamp. Buy one in place of Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Thornmail", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Thornmail: 75 armor and a healing cut on every attacker; Blitz rates it in its top tier on her. Randuin's Omen against crit marksmen: 75 armor and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Buy one in place of Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A buys Void Staff 5th",
+   "items": ["Void Staff"],
+   "why": "95 ability power and 40% magic penetration, in place of Jak'Sho. More than half of her damage is magic (55% in standard ARAM). Liandry's Torment already burns 1% of maximum health every 0.5 seconds. Only one item of the Blight group can be held."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Morellonomicon", "Thornmail"],
+   "why": "Morellonomicon in build A: 75 ability power, 350 health and a healing cut on every enemy her magic damage hits, which Molten Burst's fire trail and Inferno Aegis reach. Buy it in place of Jak'Sho. Thornmail in build B in place of Jak'Sho: it cuts the healing of enemies who attack her."
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, Lich Brain...): A",
+   "items": ["Rabadon's Deathcap", "Shadowflame"],
+   "why": "For Eureka (ability haste equal to 30% of ability power), Lich Brain (30 + 4% of bonus health as ability power), Warlock Juicebox (omnivamp that grows with ability power) and ADAPt. Play build A and buy Rabadon's Deathcap fourth. Shadowflame in place of Jak'Sho: 110 ability power, 15 magic penetration, and magic damage crits for 120% against enemies below 40% health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG HEALTH OR ARMOR (Goliath...): B",
+   "items": ["Heartsteel", "Warmog's Armor", "Thornmail", "Randuin's Omen"],
+   "why": "For Goliath, Heavy Hitter, Tank Engine, Steel Your Heart and Mad Scientist's large form, play build B: Heartsteel and Warmog's Armor are the largest health items, and Riftmaker turns health into ability power. For Armored Impact (220% of bonus armor on the next attack after each ability) and Fortified, buy Thornmail and Randuin's Omen (75 armor each) in place of Warmog's Armor and Jak'Sho."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Dusk and Dawn", "Sundered Sky", "Sunfire Aegis", "Hollow Radiance"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Sheen works with Dusk and Dawn: the empowered attack adds 4% of maximum health and heals 3.5%. Upgrade Sundered Sky works with Sundered Sky, bought in place of Jak'Sho. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; buy one in place of Warmog's Armor in B. Only one can be held, except with Icathia's Fall, a quest to own both."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Shyvana wins 52.52% of games. Dusk and Dawn is in 56% of builds and Heartsteel in 55%. The cores are Heartsteel, Unending Despair, Warmog's Armor (7%, 53.8% won), Dusk and Dawn, Liandry's Torment, Riftmaker (3.8%, 56.3% won) and Heartsteel, Dusk and Dawn, Riftmaker (3.6%, 56.9% won).",
+  "Blitz, standard ARAM without augments: ability power builds won 53.7% of 2,057 games, bruiser builds 53.0% of 628, AD builds 49.3% of 1,273 and tank builds 49.1% of 859. Dusk and Dawn, Mercury's Treads, Liandry's Torment won 53.5% of 490 games.",
+  "Build A is the ability power build: it wins most in the largest Blitz sample and its Mayhem cores win above her average. It keeps 950 health from Dusk and Dawn, Liandry's Torment and Riftmaker. Build B is the Mayhem health core, for games with no other frontline.",
+  "The AD build, which opens Trinity Force, is left out: it wins least in Blitz besides the tank build and is not among the common Mayhem cores.",
+  "arammayhem.com gives no game counts, so the gap between its ability power and health cores is not measured."
+ ]
+}

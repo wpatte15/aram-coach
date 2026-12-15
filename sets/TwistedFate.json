@@ -1,0 +1,70 @@
+{
+ "champion": "TwistedFate",
+ "title": "Twisted Fate",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Luden's Echo and into Blackfire Torch, the first items of both builds. 30% of Mayhem games start with it and won 57.1%. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BURST - default",
+   "items": ["Luden's Echo", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Lich Bane", "Void Staff"],
+   "why": "Q deals 85% AP to every enemy in three lines and W adds 100% AP on the next attack, so ability power is his main stat. Luden's Echo adds 75 + 5% AP to the first ability that lands. Shadowflame makes his damage strike for 120% below 40% health. Rabadon's Deathcap fourth: cores with it won 54.4% and 56.1% in Mayhem against 51.9% for Luden's, Lich Bane, Shadowflame. Lich Bane fifth: each cast makes his next attack deal 75% base AD + 40% AP, which pairs with the W card attack. Void Staff last."
+  },
+  {
+   "kind": "build",
+   "label": "B: BURN - enemy has 2+ tanks",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Void Staff", "Rabadon's Deathcap", "Shadowflame"],
+   "why": "Q passes through every enemy in a line and E and W hit often, so the burns stay on. Liandry's burns 6% of maximum health over 3 seconds, the damage that works on tanks. Blackfire Torch adds 4% AP per burning enemy. In standard ARAM, Liandry's won 55% in 15% of AP games and Blackfire Torch 58% in 6%. Void Staff third because tanks build magic resist early."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Rylai's Crystal Scepter", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability. Rylai's gives 65 AP and 400 health and slows every enemy Q hits by 30%. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit. All three are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 87% of his damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 3rd",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy his magic damage touches. Q reaches the whole enemy team in one cast."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ATTACK SPEED (Zealot, Deft): one 4th",
+   "items": ["Rapid Firecannon", "Nashor's Tooth"],
+   "why": "These augments give attack speed, which his E (every fourth attack adds 65 to 165 + 40% AP) and W card use. Rapid Firecannon gives 35% attack speed, 25% crit chance and 150 more range on its energized attack; Luden's Echo with Rapid Firecannon won 52.8% of 1,220 standard ARAM games. Nashor's Tooth adds 80 AP and 15 + 15% AP on every attack. Do not switch to a full attack-damage build: those won 41.7% to 46.5%."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet (S on arammayhem.com) lets abilities crit and gives 25% crit chance plus 4.5% per 100 AP. Rite of Ruin adds 25% and up to 20% more on spell cast. Infinity Edge adds 25% chance and 30% crit damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge (Blitz tier 1) needs Stormsurge; buy it third. Luden's Echo, Sorcerer's Shoes, Stormsurge won 54.2% of 1,695 standard ARAM games. The Wooglet's Witchcap quest (Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Twisted Fate is tier S+ at 56.4% won. Luden's Echo is in 66.9% of games. The most common core is Luden's Echo, Lich Bane, Shadowflame (9.8%, 51.9%); Luden's Echo, Shadowflame, Rabadon's Deathcap is second (6.4%, 54.4%). The page gives no game counts.",
+  "Blitz, standard ARAM without augments: the AP build won 52.9% of 13,999 games, the hybrid Rapid Firecannon build 50.5% of 3,755, the on-hit build 46.5% of 2,092 and the attack-damage build 41.7% of 810. The set follows AP and keeps attack-speed items to an augment row.",
+  "Build A puts Rabadon's Deathcap before Lich Bane because the cores with it win more in Mayhem.",
+  "Build B is for teams with two or more tanks; its burn items have small samples on him.",
+  "Zhonya's Hourglass is left out because its effect is a button. No purely defensive items."
+ ]
+}

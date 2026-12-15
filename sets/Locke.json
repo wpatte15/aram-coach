@@ -1,0 +1,64 @@
+{
+ "champion": "Locke",
+ "title": "Locke",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Blasting Wand", "Amplifying Tome"],
+   "why": "Blasting Wand builds into Lich Bane, the first item of both builds. Amplifying Tome is a part of several ability power items in both builds. Blitz shows this start in 1,302 standard ARAM games. The 150 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: SPELLBLADE + HEALTH - default",
+   "items": ["Lich Bane", "Sorcerer's Shoes", "Shadowflame", "Riftmaker", "Rabadon's Deathcap", "Void Staff"],
+   "why": "He is melee and dives with E, so the default carries health. His Q marks are spent by attacks and E ends in an attack, so Lich Bane's empowered attack (75% base AD + 40% AP, 50% attack speed) fires after each cast. Shadowflame third makes his magic damage strike for 120% below 40% health, the range where his passive and R execute already work. Riftmaker fourth adds 350 health, up to 8% more damage in a fight and 10% omnivamp for melee. Rabadon's Deathcap fifth, Void Staff last."
+  },
+  {
+   "kind": "build",
+   "label": "B: ALL DAMAGE - enemy has 0-1 tanks",
+   "items": ["Lich Bane", "Sorcerer's Shoes", "Shadowflame", "Rabadon's Deathcap", "Stormsurge", "Void Staff"],
+   "why": "Against fragile teams, he can kill before he needs health. This is the most common Mayhem core (Lich Bane, Shadowflame, Rabadon's Deathcap, 24.0% of games, 48.3% won) with Stormsurge fifth: one E and Q combo takes a quarter of a fragile target's health within 2.5 seconds."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Banshee's Veil", "Cosmic Drive"],
+   "why": "Banshee's Veil gives 105 AP and blocks one ability; it won 53% in 6% of standard ARAM games against his 45% average. Cosmic Drive gives 70 AP, 350 health and movement speed after each hit. Both are ability power items."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: buy this 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last. It ignores 40% of magic resist. 85% of his damage is magic."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "Cuts the healing of every enemy his magic damage touches. It adds 350 health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon, Marksmage)",
+   "items": ["Nashor's Tooth"],
+   "why": "Ethereal Weapon (Blitz tier 1) makes his abilities apply on-hit effects, and Marksmage (A) adds 75% AP to every attack. His passive is on-hit magic damage. Nashor's Tooth gives 80 AP, 50% attack speed and 15 + 15% AP on every hit. Buy it fourth, in place of Riftmaker in A or Rabadon's Deathcap in B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Lich Bane", "Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Sheen (Blitz tier 2) adds 4% of the target's maximum health and a heal to Lich Bane. Upgrade Stormsurge (A+, Blitz tier 1) needs Stormsurge. The Wooglet's Witchcap quest (A+, Blitz tier 1) needs Rabadon's Deathcap and Zhonya's Hourglass and merges them. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Locke is tier C at 46.0% won. Lich Bane, Shadowflame, Rabadon's Deathcap is in 24.0% of games (48.3%) and Stormsurge, Lich Bane, Shadowflame in 21.6% (46.7%). Shadowflame is in 90.9% and Lich Bane in 82.7%. The page gives no game counts.",
+  "Blitz, standard ARAM without augments: 8,659 games at 45.4%. Lich Bane, Sorcerer's Shoes, Shadowflame won 45.7% of 1,712 and Stormsurge third 46.8% of 656. Rabadon's Deathcap (49%) and Banshee's Veil (53%) win most.",
+  "Locke is newer than my training data; the reasoning uses the kit text in the digest, which gives no damage numbers.",
+  "Build A adds Riftmaker because the player's rule puts health in the default build of a melee diver; the data's own core, with no health, is build B for teams with 0-1 tanks. Riftmaker is in few of his games, so its effect on him is not measured.",
+  "Zhonya's Hourglass (41% of standard builds) is left out because its effect is a button. No purely defensive items."
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "champion": "Chogath",
+ "title": "Cho'Gath",
+ "patch": "16.24",
+ "written": "2026-12-13",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": [
+    "Giant's Belt",
+    "Ruby Crystal"
+   ],
+   "why": "Both build into Heartsteel, the first item of every build below."
+  },
+  {
+   "kind": "build",
+   "label": "A: MIXED ENEMY DAMAGE - default",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Warmog's Armor",
+    "Unending Despair",
+    "Jak'Sho, The Protean",
+    "Spirit Visage"
+   ],
+   "why": "Heartsteel first: Feast deals 10% of bonus health as true damage, so health is damage as well as defense, and its stacks add to the health Feast already grants. Warmog's Armor second: 1000 health, 12% more health from every item, and full regeneration between fights, which matters in a mode with no recall. Unending Despair third: its drain is 3% of bonus health to every enemy nearby and heals for 250% of the damage. Jak'Sho adds both resists and Spirit Visage raises all of the healing above by 25%."
+  },
+  {
+   "kind": "build",
+   "label": "B: AP HEAVY - 3+ enemies deal magic",
+   "items": [
+    "Heartsteel",
+    "Mercury's Treads",
+    "Kaenic Rookern",
+    "Warmog's Armor",
+    "Spirit Visage",
+    "Unending Despair"
+   ],
+   "why": "Kaenic Rookern second: 80 magic resist, and a shield against magic worth 15% of maximum health that returns after 15 seconds without magic damage, so it grows with every health item. Spirit Visage adds magic resist and raises all healing received by 25%. Unending Despair stays as the last item for its healing and for the one or two enemies who deal physical damage."
+  },
+  {
+   "kind": "build",
+   "label": "C: AD HEAVY - 3+ enemies deal physical",
+   "items": [
+    "Heartsteel",
+    "Plated Steelcaps",
+    "Unending Despair",
+    "Warmog's Armor",
+    "Frozen Heart",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Plated Steelcaps cut basic attack damage by 10%. Unending Despair moves up to third for its armor. Frozen Heart slows the attack speed of every enemy nearby by 20% and adds 75 armor and ability haste. Jak'Sho last, so the build still has some magic resist."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy one 3rd",
+   "items": [
+    "Thornmail",
+    "Morellonomicon"
+   ],
+   "why": "Thornmail cuts the healing of enemies who basic attack him. Morellonomicon applies the same cut with his magic damage, so it reaches healers and mages who never attack him, and its ability power adds to Rupture and Feast."
+  },
+  {
+   "kind": "options",
+   "label": "FED MARKSMAN: 1st item. FED MAGE: 2nd",
+   "items": [
+    "Randuin's Omen",
+    "Kaenic Rookern"
+   ],
+   "why": "For build A when one enemy does most of the damage. Randuin's Omen cuts crit damage taken by 30%. Kaenic Rookern is the magic item from build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Upgrade Immolate / Icathia's Fall",
+   "items": [
+    "Sunfire Aegis",
+    "Hollow Radiance"
+   ],
+   "why": "Upgrade Immolate needs one of these: Sunfire Aegis against physical damage, Hollow Radiance against magic. Icathia's Fall is a quest to own both."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ARMOR (Armored Impact, Fortified)",
+   "items": [
+    "Frozen Heart",
+    "Thornmail",
+    "Randuin's Omen",
+    "Jak'Sho, The Protean"
+   ],
+   "why": "Armored Impact adds 220% of bonus armor as area damage to the attack after each ability, and Fortified raises bonus armor by 25%. With either, the three 75-armor items give damage as well as defense. Buy them in place of Warmog's Armor and Spirit Visage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy 4th",
+   "items": [
+    "Riftmaker",
+    "Titanic Hydra"
+   ],
+   "why": "For Goliath, Tank Engine, Mad Scientist, Celestial Body and Lich Brain. Riftmaker turns 2% of bonus health into ability power and adds omnivamp. Titanic Hydra adds damage from maximum health to every attack, on top of Vorpal Spikes."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 16.24: the most common core is Heartsteel, Warmog's Armor, Unending Despair (29% of games, 49.6% won). Build A follows it in the same order.",
+  "Blitz, standard ARAM: tank builds won 51.9% of 12,821 games and ability power builds 45.6% of 1,372. No ability power build is offered for that reason.",
+  "Blitz, standard ARAM: Heartsteel, Mercury's Treads, Warmog's Armor won 53.7% of 2,186 games; with Unending Despair third 51.3% of 1,107.",
+  "Thornmail is in 34% of Mayhem builds but those win 44.9%, below the champion's 47.7%. It is bought in reaction to a losing matchup, so the figure does not show the item is bad. It is kept for the healing row and the armor augment row, not the main builds.",
+  "Rows B and C are reasoning, not field data: the public pages do not split builds by enemy team."
+ ]
+}

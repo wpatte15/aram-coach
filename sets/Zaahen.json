@@ -1,0 +1,75 @@
+{
+ "champion": "Zaahen",
+ "title": "Zaahen",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Guardian's Blade", "Long Sword"],
+   "why": "Guardian's Blade gives 30 attack damage, 150 health and 15 ability haste and is a Guardian item, which needs to build into nothing. Long Sword builds into Hubris, the first item of both builds. This is the most common Mayhem start (9.1% of games, 56.3% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: LETHALITY BRUISER - default",
+   "items": ["Hubris", "Mercury's Treads", "Sundered Sky", "Death's Dance", "Spear of Shojin", "Sterak's Gage"],
+   "why": "The most common Mayhem core, Hubris, Sundered Sky, Death's Dance (10.4% of games, 56.4% won). Hubris first: 55 attack damage, 18 lethality, 10 ability haste, and more attack damage after each kill. His passive also adds attack damage from Determination stacks. Sundered Sky second: 400 health, and the first attack on each enemy every 10 seconds is a guaranteed critical strike that heals for 100% of base attack damage plus 6% of missing health. The Darkin Glaive makes his next attack slash twice and heal, so he attacks often between abilities. Death's Dance third: 60 attack damage, 50 armor, and 30% of the damage he takes is delayed and removed by a takedown. Spear of Shojin fourth: 450 health, 25 basic ability haste and up to 12% more ability damage; it is in the second most common core. Sterak's Gage last: 400 health, 20% tenacity, attack damage equal to 45% of base, and a shield of 60% of bonus health below 30% health."
+  },
+  {
+   "kind": "build",
+   "label": "B: LETHALITY - enemy has 0-1 tanks",
+   "items": ["Hubris", "Mercury's Treads", "Death's Dance", "Endless Hunger", "The Collector", "Ravenous Hydra"],
+   "why": "The Mayhem core Hubris, Death's Dance, Endless Hunger (3.8% of games, 58.9% won) is the best-winning common core but has no health. Lethality removes a fixed amount of armor, so it is worth most against enemies who buy none. Endless Hunger third: 65 attack damage, 20% tenacity, 5% omnivamp that rises by 15% for 8 seconds after a takedown, and ability haste from bonus attack damage. The Collector fourth: 50 attack damage, 10 lethality, 25% crit chance, and it executes enemies left below 5% of maximum health. Ravenous Hydra last: 65 attack damage, 12% life steal, and every attack deals 40% of attack damage to enemies around the target; its press-to-use part is not needed for the item to be worth buying."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Spirit Visage", "Maw of Malmortius", "Kaenic Rookern"],
+   "why": "Spirit Visage gives 400 health and 50 magic resist and raises the healing of The Darkin Glaive, Grim Deliverance and Sundered Sky by 25%; it is in 45% of standard ARAM bruiser builds (58% won). Maw of Malmortius gives 60 attack damage, 40 magic resist and a shield against magic; it won 64% of a small share of standard ARAM games. It takes Sterak's Gage's place, because a player can hold only one of the two. Kaenic Rookern gives 400 health and 80 magic resist. Buy one in place of Spear of Shojin in build A or Ravenous Hydra in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Death's Dance is already in both builds. Randuin's Omen gives 350 health and 75 armor and cuts the damage of critical strikes by 30%; its press-to-use slow is not needed for the item to be worth buying. Thornmail gives 75 armor and cuts the healing of enemies who attack him. Buy one in place of Spear of Shojin in build A or Ravenous Hydra in build B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy one 3rd",
+   "items": ["Black Cleaver", "Lord Dominik's Regards"],
+   "why": "Play build A. Black Cleaver gives 400 health and 20 ability haste, and five physical hits cut the target's armor by 30% for the whole team; 92% of his damage is physical. Lord Dominik's Regards gives 35% armor penetration and up to 15% more damage against bonus health. A player can hold only one of the two. Buy one in place of Spear of Shojin."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALERS: 4th item. VS SHIELDS: 4th",
+   "items": ["Chempunk Chainsword", "Serpent's Fang"],
+   "why": "Chempunk Chainsword cuts the healing of every enemy he deals physical damage to and carries 450 health, 45 attack damage and 15 ability haste. Serpent's Fang halves the shields of enemies he damages. Buy either in place of Spear of Shojin in build A or Ravenous Hydra in build B."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): buy one 3rd",
+   "items": ["Overlord's Bloodmail", "Sterak's Gage", "Heartsteel"],
+   "why": "For Goliath, Tank Engine, Celestial Body, Mad Scientist's large form and Heavy Hitter, whose attacks deal 3.5% of his maximum health. Overlord's Bloodmail gives 550 health and turns 2.5% of bonus health into attack damage. Sterak's Gage moves up: its shield is 60% of bonus health. Heartsteel gives 900 health and a stacking attack that deals 70 plus 6% of maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon...): one 4th",
+   "items": ["Blade of The Ruined King", "Titanic Hydra"],
+   "why": "Ethereal Weapon makes his abilities apply on-hit effects, once per second per target. Dual Wield and Typhoon fire extra hits that apply on-hit effects. Blade of The Ruined King deals 9% of the target's current health on every hit. Titanic Hydra gives 600 health and adds 1% of maximum health to every hit; its press-to-use part is not needed, and it cannot be held with Ravenous Hydra. Buy one in place of Spear of Shojin."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "The Collector", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "Trinity Force"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises the delayed share to 40%. Upgrade Sundered Sky halves its cooldown to 5 seconds. Upgrade Collector raises The Collector's execute threshold with each kill. Upgrade Ravenous Hydra makes its cleave trigger on ability hits. Upgrade Sheen adds 4% of the target's maximum health to Trinity Force's attack. Ultra Hydra is a quest to own Ravenous Hydra, Titanic Hydra and Profane Hydra, and it lifts the rule that a player can hold only one of them; the quest counts the items, so their press-to-use parts are not needed."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Zaahen wins 52.6% of games. The common cores are Hubris, Sundered Sky, Death's Dance (10.4% of games, 56.4% won), Sundered Sky, Spear of Shojin, Death's Dance (7.9%, 53.5%) and Hubris, Death's Dance, Endless Hunger (3.8%, 58.9%). The page gives no game counts. Blitz rates him in its top Mayhem tier.",
+  "Blitz, standard ARAM without augments: bruiser builds won 58.1% of 5,637 games; Sundered Sky, Mercury's Treads, Death's Dance won 57.2% of 925. AD builds won 55.3% of 257 and tank builds 51.0% of 200.",
+  "Build A is the most common Mayhem core with Spear of Shojin and Sterak's Gage, both in Blitz's top Mayhem tier, for the player's rule that a melee fighter's default has health. Build B is the best-winning Mayhem core, with no health, for games against few tanks.",
+  "The kit text in the game data gives no damage numbers or ratios for Zaahen, so the reasons here rest on what each ability does and on the item data.",
+  "Stridebreaker is in Blitz's top Mayhem tier but in no common Mayhem core, and a player can hold only one of it and the Hydras, so it is left out."
+ ]
+}

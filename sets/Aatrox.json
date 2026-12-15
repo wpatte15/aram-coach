@@ -1,0 +1,75 @@
+{
+ "champion": "Aatrox",
+ "title": "Aatrox",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into Hubris, the first item of build A. Long Sword builds into Caulfield's Warhammer, the other half of Hubris. This start is 2.2% of Mayhem games (52.0% won)."
+  },
+  {
+   "kind": "build",
+   "label": "A: BRUISER - default",
+   "items": ["Hubris", "Mercury's Treads", "Sundered Sky", "Death's Dance", "Endless Hunger", "Spirit Visage"],
+   "why": "Hubris first: 55 attack damage, 18 lethality and 10 ability haste, and bonus attack damage on each kill that grows with his kill count. The Darkin Blade scales with 60-153% of total attack damage per cast, so raw attack damage is his main stat. Sundered Sky third: 400 health and a crit on the first attack against each champion that heals for base attack damage plus 6% of missing health. Death's Dance fourth: 50 armor and 30% of damage delayed and wiped by a takedown. Endless Hunger fifth: ability haste equal to 5 + 10% of bonus attack damage, and 15% omnivamp after a takedown. Spirit Visage last: 400 health, 50 magic resist and 25% more healing from Umbral Dash's passive, Deathbringer Stance and World Ender (50-100% more healing)."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Tunneler", "Glowing Mote"],
+   "why": "Tunneler builds into Sundered Sky and Sterak's Gage. Glowing Mote builds into Death's Dance and Black Cleaver."
+  },
+  {
+   "kind": "build",
+   "label": "B: FRONTLINE - when the team has no tank",
+   "items": ["Sundered Sky", "Mercury's Treads", "Death's Dance", "Sterak's Gage", "Spirit Visage", "Black Cleaver"],
+   "why": "Three items of 400 health each and Death's Dance's armor, for games where he has to stand in front. Sterak's Gage fourth: attack damage equal to 45% of base attack damage and a shield worth 60% of bonus health. Spirit Visage fifth raises his healing by 25%. Black Cleaver last: 45 attack damage, 400 health, and 30% armor reduction after five hits; the three casts of The Darkin Blade and Infernal Chains apply most of the stacks."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy one 4th",
+   "items": ["Maw of Malmortius", "Kaenic Rookern"],
+   "why": "Maw of Malmortius: 60 attack damage, 40 magic resist and a magic shield; in A buy it in place of Endless Hunger, in B in place of Sterak's Gage, since only one Lifeline item can be held. Maw is in 14% of Blitz's bruiser builds (54% won). Kaenic Rookern in B in place of Black Cleaver: 80 magic resist, 400 health and a magic shield worth 15% of maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Randuin's Omen", "Thornmail"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Randuin's Omen against crit marksmen: 75 armor, 350 health and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Thornmail against melee attackers who heal. Buy one in place of Endless Hunger in A or Black Cleaver in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A buys one 5th",
+   "items": ["Black Cleaver", "Serylda's Grudge"],
+   "why": "In place of Endless Hunger. Black Cleaver cuts armor by 30% for the whole team and adds 400 health. Serylda's Grudge gives 35% armor penetration and slows targets below 50% health when The Darkin Blade hits them. Only one of the two can be held. Build B already has Black Cleaver."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Chempunk Chainsword", "Mortal Reminder", "Thornmail"],
+   "why": "Chempunk Chainsword cuts healing with every physical hit and carries 450 health; buy it in place of Endless Hunger in A or Black Cleaver in B. Mortal Reminder in A when the enemy also has armor: 30% armor penetration. Thornmail when the healers attack him in melee. Only one of Mortal Reminder, Black Cleaver and Serylda's Grudge can be held."
+  },
+  {
+   "kind": "options",
+   "label": "AUG BIG HEALTH (Goliath...): one 3rd",
+   "items": ["Heartsteel", "Overlord's Bloodmail", "Sterak's Gage"],
+   "why": "For Goliath (35% bonus health), Heavy Hitter (3.5% of maximum health on every attack), Tank Engine and Mad Scientist's large form. Play build B and buy one in place of Black Cleaver. Heartsteel adds 900 health; Overlord's Bloodmail turns 2.5% of bonus health into attack damage; Sterak's Gage shields for 60% of bonus health (build B has it already)."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Death's Dance", "Sundered Sky", "Ravenous Hydra", "Titanic Hydra", "Profane Hydra", "The Collector"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Death's Dance raises Ignore Pain to 40% and its heal. Upgrade Ravenous Hydra makes Cleave trigger on each cast of The Darkin Blade and raises life steal to 20%; buy it third. Only one Hydra can be held, except with Ultra Hydra, a quest to own Profane, Ravenous and Titanic Hydra. Upgrade Collector works with The Collector, bought in place of Endless Hunger."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Aatrox wins 47.61% of games. Hubris is in 71% of builds. The most common core is Hubris, Sundered Sky, Death's Dance (18.2% of games, 47.0% won); Hubris, Death's Dance, Endless Hunger is 6.1% (49.7% won).",
+  "Blitz, standard ARAM without augments: bruiser builds won 50.5% of 4,577 games, bruiser and lethality builds 52.3% of 331, AD builds 49.0% of 728 and lethality builds 47.8% of 295. Hubris, Mercury's Treads, Eclipse won 57.4% of 59 games, a small sample.",
+  "Build A is the Mayhem core with Endless Hunger and Spirit Visage, which keeps 800 health and raises his healing. Build B is Blitz's bruiser build with Sterak's Gage and Spirit Visage, for games where he is the only frontline. No build wins clearly more than another in either source, so the choice follows the team.",
+  "Eclipse is left out of both builds: it is in 21% of Mayhem builds, which win 44.4%. Heartsteel opens no build: it has no attack damage, and Aatrox's abilities scale only with attack damage.",
+  "The healing items with no attack damage are left out; Spirit Visage is the one healing item kept because his kit heals in four places."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "champion": "Fiddlesticks",
+ "title": "Fiddlesticks",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance, the first item. The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CROWSTORM - default",
+   "items": ["Malignance", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "Crowstorm deals 750 to 1,750 plus 250% of ability power over its duration to every enemy in it, so his damage comes from the ultimate. Malignance first: 90 ability power, 600 mana, 20 ultimate haste, and each enemy champion Crowstorm damages gets a cursed zone that deals 15 plus 1.25% of ability power every 0.25 seconds and lowers magic resist by 10. Liandry's Torment third: Crowstorm and Bountiful Harvest tick constantly, so the burn of 1% of maximum health every 0.5 seconds stays on everyone in range, and it adds 300 health. Shadowflame fourth: 20% more magic damage on enemies below 40% health, where Bountiful Harvest's missing-health damage also lands. Rabadon's Deathcap fifth. Void Staff last."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: Void Staff 4th",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last to fourth. It ignores 40% of magic resist. In standard ARAM it won 56% of the 7% of builds that bought it, a small share."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Rylai's Crystal Scepter", "Banshee's Veil"],
+   "why": "Rylai's Crystal Scepter gives 65 ability power and 400 health, and every Crowstorm tick slows by 30%, so enemies inside cannot walk out. In standard ARAM it won 54% of the 27% of builds that bought it. Banshee's Veil gives 105 ability power and blocks one ability every 40 seconds. Buy one in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: buy 4th",
+   "items": ["Morellonomicon"],
+   "why": "75 ability power, 350 health and 15 ability haste. Crowstorm applies Grievous Wounds to every enemy inside it. Buy it in place of Shadowflame."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: buy this 4th",
+   "items": ["Spirit Visage"],
+   "why": "Bountiful Harvest drains health from every nearby enemy, which heals him. Spirit Visage raises that healing by 25% and adds 400 health and 50 magic resist. This is the kit scaling directly with the item, so the row overrides the rule against defensive items. Blitz rates Spirit Visage in its top Mayhem tier on him, and it won 55% of the 8% of standard ARAM AP builds that bought it. Buy it in place of Shadowflame.",
+   "allow": ["Spirit Visage"]
+  },
+  {
+   "kind": "options",
+   "label": "AUG AP (Eureka, Witchful): Rabadon 3rd",
+   "items": ["Rabadon's Deathcap"],
+   "why": "Eureka gives ability haste equal to 30% of ability power and is rated S on him. Witchful Thinking adds 20 to 80 ability power. Crowstorm scales at 250% of ability power, so move Rabadon's Deathcap and its 30% up to third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG CRIT (Jeweled Gauntlet, Twin Fire)",
+   "items": ["Rite of Ruin", "Infinity Edge"],
+   "why": "Jeweled Gauntlet lets abilities crit and gives 25% crit chance plus 4.5% per 100 ability power. Every Crowstorm and Bountiful Harvest tick can crit. Rite of Ruin adds 55 ability power and up to 45% crit chance; Infinity Edge adds 25% chance and 30% crit damage. Buy them in place of Shadowflame and Void Staff."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Rabadon's Deathcap", "Zhonya's Hourglass"],
+   "why": "Upgrade Stormsurge needs Stormsurge; Crowstorm takes a quarter of any fragile enemy's health within 2.5 seconds, so it triggers on several targets at once. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass and merges them into one item. Zhonya's Hourglass is here only for that quest, because its own effect is a button.",
+   "allow": ["Zhonya's Hourglass"]
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Fiddlesticks wins 47.1%. Malignance is in 86% of builds. The most common core is Malignance, Liandry's Torment, Shadowflame (12.5% of games, 49.0% won). The page gives no game counts.",
+  "Blitz, standard ARAM without augments, 11,885 games: Malignance, Sorcerer's Shoes, Liandry's Torment won 55.8% of 1,677 games, against 51.3% of 1,463 with Zhonya's Hourglass third.",
+  "Build A is the common Mayhem core. Zhonya's Hourglass is in half of Mayhem builds and 70% of standard ARAM builds; it is left out because its effect is a button, and the cores with it win less in both sources.",
+  "The Spirit Visage row is the one exception to the rule against defensive items, because Bountiful Harvest heals him and the item raises that healing. The standard-ARAM tank build (223 games) is left out.",
+  "Fiddlesticks has the Support class but does not heal or shield allies, so no ally items are listed."
+ ]
+}

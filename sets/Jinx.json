@@ -1,0 +1,75 @@
+{
+ "champion": "Jinx",
+ "title": "Jinx",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["B. F. Sword"],
+   "why": "Builds into Yun Tal Wildarrows, the first item of build A. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["Yun Tal Wildarrows", "Berserker's Greaves", "Runaan's Hurricane", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "Yun Tal first: it builds from the starting B. F. Sword, gives 50 attack damage and 45% attack speed, and its crit chance grows to 25% as she attacks. Fishbones rockets attack slower than the minigun and get none of Switcheroo's attack speed, so attack speed from items matters while she plays at rocket range. Runaan's Hurricane third: two extra bolts on every attack that can crit and apply on-hit effects, in a mode where five enemies stand in one lane. Infinity Edge fourth, once the crit chance is there for its 30% crit damage. Lord Dominik's Regards fifth, when enemies have armor for its 35% penetration to remove. Bloodthirster last: 80 attack damage, life steal, and a shield from healing above full health."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into The Collector. Long Sword builds into Hexoptics C44."
+  },
+  {
+   "kind": "build",
+   "label": "B: COLLECTOR - enemy has 0-1 tanks",
+   "items": ["The Collector", "Berserker's Greaves", "Runaan's Hurricane", "Infinity Edge", "Hexoptics C44", "Bloodthirster"],
+   "why": "The most common Mayhem build. The Collector's lethality removes a fixed amount of armor, so it is worth most against enemies who buy none, and its execute at 5% health finishes kills that start Get Excited. Hexoptics C44 fifth in place of armor penetration: up to 10% more attack damage at long range, which is where her rockets hit from, and 100 more range for 6 seconds after a takedown."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: buy this 4th",
+   "items": ["Blade of The Ruined King"],
+   "why": "6% of the target's current health on every attack, and Runaan's bolts apply it to two more enemies. Also buy Lord Dominik's Regards before Infinity Edge. In build B, Lord Dominik's Regards takes Hexoptics C44's place."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration and the same crit chance, and every attack and bolt cuts the target's healing. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Immortal Shieldbow", "Bloodthirster", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health and keeps the crit chance. Bloodthirster moves up from last. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Blade of The Ruined King"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Zealot, Tank It Or Leave It, Soul Siphon and Critical Rhythm (25% each). Infinity Edge's crit damage is worth the most when the chance came free. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments, and fill the slot that frees up with Bloodthirster, or with Blade of The Ruined King against tanks."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Death's Dance"],
+   "why": "Draw Your Sword makes her melee and gives attack damage, health and 20% life steal. She now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Immortal Shieldbow's shield is larger on melee champions (400 to 700). Death's Dance delays 30% of the damage a melee champion takes and adds armor with attack damage."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. In build A, The Collector takes Bloodthirster's place."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Jinx wins 47.1% of games. The most common core is The Collector, Runaan's Hurricane, Infinity Edge (20% of games, 55.5% won). Yun Tal Wildarrows, Runaan's Hurricane, Infinity Edge is 5% of games (55.3% won).",
+  "Blitz, standard ARAM without augments: crit builds won 53.6% of 23,212 games, and the most common core is Yun Tal Wildarrows, Berserker's Greaves, Runaan's Hurricane (54.3% of 4,681 games). On-hit builds won 50.4% of 506 games and lethality builds 48.6% of 523, so neither has a row.",
+  "Build A opens with Yun Tal Wildarrows and not the more common Collector: the two cores win at the same rate in Mayhem, Yun Tal builds from the B. F. Sword start, and its attack speed helps her rockets. Build B is the common Mayhem build.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters. The diving row holds items that carry attack damage.",
+  "Blade of The Ruined King is in 38% of Mayhem builds (52.0% won, the lowest of her five most built items). It is kept to the tank row and the crit augment row."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "champion": "Shaco",
+ "title": "Shaco",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Blackfire Torch, the first item of build A. 17% of Mayhem Shaco games start with it (52.8% won). The 200 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP BOXES - default",
+   "items": ["Blackfire Torch", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Rabadon's Deathcap", "Void Staff"],
+   "why": "His ability damage is magic: Jack In The Box (12% AP per hit, fears on trigger), Two-Shiv Poison (60% AP, 90% AP below 30% health) and the Hallucinate explosion (150 to 300 + 70% AP) plus three mini boxes. Blackfire Torch first: every ability hit burns for 60 + 6% AP over 3 seconds and each burning champion adds 4% ability power, and boxes hit several enemies at once. Liandry's Torment third: the boxes keep its 1% maximum health burn on everyone they attack, and it adds 300 health. Shadowflame fourth: 110 AP, 15 magic penetration, and 120% damage on targets below 40% health, where Two-Shiv Poison also deals its increased damage. Rabadon's Deathcap fifth, when there is ability power for its 30% to multiply. Void Staff last, once enemies have magic resist from items."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Serrated Dirk", "Long Sword"],
+   "why": "Serrated Dirk builds into Hubris. Long Sword builds into Caulfield's Warhammer, the other half of Hubris. This is the most common Blitz start for his attack damage builds (112 and 401 games)."
+  },
+  {
+   "kind": "build",
+   "label": "B: AD CRIT - AD augments, 0-1 tanks",
+   "items": ["Hubris", "Berserker's Greaves", "The Collector", "Infinity Edge", "Lord Dominik's Regards", "Edge of Night"],
+   "why": "The most common Mayhem build. Deceive's first attack from stealth deals 25 to 65 + 65% bonus AD and crits from behind, and Two-Shiv Poison deals 80% bonus AD. Hubris first: 55 AD, 18 lethality and more AD per kill. The Collector third: 25% crit chance and an execute below 5% health. Infinity Edge fourth: 30% crit damage raises the Deceive crit and every other crit, which is worth more once The Collector gives 25% chance. Lord Dominik's Regards fifth: 35% armor penetration once enemies have bought armor. Edge of Night last: 250 health and a spell shield, which is his only health in this build. Take this build with Blunt Force or EscAPADe, or when the enemy has at most one tank."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 3rd",
+   "items": ["Banshee's Veil", "Rylai's Crystal Scepter", "Edge of Night"],
+   "why": "Build A: Banshee's Veil gives 105 AP and blocks one ability every 40 seconds. Rylai's Crystal Scepter gives 65 AP and 400 health and slows every target his boxes and shivs hit by 30%. Build B: move Edge of Night up to third. Banshee's Veil and Edge of Night share the Annul group; only one can be held."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: A buys 4th, B swaps LDR",
+   "items": ["Morellonomicon", "Mortal Reminder"],
+   "why": "Morellonomicon (build A) cuts the healing of every enemy his magic damage touches, and boxes touch several; it adds 75 AP and 350 health, and takes Rabadon's Deathcap's place. Mortal Reminder (build B) applies the cut with physical damage and gives 30% armor penetration and 25% crit chance; it takes Lord Dominik's Regards' place, because both are in the Fatality group."
+  },
+  {
+   "kind": "options",
+   "label": "ENEMIES BUY MAGIC RESIST: A buys 3rd",
+   "items": ["Void Staff"],
+   "why": "Move Void Staff up from last in build A. It ignores 40% of magic resist, which is worth more than Shadowflame or Rabadon's Deathcap once two or more enemies hold a magic resist item."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ADAPt, Eureka, Infernal Conduit: A",
+   "items": ["Blackfire Torch", "Liandry's Torment"],
+   "why": "ADAPt converts bonus AD into ability power and adds 15% ability power. Eureka gives ability haste equal to 30% AP. Infernal Conduit burns champions hit by abilities and scales with AP. All three reward build A; these are its first two items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Blunt Force or EscAPADe: use B",
+   "items": ["Hubris", "The Collector"],
+   "why": "Blunt Force (S+ on arammayhem.com) increases attack damage by 20%. EscAPADe converts ability power into bonus AD and adds 15% total AD. Both reward build B; these are its first two items."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Stormsurge", "Rabadon's Deathcap", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector (A on arammayhem.com) goes with build B. Upgrade Stormsurge (Blitz tier 1) goes with build A: buy Stormsurge fourth in place of Shadowflame. Upgrade Infinity Edge goes with build B. The Wooglet's Witchcap quest needs Rabadon's Deathcap and Zhonya's Hourglass; Zhonya's Hourglass is a button item and is not in this set, so the quest cannot be finished from these rows."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem patch 16.24: Shaco wins 48.1%. The most common core is Hubris, The Collector, Infinity Edge (16.1% of games, 43.4% won). The ability power core Blackfire Torch, Liandry's Torment, Shadowflame is in 6.6% of games and wins 52.5%. The page gives no game counts, so the gap is not measured.",
+  "Blitz, standard ARAM without augments: ability power builds won 50.2% of 14,833 games; crit builds won 43.7% of 607, lethality 42.3% of 1,356, and crit with lethality 40.4% of 2,743. 76% of his damage in ARAM is magic.",
+  "Build A is the ability power build because both sources point the same way and the Blitz sample is large. That figure comes from a queue without augments. Blackfire Torch opens it rather than Luden's Echo because it is in the best Mayhem core and won 51% in 36% of Blitz ability power games.",
+  "Build B follows the most common Mayhem core for players and augments that favor attack damage. Edge of Night was added as its only item with health; Shaco is an assassin, so the player's rule against purely defensive items applies and no armor, magic resist or health-only item is in this set.",
+  "Zhonya's Hourglass (6% of Blitz ability power builds) is left out because its effect is a button."
+ ]
+}

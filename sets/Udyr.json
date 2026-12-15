@@ -1,0 +1,75 @@
+{
+ "champion": "Udyr",
+ "title": "Udyr",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1200g)",
+   "items": ["Lost Chapter"],
+   "why": "Lost Chapter builds into Malignance, the first item of build A, and gives 40 ability power, 300 mana and 10 ability haste. It is Blitz's most common start for the ability power build (698 games with or without a potion)."
+  },
+  {
+   "kind": "build",
+   "label": "A: AP - default",
+   "items": ["Malignance", "Sorcerer's Shoes", "Liandry's Torment", "Shadowflame", "Riftmaker", "Rabadon's Deathcap"],
+   "why": "Wingborne Storm deals 140% of ability power and is his main damage, and Iron Mantle's shield scales with 40-65% of ability power. Malignance first: 90 ability power, 20 ultimate haste, and Wingborne Storm's damage creates zones that burn and cut magic resist. Liandry's Torment third: 300 health and a burn of 1% of maximum health every 0.5 seconds on every enemy the storm touches. Shadowflame fourth: 110 ability power, 15 magic penetration, and magic damage crits for 120% below 40% health. Riftmaker fifth: 350 health, ability power from bonus health, and 10% omnivamp in long fights. Rabadon's Deathcap last: 130 ability power and 30% more. Malignance, Liandry's Torment, Shadowflame is 12.6% of Mayhem games (49.9% won)."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["Giant's Belt", "Ruby Crystal"],
+   "why": "Giant's Belt builds into Heartsteel, the first item of build B. Ruby Crystal builds into Spirit Visage."
+  },
+  {
+   "kind": "build",
+   "label": "B: TANK - when the team has no tank",
+   "items": ["Heartsteel", "Mercury's Treads", "Liandry's Torment", "Spirit Visage", "Warmog's Armor", "Jak'Sho, The Protean"],
+   "why": "Heartsteel first: 900 health and an attack for 70 + 6% of maximum health on each champion every 30 seconds. Iron Mantle's shield grows with 2-8% of maximum health and its recast heals 4% of maximum health. Liandry's Torment third keeps the storm's burn on every enemy nearby. Spirit Visage fourth: 50 magic resist, 400 health and 25% more from Iron Mantle's heal, life steal and shield. Warmog's Armor fifth: 1000 health plus 12% of bonus health from items. Jak'Sho last for both resists. Heartsteel, Mercury's Treads, Spirit Visage won 54.1% of 70 standard ARAM games, a small sample."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY MAGIC: boots, then one 4th",
+   "items": ["Mercury's Treads", "Spirit Visage", "Kaenic Rookern"],
+   "why": "Build A: Mercury's Treads in place of Sorcerer's Shoes, and Spirit Visage in place of Rabadon's Deathcap, bought fourth: 400 health, 50 magic resist and 25% more from Iron Mantle. Build B: Kaenic Rookern in place of Jak'Sho: 80 magic resist and a magic shield worth 15% of maximum health."
+  },
+  {
+   "kind": "options",
+   "label": "VS MOSTLY PHYSICAL: boots, then one 4th",
+   "items": ["Plated Steelcaps", "Thornmail", "Randuin's Omen"],
+   "why": "Plated Steelcaps cut every basic attack by 10%. Thornmail: 75 armor, 150 health and a healing cut on every attacker; Blitz rates it in its top tier on him. Randuin's Omen against crit marksmen: 75 armor and 30% less critical strike damage; its press-to-use slow is not needed for the item to be worth buying. Buy one in place of Rabadon's Deathcap in A or Jak'Sho in B."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: A buys Void Staff 5th",
+   "items": ["Void Staff"],
+   "why": "95 ability power and 40% magic penetration, in place of Riftmaker. 69% of his damage is magic. Liandry's Torment already burns 1% of maximum health every 0.5 seconds. Only one item of the Blight group can be held."
+  },
+  {
+   "kind": "options",
+   "label": "VS HEALING: buy one 4th",
+   "items": ["Morellonomicon", "Thornmail"],
+   "why": "Morellonomicon in build A in place of Riftmaker: 75 ability power, 350 health and a healing cut on every enemy his storm damages. Thornmail in build B in place of Jak'Sho: it cuts the healing of enemies who attack him. Blitz rates both in its top tier on him."
+  },
+  {
+   "kind": "options",
+   "label": "AUG ON-HIT (Ethereal Weapon...): 3rd",
+   "items": ["Nashor's Tooth", "Blade of The Ruined King"],
+   "why": "Ethereal Weapon makes his abilities apply on-hit effects, and Wilding Claw grants up to 80% attack speed with two empowered attacks per cast. Nashor's Tooth for build A: 80 ability power, 50% attack speed and 15 + 15% of ability power on every hit. Blade of The Ruined King for build B: 9% of current health on every hit. Buy it third."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["Stormsurge", "Sunfire Aegis", "Hollow Radiance", "Liandry's Torment"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Stormsurge (rated A+ on Udyr) strikes an area for 10% of the target's maximum health; buy Stormsurge in place of Shadowflame in A. Upgrade Immolate needs Sunfire Aegis or Hollow Radiance; buy one in place of Warmog's Armor in B. Only one can be held, except with Icathia's Fall, a quest to own both. Vulnerability lets damage over time crit, which raises Liandry's Torment's burn."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Udyr wins 48.09% of games. The most common core is Malignance, Liandry's Torment, Shadowflame (12.6% of games, 49.9% won). Liandry's Torment, Shadowflame, Rabadon's Deathcap is 3.4% (52.2% won). The lethality cores (Hubris, The Collector) win 44.7-46.8%.",
+  "Blitz, standard ARAM without augments: ability power builds won 53.6% of 1,435 games, bruiser builds 51.4% of 112, AD and bruiser builds 49.0% of 87 and tank builds 46.9% of 970.",
+  "Build A is the ability power build: it is the most common and wins most in both sources. Riftmaker takes the place of Rylai's Crystal Scepter or a second pure damage item so the build carries 650 health, after the earlier complaint about melee builds without health.",
+  "Build B is for games where he must stand in front; the tank build wins least in Blitz, so it is not the default. Only its Heartsteel, Mercury's Treads, Spirit Visage core wins above 50%, on 70 games.",
+  "The lethality build is left out: it wins below his average in Mayhem and has no health."
+ ]
+}

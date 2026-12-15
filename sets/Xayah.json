@@ -1,0 +1,74 @@
+{
+ "champion": "Xayah",
+ "title": "Xayah",
+ "patch": "16.24",
+ "written": "2026-12-14",
+ "rows": [
+  {
+   "kind": "start",
+   "label": "START for A (1400g)",
+   "items": ["Serrated Dirk", "Boots"],
+   "why": "Serrated Dirk builds into The Collector, the first item of build A. Boots build into Berserker's Greaves, second. The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "A: CRIT - default",
+   "items": ["The Collector", "Berserker's Greaves", "Navori Flickerblade", "Infinity Edge", "Lord Dominik's Regards", "Bloodthirster"],
+   "why": "Her most common Mayhem core in its order (The Collector, Navori Flickerblade, Infinity Edge: 20% of games, 55.6% won). Each ability makes her next attacks pierce and drop Feathers, and Bladecaller deals 95 plus 60% of bonus attack damage per Feather and roots, so more casts mean more Feathers. The Collector first: 50 attack damage, 10 lethality, 25% crit chance and the execute at 5% health. Navori Flickerblade third: 40% attack speed, 25% crit chance, and each attack cuts the remaining cooldowns of Double Daggers, Deadly Plumage and Bladecaller by 15%. Infinity Edge fourth, at 50% crit chance, for 75 attack damage and 30% crit damage. Lord Dominik's Regards fifth: 35% armor penetration and the fourth 25% of crit chance. Bloodthirster last: 80 attack damage, 15% life steal and a shield; it won 56% of the 28% of Blitz crit games that built it."
+  },
+  {
+   "kind": "start",
+   "label": "START for B (1400g)",
+   "items": ["B. F. Sword"],
+   "why": "Builds into Yun Tal Wildarrows, the first item of build B. It is the most common start in Blitz's crit builds (5,116 games). The 100 gold left over carries to the next purchase."
+  },
+  {
+   "kind": "build",
+   "label": "B: YUN TAL - enemy has 2+ tanks",
+   "items": ["Yun Tal Wildarrows", "Berserker's Greaves", "Infinity Edge", "Navori Flickerblade", "Lord Dominik's Regards", "Blade of The Ruined King"],
+   "why": "Blitz's crit builds won 54.6% of 20,815 standard ARAM games, and their core Yun Tal Wildarrows, Berserker's Greaves, Infinity Edge won 58.0% of 1,839; that queue has no augments. In Mayhem, Yun Tal Wildarrows, Navori Flickerblade, Infinity Edge is 5.2% of games (55.1% won). Against armored enemies The Collector's lethality is worth less, so Yun Tal Wildarrows opens: 50 attack damage, 45% attack speed, and crit chance that grows to 25%. Lord Dominik's Regards fifth: 35% armor penetration and up to 15% more damage against enemies with 1,500 bonus health. Blade of The Ruined King last: 6% of current health per attack, 25% attack speed and 10% life steal."
+  },
+  {
+   "kind": "options",
+   "label": "VS 2+ TANKS: build B, or in A buy LDR 3rd",
+   "items": ["Lord Dominik's Regards", "Blade of The Ruined King"],
+   "why": "If build A is already started, buy Lord Dominik's Regards third, ahead of Navori Flickerblade, and Blade of The Ruined King in Bloodthirster's place. Lord Dominik's Regards gives 35% armor penetration; the Blade deals 6% of current health per attack. The Blade is in 35% of her Mayhem builds (52.7% won), the lowest of her five most built items, so it is kept to games with tanks."
+  },
+  {
+   "kind": "options",
+   "label": "VS BIG HEALING: swap Lord Dominik's for",
+   "items": ["Mortal Reminder"],
+   "why": "30% armor penetration, 35 attack damage and 25% crit chance, and every attack and Feather cuts the target's healing. A player can hold only one of the two."
+  },
+  {
+   "kind": "options",
+   "label": "THEY KEEP DIVING YOU: buy one 4th",
+   "items": ["Bloodthirster", "Immortal Shieldbow", "Maw of Malmortius"],
+   "why": "All three carry attack damage. Bloodthirster moves up from last. Immortal Shieldbow shields for 320 to 560 when she drops below 30% health and keeps the crit chance. Maw of Malmortius against magic burst; it cannot be held together with Immortal Shieldbow. Bladecaller roots divers its Feathers hit, and Featherstorm makes her untargetable for its cast."
+  },
+  {
+   "kind": "options",
+   "label": "AUG GIVES CRIT CHANCE: IE 2nd, then one",
+   "items": ["Infinity Edge", "Bloodthirster", "Blade of The Ruined King"],
+   "why": "For It's Critical (50% crit chance) and for Jeweled Gauntlet, Zealot, Tank It Or Leave It, Soul Siphon and Critical Rhythm (25% each), all rated A- or better on her. Jeweled Gauntlet lets Double Daggers and Bladecaller crit, for 145% plus Infinity Edge's 30%. Crit chance above 100% does nothing: count 25% for each crit item and each of those augments, and fill the slot that frees up with Bloodthirster, or with Blade of The Ruined King against tanks. Keep Navori Flickerblade: its cooldown effect does not depend on crit chance."
+  },
+  {
+   "kind": "options",
+   "label": "AUG Draw Your Sword (melee): buy one 3rd",
+   "items": ["Bloodthirster", "Death's Dance", "Immortal Shieldbow"],
+   "why": "Draw Your Sword is rated S+ on her. It makes her melee and gives attack damage, attack speed, health and 20% life steal, and she now takes the damage a melee champion takes. Bloodthirster turns the extra healing into a shield. Death's Dance delays 30% of the damage a melee champion takes and adds 50 armor with 60 attack damage. Immortal Shieldbow's shield is 400 to 700 on melee champions."
+  },
+  {
+   "kind": "options",
+   "label": "AUG NAMES AN ITEM: buy that item",
+   "items": ["The Collector", "Infinity Edge"],
+   "why": "An augment called Upgrade <item> does nothing until that item is owned. Upgrade Collector and Upgrade Infinity Edge are rated A+ on her. With Upgrade Collector in build B, The Collector takes Blade of The Ruined King's place. With Upgrade Infinity Edge, buy Infinity Edge right after boots."
+  }
+ ],
+ "basis": [
+  "arammayhem.com, Mayhem games, patch 26.24: Xayah wins 47.9% of games. The most common core is The Collector, Navori Flickerblade, Infinity Edge (20% of games, 55.6% won), then Yun Tal Wildarrows, Navori Flickerblade, Infinity Edge (5.2%, 55.1% won).",
+  "Blitz, standard ARAM without augments: crit builds won 54.6% of 20,815 games and on-hit builds 52.2% of 1,220. That queue has no augments.",
+  "Build A is the most common Mayhem core. Build B opens with Yun Tal Wildarrows, which wins the most in standard ARAM, and is kept for games with 2 or more tanks, where The Collector's lethality is worth less.",
+  "No armor, magic resist or health items in any row: the player's rule for champions that are neither tanks nor fighters."
+ ]
+}
