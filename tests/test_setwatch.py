@@ -5,11 +5,13 @@ A made-up League client and a temporary folder stand in for the real ones. No ne
 import json
 import sys
 import tempfile
+import time
 from pathlib import Path
+from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from aramcoach import itemset, setwatch  # noqa: E402
+from aramcoach import itemset, pregame, setwatch  # noqa: E402
 
 
 class Client:
@@ -41,7 +43,8 @@ def setup(coach=lambda: False):
     compiled.write_text(json.dumps({"sets": {"56": item_set("Nocturne"), "37": item_set("Sona")}}), encoding="utf-8")
     client, notes = Client(), []
     watcher = setwatch.Watcher(client=client, path=lambda: target, compiled=compiled, coach=coach,
-                               note=lambda event, **fields: notes.append((event, fields)))
+                               note=lambda event, **fields: notes.append((event, fields)),
+                               coach_path=lambda: target.with_name(itemset.COACH_FILE))
     return client, watcher, target, compiled, notes
 
 
@@ -91,19 +94,69 @@ def test_other_maps_and_the_coach():
     watcher.tick()
     assert not target.exists(), "no set outside the ARAM map"
 
+    # The coach has a file of its own. The saved set is written all the same, and the coach's file is left alone.
     running = [True]
     client, watcher, target, _compiled, _notes = setup(coach=lambda: running[0])
+    own = target.with_name(itemset.COACH_FILE)
     target.parent.mkdir(parents=True)
-    target.write_text(json.dumps(item_set("the coach's own")), encoding="utf-8")
+    own.write_text(json.dumps(item_set("the coach's own")), encoding="utf-8")
     client.now, client.mine = "ChampSelect", 56
     watcher.tick()
+    assert title(target) == "Coach: Nocturne" and own.exists()
     client.now = "Lobby"
     watcher.tick()
-    assert title(target) == "Coach: the coach's own", "while the coach runs, its file is left alone"
+    assert not target.exists() and own.exists()
     running[0] = False
-    watcher._coach = (0.0, False)                      # the five-second memory of the last check
+    client.now = "ChampSelect"
     watcher.tick()
-    assert not target.exists(), "once the coach is gone a leftover set is removed"
+    assert title(target) == "Coach: Nocturne" and not own.exists(), "a set left by a closed coach is removed"
+
+
+def test_the_coach_started_in_champion_select():
+    """2026-12-16, a real match: the coach started 18 seconds after the saved set was written, and removed it."""
+    client, watcher, target, _compiled, _notes = setup(coach=lambda: True)
+    league = Path(tempfile.mkdtemp(prefix="aramcoach-league-"))
+    original, itemset.lcu = itemset.lcu, SimpleNamespace(install_dir=lambda: league)
+    try:
+        watcher.path = itemset._path
+        watcher.coach_path = lambda: itemset._path(itemset.COACH_FILE)
+        target = itemset._path()
+        client.now, client.mine = "ChampSelect", 56
+        watcher.tick()
+        assert title(target) == "Coach: Nocturne"
+        itemset.clear()                                # what the coach does when it starts, and at each reroll
+        assert title(target) == "Coach: Nocturne", "the coach must not remove the saved set"
+        target.unlink()                                # anything else that removes the file before the match loads
+        watcher.tick()
+        assert title(target) == "Coach: Nocturne", "a saved set that went missing is written again"
+    finally:
+        itemset.lcu = original
+
+
+def test_a_failed_plan_is_not_asked_for_every_two_seconds():
+    pre = pregame.Pregame(SimpleNamespace(champ_by_key={56: "Nocturne"}), None)
+    asked = []
+    pre._plan = lambda *args: asked.append(args)
+    original, pregame.lcu = pregame.lcu, SimpleNamespace(queue_info=lambda: {"mapId": 12})
+    log, pregame.log = pregame.log, lambda *args, **fields: None
+    try:
+        for _ in range(3):
+            pre._consider(56, [], [], enemies_known=False)
+        time.sleep(0.1)
+        assert len(asked) == 1
+        pre._planned, pre._failed = None, ((56, False), time.time())      # what a failed plan leaves
+        pre._consider(56, [], [], enemies_known=False)
+        time.sleep(0.1)
+        assert len(asked) == 1, "a plan that just failed must wait"
+        pre._consider(56, [], [1], enemies_known=True)
+        time.sleep(0.1)
+        assert len(asked) == 2, "the loading-screen plan is another request and gets its own attempt"
+        pre._planned, pre._failed = None, ((56, False), time.time() - pregame.RETRY_SECONDS - 1)
+        pre._consider(56, [], [], enemies_known=False)
+        time.sleep(0.1)
+        assert len(asked) == 3, "and after the wait it is asked for again"
+    finally:
+        pregame.lcu, pregame.log = original, log
 
 
 def test_started_during_a_match_and_new_sets():
@@ -136,6 +189,8 @@ def test_process_check_does_not_signal():
 if __name__ == "__main__":
     test_champion_select_to_end_of_match()
     test_other_maps_and_the_coach()
+    test_the_coach_started_in_champion_select()
+    test_a_failed_plan_is_not_asked_for_every_two_seconds()
     test_started_during_a_match_and_new_sets()
     test_process_check_does_not_signal()
     print("setwatch checks ok")

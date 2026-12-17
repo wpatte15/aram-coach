@@ -39,6 +39,7 @@ from .static_data import norm
 
 SITE = "https://arammayhem.com"
 KEEP_SECONDS = 86400
+RETRY_SECONDS = 600        # a page that failed is not asked for again before this
 _HEADERS = {"User-Agent": "Mozilla/5.0"}
 _RATING = re.compile(r"^([SABCDF][+-]?) · #(\d+)$")
 _OVERALL = re.compile(r"^Overall ([SABCDF][+-]?) · #(\d+)$")
@@ -48,6 +49,7 @@ _SECTIONS = ("Starting Items", "Boots", "Core Builds", "Other completed items")
 _GRADES = ["S+", "S", "S-", "A+", "A", "A-", "B+", "B", "B-", "C+", "C", "C-", "D+", "D", "D-", "F"]
 _lock = threading.Lock()
 _fetching: set = set()
+_failed: dict = {}         # page name -> when its last fetch failed
 
 
 # ---- reading the pages -------------------------------------------------------
@@ -109,12 +111,16 @@ def parse_champion(page: str) -> dict:
     for i, line in enumerate(part):
         if line in _RARITIES:
             rarity = _RARITIES[line]
-        elif i + 4 < len(part) and _RATING.match(part[i + 1]) and _OVERALL.match(part[i + 2]) and part[i + 3].startswith("Appearance"):
-            taken = _percent(part[i + 4])
+        elif i + 3 < len(part) and _RATING.match(part[i + 1]):
+            # Until 2026-12-12 a line with the overall grade and rank followed. The site has since dropped it,
+            # and the rank on this champion now counts within one rarity.
+            here, overall = _RATING.match(part[i + 1]), _OVERALL.match(part[i + 2])
+            rest = part[i + 3: i + 5] if overall else part[i + 2: i + 4]
+            taken = _percent(rest[1]) if len(rest) == 2 and rest[0].startswith("Appearance") else None
             if rarity and taken is not None:
-                here, overall = _RATING.match(part[i + 1]), _OVERALL.match(part[i + 2])
                 out["augments"].append({"name": line, "rarity": rarity, "rating_here": here.group(1), "rank_here": int(here.group(2)),
-                                        "rating": overall.group(1), "rank": int(overall.group(2)), "taken": taken})
+                                        "rating": overall.group(1) if overall else "", "rank": int(overall.group(2)) if overall else None,
+                                        "taken": taken})
     ends = _SECTIONS + ("Best Champion Partners", "Recent Snapshots", "Stats history", "Explore more")
     for key, title in (("starts", "Starting Items"), ("boots", "Boots"), ("builds", "Core Builds"), ("items", "Other completed items")):
         out[key] = _rated_rows(between(title, tuple(e for e in ends if e != title)))[:12]
@@ -181,10 +187,13 @@ def refresh(champ_ids, wait: bool = False):
                 kept = _saved(name)
                 if name in _fetching or (kept and time.time() - kept.get("fetched", 0) < KEEP_SECONDS):
                     continue
+                if time.time() - _failed.get(name, 0) < RETRY_SECONDS:
+                    continue
                 _fetching.add(name)
             try:
                 result = _fetch(name, url, parse, enough)
                 if result != "ok":
+                    _failed[name] = time.time()
                     log("field_fetch", page=name, result=result)
             finally:
                 with _lock:
@@ -332,8 +341,10 @@ def grade_line(me: dict, name: str) -> tuple:
     a = next((x for x in data.get("augments") or [] if _key(x["name"]) == _key(name)), None)
     o = augment_list().get(_key(name))
     if a:
-        return (f"{name}: {a['rating_here']} on {me['champion']} (number {a['rank_here']} of the cards rated for it), "
-                f"{a['rating']} overall", _grade(a["rating_here"]))
+        overall = a["rating"] or (o or {}).get("rating")
+        among = "cards" if a["rating"] else f"{a['rarity']} cards"
+        return (f"{name}: {a['rating_here']} on {me['champion']} (number {a['rank_here']} of the {among} rated for it)"
+                + (f", {overall} overall" if overall else ""), _grade(a["rating_here"]))
     if o:
         return f"{name}: {o['rating']} overall (number {o['rank']} of all augments); not rated for {me['champion']}", _grade(o["rating"])
     return f"{name}: no grade", None

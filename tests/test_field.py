@@ -32,6 +32,32 @@ AUGMENTS = {"juiced": {"name": "Juiced", "rank": 174, "rarity": "Gold", "pick": 
             "twinfire": {"name": "Twin Fire", "rank": 69, "rarity": "Gold", "pick": 2.0, "rating": "A+"}}
 
 
+def _page(*rows) -> str:
+    return "".join(f"<p>{line}</p>" for line in ("Best Augments for Nocturne", "Data date: 2026-12-15", *rows, "Skill Priority"))
+
+
+def test_augment_rows_old_and_new():
+    """The site dropped the overall grade from champion pages between 2026-12-12 and 2026-12-15."""
+    old = field.parse_champion(_page("Prismatic Augments", "Clown College", "A+ · #10", "Overall A+ · #29", "Appearance rate:", "9.30%"))
+    assert old["augments"] == [{"name": "Clown College", "rarity": "Prismatic", "rating_here": "A+", "rank_here": 10,
+                                "rating": "A+", "rank": 29, "taken": 9.3}]
+    new = field.parse_champion(_page("Prismatic Augments", "Clown College", "S · #1", "Appearance rate:", "9.33%",
+                                     "Final Form", "S · #2", "Appearance rate:", "6.76%",
+                                     "Silver Augments", "Ultimate Recursion", "A · #6", "Appearance rate:", "8.47%"))
+    assert [(a["name"], a["rarity"], a["rating_here"], a["rank_here"], a["rating"], a["rank"], a["taken"]) for a in new["augments"]] == [
+        ("Clown College", "Prismatic", "S", 1, "", None, 9.33), ("Final Form", "Prismatic", "S", 2, "", None, 6.76),
+        ("Ultimate Recursion", "Silver", "A", 6, "", None, 8.47)]
+    original = field.champion, field.augment_list
+    field.champion, field.augment_list = lambda cid: new, lambda: {"clowncollege": {"name": "Clown College", "rating": "S-", "rank": 47}}
+    try:
+        me = {"champ_id": "Nocturne", "champion": "Nocturne"}
+        assert field.grade_line(me, "Clown College")[0] == \
+            "Clown College: S on Nocturne (number 1 of the Prismatic cards rated for it), S- overall"
+        assert field.grade_line(me, "Final Form")[0] == "Final Form: S on Nocturne (number 2 of the Prismatic cards rated for it)"
+    finally:
+        field.champion, field.augment_list = original
+
+
 def test_cores_and_start(sd):
     catalog = sd.catalog("std")
     found = field.cores(TRYNDAMERE, catalog)
@@ -95,6 +121,7 @@ def test_departures_reach_the_plan(sd):
 
 if __name__ == "__main__":
     data = StaticData()
+    test_augment_rows_old_and_new()
     test_cores_and_start(data)
     test_request_lines(data)
     test_departures_reach_the_plan(data)

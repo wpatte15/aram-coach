@@ -17,6 +17,7 @@ from . import advisor, augtext, champfit, config, field, itemset, lcu, live, res
 from .log import log
 
 ARAM_MAP = 12
+RETRY_SECONDS = 30         # wait after a failed plan. It used to ask again every two seconds
 _SESSION_SAMPLES = 12      # raw champion-select sessions kept per champion select, for checking the client's format
 
 
@@ -26,6 +27,7 @@ class Pregame:
         self.coach = coach
         self._seen = None          # (champion number, how many polls it has been stable)
         self._planned = None       # (champion number, enemies known) of the last plan started
+        self._failed = (None, 0.0) # the same pair for the last plan that failed, and when it failed
         self._played = False       # the current match has already been live
         self._phase = None         # client phase on the previous poll
         self._set_for = None       # champion number the item set on disk was written for
@@ -130,6 +132,8 @@ class Pregame:
         self._seen = (mine, stable)
         if stable < 2 or self._planned == (mine, enemies_known):
             return
+        if self._failed[0] == (mine, enemies_known) and time.time() - self._failed[1] < RETRY_SECONDS:
+            return
         queue = lcu.queue_info() or {}
         if queue.get("mapId") not in (None, ARAM_MAP):
             return                           # the item catalog only covers the ARAM shop
@@ -166,7 +170,8 @@ class Pregame:
             else:
                 advice, meta = advisor.get_pregame(sd, state)
         except Exception as exc:
-            self._planned = None             # allow another attempt on the next poll
+            self._failed = ((mine, enemies_known), time.time())
+            self._planned = None             # allow another attempt, after RETRY_SECONDS
             if enemies_known:
                 self.coach.loading_plan_failed()
             log("pregame_error", champion=champ_id, error=str(exc))
@@ -184,7 +189,7 @@ class Pregame:
         info = {"champion": name, "champ_id": champ_id, "status": "ready", "headline": advice["headline"],
                 "build": [b["name"] for b in advice["build_order"]], "enemies_known": enemies_known}
         if written:
-            info["item_set"] = f"Coach: {advice.get('title') or champ_id}"
+            info["item_set"] = itemset.set_title(champ_id, advice)
         elif not enemies_known:
             info["error"] = "Could not find League's folder, so no item set was written."
         self.coach.set_pregame_info(info, merge=True)

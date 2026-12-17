@@ -150,7 +150,7 @@ def main():
     # in the stub plan to be dropped. Without this the test failed on a new copy, which has no player.txt.
     config.presses_item_buttons = lambda: False
     screen.grab = lambda: Image.new("RGB", (640, 360), (40, 60, 90))
-    set_file = work / "league" / "Config" / "Global" / "Recommended" / itemset.FILE_NAME
+    set_file = work / "league" / "Config" / "Global" / "Recommended" / itemset.COACH_FILE
 
     class NoSource:
         capture = True
@@ -185,7 +185,7 @@ def main():
     pre._tick()
     wait_for(lambda: set_file.exists(), "the Thresh item set")
     item_set = json.loads(set_file.read_text(encoding="utf-8"))
-    assert item_set["title"] == "Coach: Tank Thresh" and item_set["championKey"] == "Thresh"
+    assert item_set["title"] == "Live plan: Tank Thresh" and item_set["championKey"] == "Thresh"
     assert [b["type"] for b in item_set["blocks"]] == [
         "1. Buy at the start (1400 gold)", "2. Then finish these, left to right", "If they heal a lot",
         "If an augment adds crit", "Other items the coach may call for"]
@@ -193,7 +193,7 @@ def main():
     assert item_set["blocks"][3]["items"] == [{"id": "3031", "count": 1}], "an augment group must be in the set"
     assert item_set["blocks"][4]["items"] == [{"id": "3065", "count": 1}], "the pool must skip repeats and unknown ids"
     wait_for(lambda: (coach.view().get("pregame") or {}).get("status") == "ready", "pregame info on the panel")
-    assert coach.view()["pregame"]["item_set"] == "Coach: Tank Thresh"
+    assert coach.view()["pregame"]["item_set"] == "Live plan: Tank Thresh"
     assert claude.kinds() == ["pregame", "pregame"]
 
     # 4. Loading screen: the enemy is known, so the full plan is made before the match loads.

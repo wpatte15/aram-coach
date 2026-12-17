@@ -8,8 +8,9 @@ a set in that folder shows for every champion (see itemset.py).
 The game reads the file once, when the match loads, so the set in the shop is the one for the champion held when
 champion select ended. The client is polled once a second in champion select to keep that current.
 
-It stays out of the way of the full coach: that one writes and removes the same file itself, so while the coach is
-running this program touches nothing.
+It works the same whether or not the full coach is running. The coach writes the set from its own plan to a second
+file (see itemset.py), so the shop can list both. If the coach was closed in the middle of a match its file is left
+behind, and this program removes it.
 
     pythonw -m aramcoach.setwatch            run it (no window)
     python  -m aramcoach.setwatch --install  start it with Windows, and start it now
@@ -89,9 +90,10 @@ def coach_running() -> bool:
 class Watcher:
     """Keeps the item set file in step with the champion the player holds. `tick` is one look at the client."""
 
-    def __init__(self, client=lcu, path=None, compiled=None, coach=coach_running, note=log):
+    def __init__(self, client=lcu, path=None, compiled=None, coach=coach_running, note=log, coach_path=None):
         self.client = client
         self.path = path or itemset._path            # where the game reads the set; None while the folder is unknown
+        self.coach_path = coach_path or (lambda: itemset._path(itemset.COACH_FILE))
         self.compiled = compiled or sets.COMPILED
         self.coach = coach
         self.note = note
@@ -102,7 +104,6 @@ class Watcher:
         self.aram = None         # whether this champion select is on the ARAM map; None until the client says
         self.tries = 0           # looks at a starting match that did not yet name the player's champion
         self._sets, self._stamp = {}, None
-        self._coach = (0.0, False)
 
     def saved(self) -> dict:
         """The saved sets by champion number, read again whenever the file changes."""
@@ -119,21 +120,12 @@ class Watcher:
                 pass             # caught halfway through a rewrite: keep the last good copy and look again next time
         return self._sets
 
-    def _coach_up(self) -> bool:
-        if time.time() - self._coach[0] > 5:
-            self._coach = (time.time(), bool(self.coach()))
-        return self._coach[1]
-
     def tick(self) -> float:
         """Look at the client once and bring the file up to date. Returns the seconds to wait before the next look."""
         phase = self.client.phase()
         if phase is None:
             self.phase = None
             return 5.0                               # the client is closed
-        if self._coach_up():
-            # The coach deals with the file. Forget what was written, so that it is looked at afresh afterwards.
-            self.phase, self.written, self.final, self.clean = phase, None, False, False
-            return 5.0
         previous, self.phase = self.phase, phase
         if phase != previous:
             self.note("setwatch_phase", phase=phase)
@@ -173,13 +165,16 @@ class Watcher:
         """Make the file on disk the set for this champion, or remove it when there is none to show."""
         sets_now = self.saved()
         marker = (key, self._stamp, self.aram)
-        if marker == self.written:
-            return
         path = self.path()
         if path is None:
             return                                   # League's folder was not found; the next look tries again
         item_set = sets_now.get(str(key)) if self.aram is not False else None
+        if marker == self.written:
+            if item_set is None or path.exists():
+                return
+            self.note("setwatch_missing", champion=item_set.get("championKey"))   # something removed it: write it again
         try:
+            self._drop_coach_file()
             if item_set is None:
                 path.unlink(missing_ok=True)
                 self.clean = True
@@ -199,6 +194,13 @@ class Watcher:
             return                                   # the file was in use; the next look tries again
         self.written = marker
 
+    def _drop_coach_file(self):
+        """Remove the coach's own set when the coach is not running: it is for an earlier champion or match."""
+        path = self.coach_path()
+        if path is not None and path.exists() and not self.coach():
+            path.unlink(missing_ok=True)
+            self.note("setwatch_removed", what="a set left by a coach that is no longer running")
+
     def clear(self):
         path = self.path()
         if path is None:
@@ -206,6 +208,7 @@ class Watcher:
         try:
             existed = path.exists()
             path.unlink(missing_ok=True)
+            self._drop_coach_file()
         except OSError as exc:
             self.note("setwatch_error", error=repr(exc))
             return
@@ -325,8 +328,6 @@ def status() -> str:
         lines.append(f"{len(data.get('sets') or {})} saved sets, built {data.get('built')}.")
     except (OSError, ValueError):
         lines.append("No saved sets yet. Run: python -m aramcoach.sets")
-    if coach_running():
-        lines.append("The full coach is running, so it is handling the item set and this program is standing by.")
     return "\n".join(lines)
 
 
